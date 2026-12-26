@@ -1,0 +1,23 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix did: <https://www.w3.org/ns/did#> .
+@prefix sec: <https://w3id.org/security#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<https://storage.example/#key-20260320> a sec:JsonWebKey ;
+  sec:controller <https://storage.example/> ;
+  sec:publicKeyJwk "{\"alg\":\"ES256\",\"crv\":\"P-256\",\"kid\":\"key-20260320\",\"kty\":\"EC\",\"x\":\"f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU\",\"y\":\"x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0\"}"^^rdf:JSON .
+
+<https://storage.example/> a lws:Storage ;
+  sec:authenticationMethod <https://storage.example/#key-20260320> ;
+  sec:verificationMethod <https://storage.example/#key-20260320> ;
+  did:service [
+    a lws:StorageRoot ;
+    dcterms:conformsTo <https://www.w3.org/TR/lws10-core/> ;
+    did:serviceEndpoint <https://storage.example/root/>
+  ], [
+    a lws:NotificationService ;
+    dcterms:conformsTo <https://www.w3.org/TR/lws10-notifications-webhook/> ;
+    did:serviceEndpoint <https://notification.example/subscriptions> ;
+    lws:subscriptionType "WebhookSubscription"
+  ] .

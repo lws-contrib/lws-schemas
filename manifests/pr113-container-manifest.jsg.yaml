@@ -1,0 +1,68 @@
+- id: Container manifest
+  schemaURL: ../structures/pr113-container-manifest/schema.jsg
+  passes:
+    - id: manifest with two resources
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type:
+          - Container
+          - Resource
+        totalItems: 2
+        items:
+          - id: /alice/notes/shoppinglist.txt
+            type:
+              - Resource
+            mediaType: text/plain
+            size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - Resource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            mediaType: application/json
+            size: 2048
+            modified: '2025-11-24T13:00:00Z'
+  fails:
+    - id: totalItems is missing
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type:
+          - Container
+          - Resource
+        items:
+          - id: /alice/notes/shoppinglist.txt
+            type:
+              - Resource
+            mediaType: text/plain
+            size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - Resource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            mediaType: application/json
+            size: 2048
+            modified: '2025-11-24T13:00:00Z'
+    - id: member without a mediaType
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type:
+          - Container
+          - Resource
+        totalItems: 2
+        items:
+          - id: /alice/notes/shoppinglist.txt
+            type:
+              - Resource
+            size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - Resource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            mediaType: application/json
+            size: 2048
+            modified: '2025-11-24T13:00:00Z'

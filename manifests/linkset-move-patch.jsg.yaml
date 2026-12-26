@@ -1,0 +1,28 @@
+- id: JSON Patch that moves a resource
+  schemaURL: ../structures/linkset-move-patch/schema.jsg
+  passes:
+    - id: move between containers with opaque identifiers
+      data:
+        - op: replace
+          path: /linkset/0/up/0/href
+          value: https://storage.example/c2a71f60
+    - id: move where the server assigns a new identifier
+      data:
+        - op: replace
+          path: /linkset/0/up/0/href
+          value: /alice/archive/
+    - id: move a container into its own descendant
+      data:
+        - op: replace
+          path: /linkset/0/up/0/href
+          value: /alice/notes/2026/
+    - id: patch that does not touch the up link (jsg can't tell)
+      data:
+        - op: replace
+          path: /linkset/0/license/0/href
+          value: https://storage.example/c2a71f60
+  fails:
+    - id: replace without a value
+      data:
+        - op: replace
+          path: /linkset/0/up/0/href

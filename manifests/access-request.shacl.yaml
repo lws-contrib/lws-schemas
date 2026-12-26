@@ -1,0 +1,40 @@
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: request to read and create
+  dataURL: ../structures/access-request/examples/pass-read-create.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: request in the ODRL profile
+  dataURL: ../structures/access-request/examples/pass-odrl-profile.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: any of several purposes
+  dataURL: ../structures/access-request/examples/pass-purposes.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: a resource and a collection
+  dataURL: ../structures/access-request/examples/pass-several-targets.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: storage is missing
+  dataURL: ../structures/access-request/examples/fail-no-storage.ttl
+  status: nonconformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: permission without an assignee
+  dataURL: ../structures/access-request/examples/fail-no-assignee.ttl
+  status: nonconformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: action that the profile does not define
+  dataURL: ../structures/access-request/examples/fail-unknown-action.ttl
+  status: nonconformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: Agreement policy in a request
+  dataURL: ../structures/access-request/examples/fail-agreement.ttl
+  status: nonconformant

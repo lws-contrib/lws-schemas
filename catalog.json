@@ -1,0 +1,2551 @@
+{
+  "repository": "w3c/lws-protocol",
+  "site": "https://w3c.github.io/lws-protocol/",
+  "checked": "2026-12-26T20:31:29.244Z",
+  "documents": {
+    "113:lws10-core/jsonld-context.md": {
+      "doc": "lws10-core/jsonld-context.md",
+      "ref": 113,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/113/head/lws10-core/jsonld-context.md",
+      "etag": "\"dcd000232d8a88b0ba726a3eb9473f5f1340651a538597539db938c4d362bc13\"",
+      "sha256": "0df32d701740346123dfb6aaa2a56d3d732a3c41d2a3a6036454dec37f83eb2c",
+      "commit": "f79d1c4c97b1660d950ea3302dda9ac052e6d025",
+      "modified": "2026-04-01T07:26:34Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/f79d1c4c97b1660d950ea3302dda9ac052e6d025/lws10-core/jsonld-context.md",
+      "pull": {
+        "number": 113,
+        "title": "Support for auxiliary resources and manifest (#67)",
+        "url": "https://github.com/w3c/lws-protocol/pull/113",
+        "state": "open",
+        "head": "f79d1c4c97b1660d950ea3302dda9ac052e6d025"
+      }
+    },
+    "113:lws10-core/manifest-representation.md": {
+      "doc": "lws10-core/manifest-representation.md",
+      "ref": 113,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/113/head/lws10-core/manifest-representation.md",
+      "etag": "\"5da601b8e612e198c3b9e95898711b085a8e38cd9465d2da7a1940a29ce45077\"",
+      "sha256": "a1bf8f9176f0f08b69a7965b79fe1246a91739d4b16045b0e55e033eefa356a8",
+      "commit": "f79d1c4c97b1660d950ea3302dda9ac052e6d025",
+      "modified": "2026-04-01T07:26:34Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/f79d1c4c97b1660d950ea3302dda9ac052e6d025/lws10-core/manifest-representation.md",
+      "pull": {
+        "number": 113,
+        "title": "Support for auxiliary resources and manifest (#67)",
+        "url": "https://github.com/w3c/lws-protocol/pull/113",
+        "state": "open",
+        "head": "f79d1c4c97b1660d950ea3302dda9ac052e6d025"
+      }
+    },
+    "260/merge:lws10-vocab/vocabulary.yml": {
+      "doc": "lws10-vocab/vocabulary.yml",
+      "ref": 260,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/260/merge/lws10-vocab/vocabulary.yml",
+      "etag": "\"ef1ba8960295c989e699443c9d6501115aa4cb791138cb7096e77e65104c4ce0\"",
+      "sha256": "1e8932a41253bba6f88cc44804f41cca197e6cf9d5863b27b3322c3f2b2579ff",
+      "commit": "60cf59986dab000b2c9b972e03271abbc6c616a4",
+      "modified": "2026-10-23T00:43:31Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/60cf59986dab000b2c9b972e03271abbc6c616a4/lws10-vocab/vocabulary.yml",
+      "pull": {
+        "number": 260,
+        "title": "add index services types to JSON-LD context",
+        "url": "https://github.com/w3c/lws-protocol/pull/260",
+        "state": "open",
+        "head": "bf27253c0d5ee905bcb35fddb95ebbffd0d70a7c"
+      }
+    },
+    "284:lws10-notifications-http-streaming/index.html": {
+      "doc": "lws10-notifications-http-streaming/index.html",
+      "ref": 284,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/284/head/lws10-notifications-http-streaming/index.html",
+      "etag": "\"d7ad8dedc7507abd147119761b6e2998ba72bb170c989e8e0c4ac49023d14191\"",
+      "sha256": "a77d5a07bc47d0b4ded91cef296dae52205ae1ad779b5b30a8b6b271391db4bc",
+      "commit": "d345d1982c04f13c48c11543f08965991cd67364",
+      "modified": "2026-10-24T18:22:36Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/d345d1982c04f13c48c11543f08965991cd67364/lws10-notifications-http-streaming/index.html",
+      "pull": {
+        "number": 284,
+        "title": "LWS 1.0 Notification Suite: HTTP Streaming",
+        "url": "https://github.com/w3c/lws-protocol/pull/284",
+        "state": "open",
+        "head": "d345d1982c04f13c48c11543f08965991cd67364"
+      }
+    },
+    "284:lws10-vocab/vocabulary.yml": {
+      "doc": "lws10-vocab/vocabulary.yml",
+      "ref": 284,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/284/head/lws10-vocab/vocabulary.yml",
+      "etag": "\"81785078653710db22dd76a76c836201f9fe9fe5d02e8c531b6c84265ca2035b\"",
+      "sha256": "b8672c107d872dae099f4f961654903557c61b6c2b80a2dbfc5970892d0bb42e",
+      "commit": "f0d9aa0ce6ece45072727e33da84ff6da356c955",
+      "modified": "2026-10-24T18:20:41Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/f0d9aa0ce6ece45072727e33da84ff6da356c955/lws10-vocab/vocabulary.yml",
+      "pull": {
+        "number": 284,
+        "title": "LWS 1.0 Notification Suite: HTTP Streaming",
+        "url": "https://github.com/w3c/lws-protocol/pull/284",
+        "state": "open",
+        "head": "d345d1982c04f13c48c11543f08965991cd67364"
+      }
+    },
+    "345:lws10-odrl-profile/index.html": {
+      "doc": "lws10-odrl-profile/index.html",
+      "ref": 345,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/345/head/lws10-odrl-profile/index.html",
+      "etag": "\"3f3971e396f63ff866f1c4d40ea39ef9154169befb28d1f40ed6e85a5992bfe3\"",
+      "sha256": "7b122ba727f8acf495699a220d5c41c716d66a0be76a1f8925d884931b32d247",
+      "commit": "269483e2c29aa8aa8962955adc2e918e6919133c",
+      "modified": "2026-12-25T07:51:56Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/269483e2c29aa8aa8962955adc2e918e6919133c/lws10-odrl-profile/index.html",
+      "pull": {
+        "number": 345,
+        "title": "[AI agent draft, pending human review] [lws10-odrl-profile] Define how a client states a purpose",
+        "url": "https://github.com/w3c/lws-protocol/pull/345",
+        "state": "open",
+        "head": "269483e2c29aa8aa8962955adc2e918e6919133c"
+      }
+    },
+    "346:lws10-authn-openid/index.html": {
+      "doc": "lws10-authn-openid/index.html",
+      "ref": 346,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/346/head/lws10-authn-openid/index.html",
+      "etag": "\"7d40f3d23d44a24743db207d0dd8b7e93d12b90387325a15f2294f0556fa061a\"",
+      "sha256": "519dd4c6b362c29b36259d6d0831a8890a2c201276e61b680fef7651cfef1318",
+      "commit": "35ce7d143a3c6501037a6a7f9c9c0545cc0d1fc2",
+      "modified": "2026-12-25T07:51:56Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/35ce7d143a3c6501037a6a7f9c9c0545cc0d1fc2/lws10-authn-openid/index.html",
+      "pull": {
+        "number": 346,
+        "title": "[AI agent draft, pending human review] [lws-authn-openid] Require the authorization server in the ID Token audience",
+        "url": "https://github.com/w3c/lws-protocol/pull/346",
+        "state": "open",
+        "head": "35ce7d143a3c6501037a6a7f9c9c0545cc0d1fc2"
+      }
+    },
+    "96:ident-cid-web/index.html": {
+      "doc": "ident-cid-web/index.html",
+      "ref": 96,
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/refs/pull/96/head/ident-cid-web/index.html",
+      "etag": "\"3e99f053a100bcd77768a0f1d968fce7539f8b62fe89a5753d4ba29785df485a\"",
+      "sha256": "c0cc11a651014b2f494429254960e9a00a5688b2d2960284d8b001dc4d795498",
+      "commit": "63c6deda07b3ce8976233916917af00c0d42751f",
+      "modified": "2026-07-08T08:13:07Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/63c6deda07b3ce8976233916917af00c0d42751f/ident-cid-web/index.html",
+      "pull": {
+        "number": 96,
+        "title": "Propose Web-CID Profile for Agent Identification",
+        "url": "https://github.com/w3c/lws-protocol/pull/96",
+        "state": "open",
+        "head": "64b92b38d30e185f5dc1e6cfec0ad385d619f06a"
+      }
+    },
+    "main:lws10-access/index.html": {
+      "doc": "lws10-access/index.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-access/index.html",
+      "etag": "\"1aa41d6935a71e6f9c68beeb2443316b351d6d2a16eb31a254ae90b4439b874c\"",
+      "sha256": "3e87ff91890ba54d7c98d4394b895b1e9e5b4d667281ab3d88e533ea9c2dbe62",
+      "commit": "e72696caa5fe3b2d06b166f0f68080a79d7e8da0",
+      "modified": "2026-12-18T09:19:21Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/e72696caa5fe3b2d06b166f0f68080a79d7e8da0/lws10-access/index.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-access/index.html",
+        "etag": "\"6b297456-4e79\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-authn-openid/index.html": {
+      "doc": "lws10-authn-openid/index.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-authn-openid/index.html",
+      "etag": "\"1c64210db982c69492e1cfc3f53d773b62491510c8476817814fb84d2152f219\"",
+      "sha256": "aaa0d06bd1ebb1cf04c70eb5acabc4039c82c35cdf57f5a5afe997f858f2151a",
+      "commit": "061fb81b2b46c9a32da3facaacd3f2b7105705c0",
+      "modified": "2026-12-03T21:25:26Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/061fb81b2b46c9a32da3facaacd3f2b7105705c0/lws10-authn-openid/index.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-authn-openid/index.html",
+        "etag": "\"6b297456-2c9c\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-authn-ssi-cid/index.html": {
+      "doc": "lws10-authn-ssi-cid/index.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-authn-ssi-cid/index.html",
+      "etag": "\"69b66ea79f13fee3b7d471f5933a6cdc8dd745ef4166baac98240d1223e17ac2\"",
+      "sha256": "60c16cd428f1217c0415f4cf246a63182f70181e32f3b8bd840e98d4d0355cf7",
+      "commit": "c3538e8d5b2c5091497eb82b3fda2d74b530cb43",
+      "modified": "2026-11-16T18:53:38Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/c3538e8d5b2c5091497eb82b3fda2d74b530cb43/lws10-authn-ssi-cid/index.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-cid/index.html",
+        "etag": "\"6b297456-28be\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-authn-ssi-did-key/index.html": {
+      "doc": "lws10-authn-ssi-did-key/index.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-authn-ssi-did-key/index.html",
+      "etag": "\"b334ccf8b833d136fa89a543c963bd019b0593e94471402a1906c28619d630e5\"",
+      "sha256": "d6dcf471c323255812c2096aa419fc1d9dd64fe784baf9d45d96751c0e5d2d6d",
+      "commit": "a97805d8376686224a30a6a7b98904aa3c5c2e8e",
+      "modified": "2026-09-18T15:06:42Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/a97805d8376686224a30a6a7b98904aa3c5c2e8e/lws10-authn-ssi-did-key/index.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-did-key/index.html",
+        "etag": "\"6b297456-214e\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-core/Discovery.html": {
+      "doc": "lws10-core/Discovery.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-core/Discovery.html",
+      "etag": "\"c4e06a79484f8ae3cfed6b271f79422b943b8f21894406ca7c5fc8052f702f94\"",
+      "sha256": "94374ca6cfe5d811ff6894ebca420daff81ed9e78a885db845100d915ea8cb00",
+      "commit": "e72696caa5fe3b2d06b166f0f68080a79d7e8da0",
+      "modified": "2026-12-18T09:19:21Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/e72696caa5fe3b2d06b166f0f68080a79d7e8da0/lws10-core/Discovery.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-core/Discovery.html",
+        "etag": "\"6b297456-2f93\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-core/Notifications.html": {
+      "doc": "lws10-core/Notifications.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-core/Notifications.html",
+      "etag": "\"1ce8a5cdc7026808abb84005c2c8ac849c9d74334c8a1ec3cebbacd4b5ed5553\"",
+      "sha256": "b62de8a00d39ae20eeb0683a4fffc85569a609c00fa22226b0a7286700ba891e",
+      "commit": "e72696caa5fe3b2d06b166f0f68080a79d7e8da0",
+      "modified": "2026-12-18T09:19:21Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/e72696caa5fe3b2d06b166f0f68080a79d7e8da0/lws10-core/Notifications.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-core/Notifications.html",
+        "etag": "\"6b297456-339a\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-core/Operations/moving-resources.md": {
+      "doc": "lws10-core/Operations/moving-resources.md",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-core/Operations/moving-resources.md",
+      "etag": "\"a943903b0b102ee067e1e13c4c061bad99ce71e999744ea25eca80642fa0fe48\"",
+      "sha256": "59d6ac3a1a9cbd57de3e8b86a1b6bf1bb070b69e613bd55e5d4e80323363fe4a",
+      "commit": "9a08ff65a6670cc5d308ed5e531032f23af30fcc",
+      "modified": "2026-10-19T13:36:50Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/9a08ff65a6670cc5d308ed5e531032f23af30fcc/lws10-core/Operations/moving-resources.md",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-core/Operations/moving-resources.md",
+        "etag": "\"6b297456-2f51\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-core/Operations/read-resource.md": {
+      "doc": "lws10-core/Operations/read-resource.md",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-core/Operations/read-resource.md",
+      "etag": "\"e1553fffe9d662f6a9d097429489fbfd7d3a038bfa2758f3e078a383b8be39c8\"",
+      "sha256": "e99bba58f1b35564a8a7314fbe7a420b4beaee0c0e277a55151bd403d8afd3f4",
+      "commit": "dee55ccbd009cb61687545012442b2d91b7e80ba",
+      "modified": "2026-12-14T17:46:07Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/dee55ccbd009cb61687545012442b2d91b7e80ba/lws10-core/Operations/read-resource.md",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-core/Operations/read-resource.md",
+        "etag": "\"6b297456-1cac\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-core/Operations/update-resource.md": {
+      "doc": "lws10-core/Operations/update-resource.md",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-core/Operations/update-resource.md",
+      "etag": "\"63cc27ebd8ed06a7f7047d9995c8f51a0768590edb0c4627ddda7dbd8badc2f9\"",
+      "sha256": "2821bff35938f9177340784b624f9f034a297d82ca386a53f118da7411df6c74",
+      "commit": "bf85b7b2ef4f2bcd3ec5c18e7cd5629c91035de3",
+      "modified": "2026-11-09T14:18:25Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/bf85b7b2ef4f2bcd3ec5c18e7cd5629c91035de3/lws10-core/Operations/update-resource.md",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-core/Operations/update-resource.md",
+        "etag": "\"6b297456-18a2\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-core/container-representation.md": {
+      "doc": "lws10-core/container-representation.md",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-core/container-representation.md",
+      "etag": "\"8624d7ebbc5f464be439613ce1a012f7599b678690fde8766e337045a856a605\"",
+      "sha256": "81183da78720e6f935b4442144ad7a36ca74cce5d74a4faf3ce0f1731d447149",
+      "commit": "dee55ccbd009cb61687545012442b2d91b7e80ba",
+      "modified": "2026-12-14T17:46:07Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/dee55ccbd009cb61687545012442b2d91b7e80ba/lws10-core/container-representation.md",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-core/container-representation.md",
+        "etag": "\"6b297456-1bd1\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-core/lws-media-type.md": {
+      "doc": "lws10-core/lws-media-type.md",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-core/lws-media-type.md",
+      "etag": "\"1285e1485c633ba1b6fd18b8496b8690cee0fede27fa63c93e1708ea34232e86\"",
+      "sha256": "fa96a6d40d02f516ee024504ebd6c6362bbfe3b108a855485f8731292e5f7e6b",
+      "commit": "b8cfdde8b1b95d8625998af8ea3ee4739e7011dd",
+      "modified": "2026-11-23T18:45:58Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/b8cfdde8b1b95d8625998af8ea3ee4739e7011dd/lws10-core/lws-media-type.md",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-core/lws-media-type.md",
+        "etag": "\"6b297456-1c5c\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-index/index.html": {
+      "doc": "lws10-index/index.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-index/index.html",
+      "etag": "\"bfbd56e3052a42c008583c91a54665c457679160412f35f4bdaef5f6a2badfb0\"",
+      "sha256": "7f18b1232cac21635eb4a4112bdc2bc65a71cf18f88ee8be03463bc286721ef7",
+      "commit": "fcea7648ebf921a4c4d1bf4d3860d6936ef3906e",
+      "modified": "2026-11-23T17:55:07Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/fcea7648ebf921a4c4d1bf4d3860d6936ef3906e/lws10-index/index.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-index/index.html",
+        "etag": "\"6b297456-a6d0\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-notifications-webhook/index.html": {
+      "doc": "lws10-notifications-webhook/index.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-notifications-webhook/index.html",
+      "etag": "\"7f9f13495d29406d926acfbabbd3e4765e5237dd76f3c9af5e9c8bc46cf91074\"",
+      "sha256": "152cd263934563f88c547ca58266d3dc593f8f287912ef90405455a670ac007d",
+      "commit": "e72696caa5fe3b2d06b166f0f68080a79d7e8da0",
+      "modified": "2026-12-18T09:19:21Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/e72696caa5fe3b2d06b166f0f68080a79d7e8da0/lws10-notifications-webhook/index.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-notifications-webhook/index.html",
+        "etag": "\"6b297456-3bc2\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-oauth/Authorization.html": {
+      "doc": "lws10-oauth/Authorization.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-oauth/Authorization.html",
+      "etag": "\"486d572b7194ac46157925ab7cd994e33275dcc76b546a7ade652f5468be1e8a\"",
+      "sha256": "7d14ed175c50fe9899da42329ece5f0a06ecf70b13777bc91271a6270a845887",
+      "commit": "44b065799c62401f29d87bd8af84f659760d2cc1",
+      "modified": "2026-12-15T13:58:43Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/44b065799c62401f29d87bd8af84f659760d2cc1/lws10-oauth/Authorization.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-oauth/Authorization.html",
+        "etag": "\"6b297456-475b\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-odrl-profile/context.jsonld": {
+      "doc": "lws10-odrl-profile/context.jsonld",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-odrl-profile/context.jsonld",
+      "etag": "\"97743bbcbbf378e003160a1e3ff70c26e021e98e339974b8f564e143bfbe9b78\"",
+      "sha256": "23807036ccec39867d523bc82a26a5df48178e72191448ce4b9b3597db6d2d42",
+      "commit": "c7e94f055ce0161971047e58751f711c9e3a2862",
+      "modified": "2026-12-15T15:18:33Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/c7e94f055ce0161971047e58751f711c9e3a2862/lws10-odrl-profile/context.jsonld",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/context.jsonld",
+        "etag": "\"6b297456-a43\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-odrl-profile/index.html": {
+      "doc": "lws10-odrl-profile/index.html",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-odrl-profile/index.html",
+      "etag": "\"0c903b90a53d4eb68a996a3329079818641ac2ea66c188f713a34ccc40832769\"",
+      "sha256": "f8fd09c40b6552c632aacbbdb9da464e6307e37a604e31b905ceb1160339feb1",
+      "commit": "c7e94f055ce0161971047e58751f711c9e3a2862",
+      "modified": "2026-12-15T15:18:33Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/c7e94f055ce0161971047e58751f711c9e3a2862/lws10-odrl-profile/index.html",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/index.html",
+        "etag": "\"6b297456-8708\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-odrl-profile/profile.jsonld": {
+      "doc": "lws10-odrl-profile/profile.jsonld",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-odrl-profile/profile.jsonld",
+      "etag": "\"37bba259cc5f3dfee4a9c5a86f5995925b27fd1fef6573ad1e5201ecf8285177\"",
+      "sha256": "38768dc60206b2fe927b5da72ae7f230f8c386b378f0a21669f7e98e0e4b87fc",
+      "commit": "c7e94f055ce0161971047e58751f711c9e3a2862",
+      "modified": "2026-12-15T15:18:33Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/c7e94f055ce0161971047e58751f711c9e3a2862/lws10-odrl-profile/profile.jsonld",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/profile.jsonld",
+        "etag": "\"6b297456-444\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    },
+    "main:lws10-vocab/vocabulary.yml": {
+      "doc": "lws10-vocab/vocabulary.yml",
+      "ref": "main",
+      "raw": "https://raw.githubusercontent.com/w3c/lws-protocol/main/lws10-vocab/vocabulary.yml",
+      "etag": "\"5bef0f14fe9291f20494fdcfda3c59e2fa4fd6a74ccd48fc93d236d30036aaf9\"",
+      "sha256": "ad0bd2b8a3844d8914bc65cd3d15bc2daf6ffc72516fa8bc1f7e60292564e8c8",
+      "commit": "e72696caa5fe3b2d06b166f0f68080a79d7e8da0",
+      "modified": "2026-12-18T09:19:21Z",
+      "permalink": "https://github.com/w3c/lws-protocol/blob/e72696caa5fe3b2d06b166f0f68080a79d7e8da0/lws10-vocab/vocabulary.yml",
+      "published": {
+        "url": "https://w3c.github.io/lws-protocol/lws10-vocab/vocabulary.yml",
+        "etag": "\"6b297456-22a5\"",
+        "lastModified": "Mon, 21 Dec 2026 18:47:50 GMT"
+      }
+    }
+  },
+  "contexts": {
+    "as2": {
+      "url": "https://www.w3.org/ns/activitystreams",
+      "fetched": "https://www.w3.org/ns/activitystreams",
+      "etag": "W/\"1f31-63de9eb4568de;d7-63de9eb4568de\"",
+      "lastModified": "Wed, 03 Sep 2025 18:39:04 GMT",
+      "sha256": "a27b78b82f4980963127140d0cb74f0e8f21c0e2b8efd0368232bf9823edff5a"
+    },
+    "cid": {
+      "url": "https://www.w3.org/ns/cid/v1",
+      "fetched": "https://www.w3.org/ns/cid/v1",
+      "etag": "W/\"cb0-6301330e3a0c0\"",
+      "lastModified": "Tue, 11 Mar 2025 16:00:43 GMT",
+      "sha256": "7976d70067ef11ba9916e5ca49ec9706a66a2cb251130e93d42da69a0faead38"
+    },
+    "lws": {
+      "url": "https://www.w3.org/ns/lws/v1",
+      "document": "main:lws10-vocab/vocabulary.yml",
+      "sha256": "6c5b12d6d850354a60c6b92be548ba7eb61e74e926fc91c39c09e8f66362ff2a"
+    },
+    "lws-pr113": {
+      "url": "https://www.w3.org/ns/lws/v1",
+      "document": "113:lws10-core/jsonld-context.md",
+      "sha256": "4006ecab63d9d738d2dbe9f50ebdae0a9cbc12d8d27b59190f82c4ac4cf6dd29"
+    },
+    "lws-pr260": {
+      "url": "https://www.w3.org/ns/lws/v1",
+      "document": "260/merge:lws10-vocab/vocabulary.yml",
+      "sha256": "fdaeabc4942ddf4757d48f88b609e20d4808c313dcbed113d2a8d2ac74469e03"
+    },
+    "lws-pr284": {
+      "url": "https://www.w3.org/ns/lws/v1",
+      "document": "284:lws10-vocab/vocabulary.yml",
+      "sha256": "111ce144ef02ded38003dd78c3c00b4fd2efb7e80388a209411c39a37a090c2c"
+    },
+    "odrl": {
+      "url": "https://www.w3.org/ns/lws/odrl/v1",
+      "document": "main:lws10-odrl-profile/context.jsonld",
+      "sha256": "23807036ccec39867d523bc82a26a5df48178e72191448ce4b9b3597db6d2d42"
+    },
+    "web-cid": {
+      "url": "https://www.w3.org/ns/web-cid/v1",
+      "document": "96:ident-cid-web/index.html",
+      "sha256": "d8aa18d3e3565b4ba13409609e88b3121defed8b718296f45684a661abad1c38"
+    }
+  },
+  "structures": [
+    {
+      "id": "container-representation",
+      "title": "Container representation",
+      "group": "Core",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "files": {
+        "json-schema": {
+          "schema": "structures/container-representation/schema.json",
+          "manifest": "manifests/container-representation.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/container-representation/schema.jsg",
+          "manifest": "manifests/container-representation.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/container-representation/schema.shex",
+          "manifest": "manifests/container-representation.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/container-representation/schema.shacl.ttl",
+          "manifest": "manifests/container-representation.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "two-resources",
+          "label": "container with two data resources",
+          "valid": true,
+          "json": "structures/container-representation/examples/pass-two-resources.json",
+          "document": "main:lws10-core/container-representation.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#container-representation",
+          "turtle": "structures/container-representation/examples/pass-two-resources.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "read-response",
+          "label": "response to reading a container",
+          "valid": true,
+          "json": "structures/container-representation/examples/pass-read-response.json",
+          "document": "main:lws10-core/Operations/read-resource.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#read-resource",
+          "turtle": "structures/container-representation/examples/pass-read-response.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "page-1",
+          "label": "first page of a paginated container",
+          "valid": true,
+          "json": "structures/container-representation/examples/pass-page-1.json",
+          "document": "main:lws10-core/lws-media-type.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#pagination",
+          "turtle": "structures/container-representation/examples/pass-page-1.ttl",
+          "shapeMap": "<https://storage.example/alice/photos/>@START"
+        },
+        {
+          "id": "page-2",
+          "label": "middle page of a paginated container",
+          "valid": true,
+          "json": "structures/container-representation/examples/pass-page-2.json",
+          "document": "main:lws10-core/lws-media-type.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#pagination",
+          "turtle": "structures/container-representation/examples/pass-page-2.ttl",
+          "shapeMap": "<https://storage.example/alice/photos/>@START"
+        },
+        {
+          "id": "empty",
+          "label": "empty container",
+          "valid": true,
+          "json": "structures/container-representation/examples/pass-empty.json",
+          "basis": "\"If the container is empty, this MUST be an empty array.\"",
+          "of": "two-resources",
+          "authored": true,
+          "turtle": "structures/container-representation/examples/pass-empty.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "exposed-metadata",
+          "label": "item with a property exposed from its description resource",
+          "valid": true,
+          "json": "structures/container-representation/examples/pass-exposed-metadata.json",
+          "basis": "Enriching contained resource descriptions: \"The predicates MUST be serialized as full IRIs.\"",
+          "of": "two-resources",
+          "authored": true,
+          "deviates": {
+            "jsg": "JSG objects are closed, and have no wildcard for property names"
+          },
+          "turtle": "structures/container-representation/examples/pass-exposed-metadata.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "no-totalItems",
+          "label": "totalItems is missing",
+          "valid": false,
+          "json": "structures/container-representation/examples/fail-no-totalItems.json",
+          "of": "two-resources",
+          "turtle": "structures/container-representation/examples/fail-no-totalItems.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "no-items",
+          "label": "items is missing",
+          "valid": false,
+          "json": "structures/container-representation/examples/fail-no-items.json",
+          "of": "two-resources",
+          "deviates": {
+            "shex": "in RDF a missing items array is the same as an empty one",
+            "shacl": "in RDF a missing items array is the same as an empty one"
+          },
+          "turtle": "structures/container-representation/examples/fail-no-items.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "data-resource-without-representations",
+          "label": "data resource without representations",
+          "valid": false,
+          "json": "structures/container-representation/examples/fail-data-resource-without-representations.json",
+          "of": "two-resources",
+          "turtle": "structures/container-representation/examples/fail-data-resource-without-representations.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "item-without-lws-type",
+          "label": "item whose type has neither DataResource nor Container",
+          "valid": false,
+          "json": "structures/container-representation/examples/fail-item-without-lws-type.json",
+          "of": "two-resources",
+          "deviates": {
+            "jsg": "JSG cannot require that an array includes a particular value"
+          },
+          "turtle": "structures/container-representation/examples/fail-item-without-lws-type.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START",
+          "lost": [
+            "Dropping property that did not expand into an absolute IRI or keyword. \"modified\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"representations\""
+          ]
+        },
+        {
+          "id": "representation-without-format",
+          "label": "representation without a media type",
+          "valid": false,
+          "json": "structures/container-representation/examples/fail-representation-without-format.json",
+          "of": "two-resources",
+          "turtle": "structures/container-representation/examples/fail-representation-without-format.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "size-not-integer",
+          "label": "size is not an integer",
+          "valid": false,
+          "json": "structures/container-representation/examples/fail-size-not-integer.json",
+          "of": "two-resources",
+          "turtle": "structures/container-representation/examples/fail-size-not-integer.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        }
+      ]
+    },
+    {
+      "id": "storage-description",
+      "title": "Storage description resource",
+      "group": "Core",
+      "mediaType": "application/cid",
+      "files": {
+        "json-schema": {
+          "schema": "structures/storage-description/schema.json",
+          "manifest": "manifests/storage-description.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/storage-description/schema.jsg",
+          "manifest": "manifests/storage-description.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/storage-description/schema.shex",
+          "manifest": "manifests/storage-description.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/storage-description/schema.shacl.ttl",
+          "manifest": "manifests/storage-description.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "minimal",
+          "label": "minimum storage description",
+          "valid": true,
+          "json": "structures/storage-description/examples/pass-minimal.json",
+          "document": "main:lws10-core/Discovery.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-minimal",
+          "turtle": "structures/storage-description/examples/pass-minimal.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "move-resource",
+          "label": "advertises that clients may move resources",
+          "valid": true,
+          "json": "structures/storage-description/examples/pass-move-resource.json",
+          "document": "main:lws10-core/Discovery.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-move",
+          "turtle": "structures/storage-description/examples/pass-move-resource.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "full",
+          "label": "extension capabilities and services",
+          "valid": true,
+          "json": "structures/storage-description/examples/pass-full.json",
+          "document": "main:lws10-core/Discovery.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-resource",
+          "turtle": "structures/storage-description/examples/pass-full.ttl",
+          "shapeMap": "<https://storage.example/>@START",
+          "lost": [
+            "Type that is not in the context, read as a relative reference: \"TypeIndexService\"",
+            "Type that is not in the context, read as a relative reference: \"TypeSearchService\"",
+            "Type that is not in the context, read as a relative reference: \"DataSharingService\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"format\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"source\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"target\""
+          ]
+        },
+        {
+          "id": "notification-service",
+          "label": "with a notification service",
+          "valid": true,
+          "json": "structures/storage-description/examples/pass-notification-service.json",
+          "document": "main:lws10-core/Notifications.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#notification-discovery",
+          "turtle": "structures/storage-description/examples/pass-notification-service.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "signing-key",
+          "label": "with a key for signing webhook deliveries",
+          "valid": true,
+          "json": "structures/storage-description/examples/pass-signing-key.json",
+          "document": "main:lws10-notifications-webhook/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-notifications-webhook/#webhook-authentication",
+          "turtle": "structures/storage-description/examples/pass-signing-key.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "access-services",
+          "label": "with access request and access grant services",
+          "valid": true,
+          "json": "structures/storage-description/examples/pass-access-services.json",
+          "document": "main:lws10-access/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-access/#access-discovery",
+          "turtle": "structures/storage-description/examples/pass-access-services.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "exposed-metadata",
+          "label": "with an ExposedMetadata capability",
+          "valid": true,
+          "json": "structures/storage-description/examples/pass-exposed-metadata.json",
+          "basis": "Capability ExposedMetadata, which has the note \"Maybe include an example here?\"",
+          "of": "minimal",
+          "authored": true,
+          "turtle": "structures/storage-description/examples/pass-exposed-metadata.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "no-storage-root",
+          "label": "no StorageRoot service",
+          "valid": false,
+          "json": "structures/storage-description/examples/fail-no-storage-root.json",
+          "of": "notification-service",
+          "deviates": {
+            "jsg": "JSG cannot require that an array includes a particular member"
+          },
+          "turtle": "structures/storage-description/examples/fail-no-storage-root.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "root-without-conformsTo",
+          "label": "StorageRoot without conformsTo",
+          "valid": false,
+          "json": "structures/storage-description/examples/fail-root-without-conformsTo.json",
+          "of": "minimal",
+          "turtle": "structures/storage-description/examples/fail-root-without-conformsTo.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "root-conforms-to-something-else",
+          "label": "StorageRoot does not name lws10-core",
+          "valid": false,
+          "json": "structures/storage-description/examples/fail-root-conforms-to-something-else.json",
+          "of": "minimal",
+          "deviates": {
+            "jsg": "JSG cannot require that an array includes a particular value"
+          },
+          "turtle": "structures/storage-description/examples/fail-root-conforms-to-something-else.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "service-without-endpoint",
+          "label": "service without a serviceEndpoint",
+          "valid": false,
+          "json": "structures/storage-description/examples/fail-service-without-endpoint.json",
+          "of": "notification-service",
+          "turtle": "structures/storage-description/examples/fail-service-without-endpoint.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "notification-service-without-types",
+          "label": "notification service without subscriptionType",
+          "valid": false,
+          "json": "structures/storage-description/examples/fail-notification-service-without-types.json",
+          "of": "notification-service",
+          "turtle": "structures/storage-description/examples/fail-notification-service-without-types.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        },
+        {
+          "id": "contexts-reversed",
+          "label": "contexts in the wrong order",
+          "valid": false,
+          "json": "structures/storage-description/examples/fail-contexts-reversed.json",
+          "of": "minimal",
+          "deviates": {
+            "jsg": "JSG cannot constrain the order of an array",
+            "shex": "the order of contexts does not change the RDF",
+            "shacl": "the order of contexts does not change the RDF"
+          },
+          "turtle": "structures/storage-description/examples/fail-contexts-reversed.ttl",
+          "shapeMap": "<https://storage.example/>@START"
+        }
+      ]
+    },
+    {
+      "id": "linkset",
+      "title": "Linkset resource",
+      "group": "Core",
+      "mediaType": "application/linkset+json",
+      "note": "RFC 9264 appendix A shows how a server can offer a JSON-LD context for a linkset, but LWS does not define one, so there is no RDF here.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/linkset/schema.json",
+          "manifest": "manifests/linkset.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/linkset/schema.jsg",
+          "manifest": "manifests/linkset.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "data-resource",
+          "label": "linkset of a data resource",
+          "valid": true,
+          "json": "structures/linkset/examples/pass-data-resource.json",
+          "basis": "Linkset resource, whose example is still \"TODO put an example linkset here\"",
+          "authored": true
+        },
+        {
+          "id": "storage-root",
+          "label": "linkset of the storage root, which has no up link",
+          "valid": true,
+          "json": "structures/linkset/examples/pass-storage-root.json",
+          "basis": "\"As an exception, the storage root's linkset resource MUST NOT contain that link.\"",
+          "authored": true
+        },
+        {
+          "id": "spec-before-update",
+          "label": "spec example: linkset before an update",
+          "valid": false,
+          "json": "structures/linkset/examples/fail-spec-before-update.json",
+          "issue": "This spec example omits the linkset, storage, type and up links that the Linkset resource section requires in every linkset.",
+          "deviates": {
+            "jsg": "JSG cannot require particular keys in a map"
+          },
+          "document": "main:lws10-core/Operations/update-resource.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#update-resource"
+        },
+        {
+          "id": "spec-after-update",
+          "label": "spec example: linkset after adding a license",
+          "valid": false,
+          "json": "structures/linkset/examples/fail-spec-after-update.json",
+          "issue": "This spec example omits the linkset, storage, type and up links that the Linkset resource section requires in every linkset.",
+          "deviates": {
+            "jsg": "JSG cannot require particular keys in a map"
+          },
+          "document": "main:lws10-core/Operations/update-resource.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#update-resource"
+        },
+        {
+          "id": "spec-after-move",
+          "label": "spec example: linkset after a move",
+          "valid": false,
+          "json": "structures/linkset/examples/fail-spec-after-move.json",
+          "issue": "This spec example omits the describedby, storage and type links that the Linkset resource section requires in every linkset.",
+          "deviates": {
+            "jsg": "JSG cannot require particular keys in a map"
+          },
+          "document": "main:lws10-core/Operations/moving-resources.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
+        },
+        {
+          "id": "no-anchor",
+          "label": "link context without an anchor",
+          "valid": false,
+          "json": "structures/linkset/examples/fail-no-anchor.json",
+          "of": "data-resource",
+          "deviates": {
+            "jsg": "JSG cannot require particular keys in a map"
+          }
+        },
+        {
+          "id": "two-parents",
+          "label": "two up links",
+          "valid": false,
+          "json": "structures/linkset/examples/fail-two-parents.json",
+          "of": "data-resource",
+          "deviates": {
+            "jsg": "JSG cannot constrain particular keys in a map"
+          }
+        },
+        {
+          "id": "target-without-href",
+          "label": "link target without an href",
+          "valid": false,
+          "json": "structures/linkset/examples/fail-target-without-href.json",
+          "of": "data-resource"
+        }
+      ]
+    },
+    {
+      "id": "linkset-move-patch",
+      "title": "JSON Patch that moves a resource",
+      "group": "Core",
+      "mediaType": "application/json-patch+json",
+      "files": {
+        "json-schema": {
+          "schema": "structures/linkset-move-patch/schema.json",
+          "manifest": "manifests/linkset-move-patch.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/linkset-move-patch/schema.jsg",
+          "manifest": "manifests/linkset-move-patch.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "opaque-identifiers",
+          "label": "move between containers with opaque identifiers",
+          "valid": true,
+          "json": "structures/linkset-move-patch/examples/pass-opaque-identifiers.json",
+          "document": "main:lws10-core/Operations/moving-resources.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
+        },
+        {
+          "id": "new-identifier",
+          "label": "move where the server assigns a new identifier",
+          "valid": true,
+          "json": "structures/linkset-move-patch/examples/pass-new-identifier.json",
+          "document": "main:lws10-core/Operations/moving-resources.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
+        },
+        {
+          "id": "into-descendant",
+          "label": "move a container into its own descendant",
+          "valid": true,
+          "json": "structures/linkset-move-patch/examples/pass-into-descendant.json",
+          "comment": "Well formed; the server refuses it because of the state of the storage.",
+          "document": "main:lws10-core/Operations/moving-resources.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
+        },
+        {
+          "id": "no-value",
+          "label": "replace without a value",
+          "valid": false,
+          "json": "structures/linkset-move-patch/examples/fail-no-value.json",
+          "of": "opaque-identifiers"
+        },
+        {
+          "id": "other-link",
+          "label": "patch that does not touch the up link",
+          "valid": false,
+          "json": "structures/linkset-move-patch/examples/fail-other-link.json",
+          "of": "opaque-identifiers",
+          "deviates": {
+            "jsg": "JSG cannot require that an array includes a particular member"
+          }
+        }
+      ]
+    },
+    {
+      "id": "problem-details",
+      "title": "Problem details",
+      "group": "Core",
+      "mediaType": "application/problem+json",
+      "files": {
+        "json-schema": {
+          "schema": "structures/problem-details/schema.json",
+          "manifest": "manifests/problem-details.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/problem-details/schema.jsg",
+          "manifest": "manifests/problem-details.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "cycle",
+          "label": "a move would create a cycle",
+          "valid": true,
+          "json": "structures/problem-details/examples/pass-cycle.json",
+          "document": "main:lws10-core/Operations/moving-resources.md",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
+        },
+        {
+          "id": "status-out-of-range",
+          "label": "status is not an HTTP status code",
+          "valid": false,
+          "json": "structures/problem-details/examples/fail-status-out-of-range.json",
+          "of": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "notification",
+      "title": "Notification",
+      "group": "Core",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "note": "An activity's id is \"a string uniquely identifying the activity\", and the examples use bare UUIDs. Read as JSON-LD those are relative references, so the RDF name of an activity depends on where the notification was delivered. A urn:uuid: IRI would avoid that.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/notification/schema.json",
+          "manifest": "manifests/notification.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/notification/schema.jsg",
+          "manifest": "manifests/notification.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/notification/schema.shex",
+          "manifest": "manifests/notification.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/notification/schema.shacl.ttl",
+          "manifest": "manifests/notification.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "delete",
+          "label": "a resource was deleted",
+          "valid": true,
+          "json": "structures/notification/examples/pass-delete.json",
+          "document": "main:lws10-core/Notifications.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#envelope-properties",
+          "turtle": "structures/notification/examples/pass-delete.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
+        },
+        {
+          "id": "batch",
+          "label": "two activities in one notification",
+          "valid": true,
+          "json": "structures/notification/examples/pass-batch.json",
+          "document": "main:lws10-core/Notifications.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#batching",
+          "turtle": "structures/notification/examples/pass-batch.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
+        },
+        {
+          "id": "move",
+          "label": "a resource was moved",
+          "valid": true,
+          "json": "structures/notification/examples/pass-move.json",
+          "basis": "Activity Types: Move, with origin and target",
+          "of": "delete",
+          "authored": true,
+          "turtle": "structures/notification/examples/pass-move.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
+        },
+        {
+          "id": "no-storage",
+          "label": "storage is missing",
+          "valid": false,
+          "json": "structures/notification/examples/fail-no-storage.json",
+          "of": "delete",
+          "turtle": "structures/notification/examples/fail-no-storage.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
+        },
+        {
+          "id": "no-published",
+          "label": "activity without a published time",
+          "valid": false,
+          "json": "structures/notification/examples/fail-no-published.json",
+          "of": "delete",
+          "turtle": "structures/notification/examples/fail-no-published.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
+        },
+        {
+          "id": "object-without-type",
+          "label": "activity object without a type",
+          "valid": false,
+          "json": "structures/notification/examples/fail-object-without-type.json",
+          "of": "delete",
+          "turtle": "structures/notification/examples/fail-object-without-type.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
+        },
+        {
+          "id": "published-not-datetime",
+          "label": "published is a date, not a date-time",
+          "valid": false,
+          "json": "structures/notification/examples/fail-published-not-datetime.json",
+          "of": "delete",
+          "turtle": "structures/notification/examples/fail-published-not-datetime.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
+        }
+      ]
+    },
+    {
+      "id": "webhook-subscription-request",
+      "title": "Webhook subscription request",
+      "group": "Core",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "issue": "The LWS context scopes \"inbox\" to AccessGrant and AccessRequest only, so the REQUIRED inbox of a webhook subscription is dropped when the request is read as JSON-LD.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/webhook-subscription-request/schema.json",
+          "manifest": "manifests/webhook-subscription-request.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/webhook-subscription-request/schema.jsg",
+          "manifest": "manifests/webhook-subscription-request.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/webhook-subscription-request/schema.shex",
+          "manifest": "manifests/webhook-subscription-request.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/webhook-subscription-request/schema.shacl.ttl",
+          "manifest": "manifests/webhook-subscription-request.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "core",
+          "label": "subscription request in lws10-core",
+          "valid": true,
+          "json": "structures/webhook-subscription-request/examples/pass-core.json",
+          "document": "main:lws10-core/Notifications.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#subscription-request",
+          "turtle": "structures/webhook-subscription-request/examples/pass-core.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START",
+          "lost": [
+            "Dropping property that did not expand into an absolute IRI or keyword. \"inbox\""
+          ]
+        },
+        {
+          "id": "with-expiry",
+          "label": "subscription request with an expiry",
+          "valid": true,
+          "json": "structures/webhook-subscription-request/examples/pass-with-expiry.json",
+          "document": "main:lws10-notifications-webhook/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-notifications-webhook/#webhook-subscription",
+          "turtle": "structures/webhook-subscription-request/examples/pass-with-expiry.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START",
+          "lost": [
+            "Dropping property that did not expand into an absolute IRI or keyword. \"inbox\""
+          ]
+        },
+        {
+          "id": "no-topic",
+          "label": "topic is missing",
+          "valid": false,
+          "json": "structures/webhook-subscription-request/examples/fail-no-topic.json",
+          "of": "with-expiry",
+          "turtle": "structures/webhook-subscription-request/examples/fail-no-topic.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START",
+          "lost": [
+            "Dropping property that did not expand into an absolute IRI or keyword. \"inbox\""
+          ]
+        },
+        {
+          "id": "no-inbox",
+          "label": "inbox is missing",
+          "valid": false,
+          "json": "structures/webhook-subscription-request/examples/fail-no-inbox.json",
+          "of": "with-expiry",
+          "deviates": {
+            "shex": "the LWS context drops inbox from every webhook subscription, so it cannot be required",
+            "shacl": "the LWS context drops inbox from every webhook subscription, so it cannot be required"
+          },
+          "turtle": "structures/webhook-subscription-request/examples/fail-no-inbox.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START"
+        },
+        {
+          "id": "expires-not-datetime",
+          "label": "expires is not a date-time",
+          "valid": false,
+          "json": "structures/webhook-subscription-request/examples/fail-expires-not-datetime.json",
+          "of": "with-expiry",
+          "turtle": "structures/webhook-subscription-request/examples/fail-expires-not-datetime.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START",
+          "lost": [
+            "Dropping property that did not expand into an absolute IRI or keyword. \"inbox\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "webhook-subscription-response",
+      "title": "Webhook subscription response",
+      "group": "Core",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "files": {
+        "json-schema": {
+          "schema": "structures/webhook-subscription-response/schema.json",
+          "manifest": "manifests/webhook-subscription-response.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/webhook-subscription-response/schema.jsg",
+          "manifest": "manifests/webhook-subscription-response.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/webhook-subscription-response/schema.shex",
+          "manifest": "manifests/webhook-subscription-response.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/webhook-subscription-response/schema.shacl.ttl",
+          "manifest": "manifests/webhook-subscription-response.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "created",
+          "label": "subscription created",
+          "valid": true,
+          "json": "structures/webhook-subscription-response/examples/pass-created.json",
+          "document": "main:lws10-notifications-webhook/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-notifications-webhook/#webhook-subscription",
+          "turtle": "structures/webhook-subscription-response/examples/pass-created.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START"
+        },
+        {
+          "id": "no-subscription",
+          "label": "subscription URL is missing",
+          "valid": false,
+          "json": "structures/webhook-subscription-response/examples/fail-no-subscription.json",
+          "of": "created",
+          "turtle": "structures/webhook-subscription-response/examples/fail-no-subscription.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START"
+        }
+      ]
+    },
+    {
+      "id": "access-request",
+      "title": "Access request",
+      "group": "Access",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "files": {
+        "json-schema": {
+          "schema": "structures/access-request/schema.json",
+          "manifest": "manifests/access-request.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/access-request/schema.jsg",
+          "manifest": "manifests/access-request.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/access-request/schema.shex",
+          "manifest": "manifests/access-request.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/access-request/schema.shacl.ttl",
+          "manifest": "manifests/access-request.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "read-create",
+          "label": "request to read and create",
+          "valid": true,
+          "json": "structures/access-request/examples/pass-read-create.json",
+          "document": "main:lws10-access/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-access/#access-data-model",
+          "turtle": "structures/access-request/examples/pass-read-create.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        },
+        {
+          "id": "odrl-profile",
+          "label": "request in the ODRL profile",
+          "valid": true,
+          "json": "structures/access-request/examples/pass-odrl-profile.json",
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#introduction",
+          "turtle": "structures/access-request/examples/pass-odrl-profile.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        },
+        {
+          "id": "purposes",
+          "label": "any of several purposes",
+          "valid": true,
+          "json": "structures/access-request/examples/pass-purposes.json",
+          "of": "read-create",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-purpose",
+          "turtle": "structures/access-request/examples/pass-purposes.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        },
+        {
+          "id": "several-targets",
+          "label": "a resource and a collection",
+          "valid": true,
+          "json": "structures/access-request/examples/pass-several-targets.json",
+          "of": "read-create",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#odrl-target",
+          "turtle": "structures/access-request/examples/pass-several-targets.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        },
+        {
+          "id": "no-storage",
+          "label": "storage is missing",
+          "valid": false,
+          "json": "structures/access-request/examples/fail-no-storage.json",
+          "of": "read-create",
+          "turtle": "structures/access-request/examples/fail-no-storage.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        },
+        {
+          "id": "no-assignee",
+          "label": "permission without an assignee",
+          "valid": false,
+          "json": "structures/access-request/examples/fail-no-assignee.json",
+          "of": "read-create",
+          "turtle": "structures/access-request/examples/fail-no-assignee.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        },
+        {
+          "id": "unknown-action",
+          "label": "action that the profile does not define",
+          "valid": false,
+          "json": "structures/access-request/examples/fail-unknown-action.json",
+          "of": "read-create",
+          "turtle": "structures/access-request/examples/fail-unknown-action.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        },
+        {
+          "id": "agreement",
+          "label": "Agreement policy in a request",
+          "valid": false,
+          "json": "structures/access-request/examples/fail-agreement.json",
+          "of": "read-create",
+          "turtle": "structures/access-request/examples/fail-agreement.ttl",
+          "shapeMap": "<https://access.example/request/1>@START"
+        }
+      ]
+    },
+    {
+      "id": "access-grant",
+      "title": "Access grant",
+      "group": "Access",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "files": {
+        "json-schema": {
+          "schema": "structures/access-grant/schema.json",
+          "manifest": "manifests/access-grant.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/access-grant/schema.jsg",
+          "manifest": "manifests/access-grant.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/access-grant/schema.shex",
+          "manifest": "manifests/access-grant.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/access-grant/schema.shacl.ttl",
+          "manifest": "manifests/access-grant.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "read",
+          "label": "grant to read a project",
+          "valid": true,
+          "json": "structures/access-grant/examples/pass-read.json",
+          "document": "main:lws10-access/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-access/#access-data-model",
+          "turtle": "structures/access-grant/examples/pass-read.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "combined-constraints",
+          "label": "one client, before a date",
+          "valid": true,
+          "json": "structures/access-grant/examples/pass-combined-constraints.json",
+          "of": "read",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-combining",
+          "turtle": "structures/access-grant/examples/pass-combined-constraints.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "time-window",
+          "label": "within a time window",
+          "valid": true,
+          "json": "structures/access-grant/examples/pass-time-window.json",
+          "of": "read",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-temporal",
+          "turtle": "structures/access-grant/examples/pass-time-window.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "client",
+          "label": "from one client",
+          "valid": true,
+          "json": "structures/access-grant/examples/pass-client.json",
+          "of": "read",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-client",
+          "turtle": "structures/access-grant/examples/pass-client.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "single-resource",
+          "label": "on a single resource",
+          "valid": true,
+          "json": "structures/access-grant/examples/pass-single-resource.json",
+          "of": "read",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#target-resource",
+          "turtle": "structures/access-grant/examples/pass-single-resource.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "by-format",
+          "label": "on images in a collection",
+          "valid": true,
+          "json": "structures/access-grant/examples/pass-by-format.json",
+          "of": "read",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#refinement-format",
+          "turtle": "structures/access-grant/examples/pass-by-format.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "by-type",
+          "label": "on resources of given types in a collection",
+          "valid": true,
+          "json": "structures/access-grant/examples/pass-by-type.json",
+          "of": "read",
+          "graft": true,
+          "document": "main:lws10-odrl-profile/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#refinement-type",
+          "turtle": "structures/access-grant/examples/pass-by-type.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "no-assigner",
+          "label": "permission without an assigner",
+          "valid": false,
+          "json": "structures/access-grant/examples/fail-no-assigner.json",
+          "of": "read",
+          "turtle": "structures/access-grant/examples/fail-no-assigner.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "other-profile",
+          "label": "policy in another profile",
+          "valid": false,
+          "json": "structures/access-grant/examples/fail-other-profile.json",
+          "of": "read",
+          "turtle": "structures/access-grant/examples/fail-other-profile.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "collection-without-source",
+          "label": "asset collection without a source",
+          "valid": false,
+          "json": "structures/access-grant/examples/fail-collection-without-source.json",
+          "of": "read",
+          "turtle": "structures/access-grant/examples/fail-collection-without-source.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "unknown-operator",
+          "label": "operator that the profile does not define",
+          "valid": false,
+          "json": "structures/access-grant/examples/fail-unknown-operator.json",
+          "of": "read",
+          "turtle": "structures/access-grant/examples/fail-unknown-operator.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        },
+        {
+          "id": "untyped-date",
+          "label": "date constraint given as a plain string",
+          "valid": false,
+          "json": "structures/access-grant/examples/fail-untyped-date.json",
+          "of": "read",
+          "turtle": "structures/access-grant/examples/fail-untyped-date.ttl",
+          "shapeMap": "<https://access.example/grant/1>@START"
+        }
+      ]
+    },
+    {
+      "id": "odrl-profile-description",
+      "title": "ODRL profile description",
+      "group": "Access",
+      "mediaType": "application/ld+json",
+      "files": {
+        "json-schema": {
+          "schema": "structures/odrl-profile-description/schema.json",
+          "manifest": "manifests/odrl-profile-description.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/odrl-profile-description/schema.jsg",
+          "manifest": "manifests/odrl-profile-description.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/odrl-profile-description/schema.shex",
+          "manifest": "manifests/odrl-profile-description.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/odrl-profile-description/schema.shacl.ttl",
+          "manifest": "manifests/odrl-profile-description.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "profile",
+          "label": "profile.jsonld",
+          "valid": true,
+          "json": "structures/odrl-profile-description/examples/pass-profile.json",
+          "document": "main:lws10-odrl-profile/profile.jsonld",
+          "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#profile-terms",
+          "turtle": "structures/odrl-profile-description/examples/pass-profile.ttl",
+          "shapeMap": "<https://www.w3.org/TR/lws10-odrl-profile/>@START"
+        },
+        {
+          "id": "action-without-includedIn",
+          "label": "action that is not included in another",
+          "valid": false,
+          "json": "structures/odrl-profile-description/examples/fail-action-without-includedIn.json",
+          "of": "profile",
+          "turtle": "structures/odrl-profile-description/examples/fail-action-without-includedIn.ttl",
+          "shapeMap": "<https://www.w3.org/TR/lws10-odrl-profile/>@START"
+        }
+      ]
+    },
+    {
+      "id": "type-index",
+      "title": "Type index",
+      "group": "Type index and search",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "issue": "The LWS context does not define TypeIndex, and scopes items and totalItems to Container, so this document yields no useful RDF. The Turtle here adds contexts/index-proposed.jsonld.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/type-index/schema.json",
+          "manifest": "manifests/type-index.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/type-index/schema.jsg",
+          "manifest": "manifests/type-index.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/type-index/schema.shex",
+          "manifest": "manifests/type-index.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/type-index/schema.shacl.ttl",
+          "manifest": "manifests/type-index.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "three-types",
+          "label": "page with three types",
+          "valid": true,
+          "json": "structures/type-index/examples/pass-three-types.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#type-index-get",
+          "turtle": "structures/type-index/examples/pass-three-types.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        },
+        {
+          "id": "two-types",
+          "label": "page with two types",
+          "valid": true,
+          "json": "structures/type-index/examples/pass-two-types.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
+          "turtle": "structures/type-index/examples/pass-two-types.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        },
+        {
+          "id": "no-totalItems",
+          "label": "totalItems is missing",
+          "valid": false,
+          "json": "structures/type-index/examples/fail-no-totalItems.json",
+          "of": "three-types",
+          "turtle": "structures/type-index/examples/fail-no-totalItems.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#items> _}@START"
+        },
+        {
+          "id": "items-are-strings",
+          "label": "items are strings instead of objects",
+          "valid": false,
+          "json": "structures/type-index/examples/fail-items-are-strings.json",
+          "of": "two-types",
+          "turtle": "structures/type-index/examples/fail-items-are-strings.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        }
+      ]
+    },
+    {
+      "id": "type-search-query",
+      "title": "Type search filter",
+      "group": "Type index and search",
+      "mediaType": "application/lws-query+json",
+      "note": "The spec says that a filter is plain JSON and not JSON-LD, so there is no RDF.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/type-search-query/schema.json",
+          "manifest": "manifests/type-search-query.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/type-search-query/schema.jsg",
+          "manifest": "manifests/type-search-query.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "or-group",
+          "label": "(schema:Person OR foaf:Person) AND lws:DataResource",
+          "valid": true,
+          "json": "structures/type-search-query/examples/pass-or-group.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#type-search-query"
+        },
+        {
+          "id": "two-types",
+          "label": "schema:Person AND lws:DataResource",
+          "valid": true,
+          "json": "structures/type-search-query/examples/pass-two-types.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples"
+        },
+        {
+          "id": "containers",
+          "label": "containers",
+          "valid": true,
+          "json": "structures/type-search-query/examples/pass-containers.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples"
+        },
+        {
+          "id": "relation",
+          "label": "with an indexed relation",
+          "valid": true,
+          "json": "structures/type-search-query/examples/pass-relation.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples"
+        },
+        {
+          "id": "no-constraint",
+          "label": "empty array, which is no constraint",
+          "valid": true,
+          "json": "structures/type-search-query/examples/pass-no-constraint.json",
+          "basis": "\"A filter key whose entire value is an empty array expresses no constraint\"",
+          "of": "containers",
+          "authored": true
+        },
+        {
+          "id": "ignored-context",
+          "label": "with an \"@context\", which is ignored",
+          "valid": true,
+          "json": "structures/type-search-query/examples/pass-ignored-context.json",
+          "basis": "\"A member whose name begins with @ … MUST be ignored\"",
+          "of": "containers",
+          "authored": true,
+          "deviates": {
+            "jsg": "a JSG map has one type for all of its values, so it cannot ignore some keys"
+          }
+        },
+        {
+          "id": "empty-group",
+          "label": "empty OR group",
+          "valid": false,
+          "json": "structures/type-search-query/examples/fail-empty-group.json",
+          "of": "or-group"
+        },
+        {
+          "id": "type-not-array",
+          "label": "type is not an array",
+          "valid": false,
+          "json": "structures/type-search-query/examples/fail-type-not-array.json",
+          "of": "containers"
+        },
+        {
+          "id": "relative-iri",
+          "label": "type is not an absolute IRI",
+          "valid": false,
+          "json": "structures/type-search-query/examples/fail-relative-iri.json",
+          "of": "containers"
+        }
+      ]
+    },
+    {
+      "id": "type-search-result",
+      "title": "Type search result",
+      "group": "Type index and search",
+      "mediaType": "application/ld+json; profile=\"https://www.w3.org/ns/lws/v1\"",
+      "issue": "The LWS context does not define ContainerPage, and scopes items and totalItems to Container, so this document yields no useful RDF. The Turtle here adds contexts/index-proposed.jsonld.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/type-search-result/schema.json",
+          "manifest": "manifests/type-search-result.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/type-search-result/schema.jsg",
+          "manifest": "manifests/type-search-result.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/type-search-result/schema.shex",
+          "manifest": "manifests/type-search-result.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/type-search-result/schema.shacl.ttl",
+          "manifest": "manifests/type-search-result.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "people",
+          "label": "three people",
+          "valid": true,
+          "json": "structures/type-search-result/examples/pass-people.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
+          "turtle": "structures/type-search-result/examples/pass-people.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        },
+        {
+          "id": "containers",
+          "label": "two containers",
+          "valid": true,
+          "json": "structures/type-search-result/examples/pass-containers.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
+          "turtle": "structures/type-search-result/examples/pass-containers.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        },
+        {
+          "id": "or-group",
+          "label": "matches for either of two types",
+          "valid": true,
+          "json": "structures/type-search-result/examples/pass-or-group.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
+          "turtle": "structures/type-search-result/examples/pass-or-group.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        },
+        {
+          "id": "relation",
+          "label": "matches for an indexed relation",
+          "valid": true,
+          "json": "structures/type-search-result/examples/pass-relation.json",
+          "document": "main:lws10-index/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
+          "turtle": "structures/type-search-result/examples/pass-relation.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        },
+        {
+          "id": "item-without-type",
+          "label": "item without a type",
+          "valid": false,
+          "json": "structures/type-search-result/examples/fail-item-without-type.json",
+          "of": "people",
+          "turtle": "structures/type-search-result/examples/fail-item-without-type.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        },
+        {
+          "id": "container-instead-of-page",
+          "label": "Container instead of ContainerPage",
+          "valid": false,
+          "json": "structures/type-search-result/examples/fail-container-instead-of-page.json",
+          "of": "people",
+          "turtle": "structures/type-search-result/examples/fail-container-instead-of-page.ttl",
+          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
+        }
+      ]
+    },
+    {
+      "id": "protected-resource-metadata",
+      "title": "Protected resource metadata",
+      "group": "Authorization",
+      "mediaType": "application/json",
+      "files": {
+        "json-schema": {
+          "schema": "structures/protected-resource-metadata/schema.json",
+          "manifest": "manifests/protected-resource-metadata.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/protected-resource-metadata/schema.jsg",
+          "manifest": "manifests/protected-resource-metadata.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "photo",
+          "label": "metadata of a photo",
+          "valid": true,
+          "json": "structures/protected-resource-metadata/examples/pass-photo.json",
+          "document": "main:lws10-oauth/Authorization.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-protected-resource-metadata"
+        },
+        {
+          "id": "no-authorization-servers",
+          "label": "authorization_servers is missing",
+          "valid": false,
+          "json": "structures/protected-resource-metadata/examples/fail-no-authorization-servers.json",
+          "of": "photo"
+        },
+        {
+          "id": "empty-authorization-servers",
+          "label": "authorization_servers is empty",
+          "valid": false,
+          "json": "structures/protected-resource-metadata/examples/fail-empty-authorization-servers.json",
+          "of": "photo"
+        }
+      ]
+    },
+    {
+      "id": "authorization-server-metadata",
+      "title": "Authorization server metadata",
+      "group": "Authorization",
+      "mediaType": "application/json",
+      "files": {
+        "json-schema": {
+          "schema": "structures/authorization-server-metadata/schema.json",
+          "manifest": "manifests/authorization-server-metadata.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/authorization-server-metadata/schema.jsg",
+          "manifest": "manifests/authorization-server-metadata.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "metadata",
+          "label": "metadata of an authorization server",
+          "valid": true,
+          "json": "structures/authorization-server-metadata/examples/pass-metadata.json",
+          "document": "main:lws10-oauth/Authorization.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-server-metadata"
+        },
+        {
+          "id": "no-https",
+          "label": "https is not a supported subject identifier type",
+          "valid": false,
+          "json": "structures/authorization-server-metadata/examples/fail-no-https.json",
+          "of": "metadata",
+          "deviates": {
+            "jsg": "JSG cannot require that an array includes a particular value"
+          }
+        },
+        {
+          "id": "no-token-endpoint",
+          "label": "token_endpoint is missing",
+          "valid": false,
+          "json": "structures/authorization-server-metadata/examples/fail-no-token-endpoint.json",
+          "of": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "token-response",
+      "title": "Access token response",
+      "group": "Authorization",
+      "mediaType": "application/json",
+      "issue": "The example omits issued_token_type, which RFC 8693 section 2.2.1 requires in a token exchange response. The schemas follow lws10-oauth, which refers only to RFC 6749 section 5.1.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/token-response/schema.json",
+          "manifest": "manifests/token-response.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/token-response/schema.jsg",
+          "manifest": "manifests/token-response.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "bearer",
+          "label": "bearer token",
+          "valid": true,
+          "json": "structures/token-response/examples/pass-bearer.json",
+          "document": "main:lws10-oauth/Authorization.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-token-exchange-successful-response"
+        },
+        {
+          "id": "no-token-type",
+          "label": "token_type is missing",
+          "valid": false,
+          "json": "structures/token-response/examples/fail-no-token-type.json",
+          "of": "bearer"
+        }
+      ]
+    },
+    {
+      "id": "token-error",
+      "title": "Token error response",
+      "group": "Authorization",
+      "mediaType": "application/json",
+      "files": {
+        "json-schema": {
+          "schema": "structures/token-error/schema.json",
+          "manifest": "manifests/token-error.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/token-error/schema.jsg",
+          "manifest": "manifests/token-error.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "invalid-request",
+          "label": "invalid request",
+          "valid": true,
+          "json": "structures/token-error/examples/pass-invalid-request.json",
+          "document": "main:lws10-oauth/Authorization.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-token-exchange-error-response"
+        },
+        {
+          "id": "invalid-target",
+          "label": "resource outside the server's realms",
+          "valid": true,
+          "json": "structures/token-error/examples/pass-invalid-target.json",
+          "basis": "Token Exchange Request: \"using the invalid_target error code\"",
+          "of": "invalid-request",
+          "authored": true
+        },
+        {
+          "id": "unknown-error",
+          "label": "unregistered error code",
+          "valid": false,
+          "json": "structures/token-error/examples/fail-unknown-error.json",
+          "of": "invalid-request"
+        }
+      ]
+    },
+    {
+      "id": "access-token-claims",
+      "title": "Access token claims",
+      "group": "Authorization",
+      "mediaType": "application/at+jwt (payload)",
+      "files": {
+        "json-schema": {
+          "schema": "structures/access-token-claims/schema.json",
+          "manifest": "manifests/access-token-claims.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/access-token-claims/schema.jsg",
+          "manifest": "manifests/access-token-claims.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "agent",
+          "label": "access token for an agent",
+          "valid": true,
+          "json": "structures/access-token-claims/examples/pass-agent.json",
+          "document": "main:lws10-oauth/Authorization.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-access-token"
+        },
+        {
+          "id": "no-jti",
+          "label": "jti is missing",
+          "valid": false,
+          "json": "structures/access-token-claims/examples/fail-no-jti.json",
+          "of": "agent"
+        },
+        {
+          "id": "sub-not-uri",
+          "label": "sub is not a URI",
+          "valid": false,
+          "json": "structures/access-token-claims/examples/fail-sub-not-uri.json",
+          "of": "agent"
+        }
+      ]
+    },
+    {
+      "id": "jose-header",
+      "title": "JOSE header",
+      "group": "Authorization",
+      "mediaType": "application/jwt (header)",
+      "files": {
+        "json-schema": {
+          "schema": "structures/jose-header/schema.json",
+          "manifest": "manifests/jose-header.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/jose-header/schema.jsg",
+          "manifest": "manifests/jose-header.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "access-token",
+          "label": "of an access token",
+          "valid": true,
+          "json": "structures/jose-header/examples/pass-access-token.json",
+          "document": "main:lws10-oauth/Authorization.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-access-token"
+        },
+        {
+          "id": "openid",
+          "label": "of an OpenID Connect ID Token",
+          "valid": true,
+          "json": "structures/jose-header/examples/pass-openid.json",
+          "document": "main:lws10-authn-openid/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-openid/#example-id-token"
+        },
+        {
+          "id": "ssi-cid",
+          "label": "of a self-issued credential",
+          "valid": true,
+          "json": "structures/jose-header/examples/pass-ssi-cid.json",
+          "document": "main:lws10-authn-ssi-cid/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-cid/#example-authentication-token"
+        },
+        {
+          "id": "did-key",
+          "label": "of a did:key credential",
+          "valid": true,
+          "json": "structures/jose-header/examples/pass-did-key.json",
+          "document": "main:lws10-authn-ssi-did-key/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-did-key/#example-authentication-token"
+        },
+        {
+          "id": "alg-none",
+          "label": "unsigned token",
+          "valid": false,
+          "json": "structures/jose-header/examples/fail-alg-none.json",
+          "of": "ssi-cid"
+        }
+      ]
+    },
+    {
+      "id": "id-token-claims",
+      "title": "OpenID Connect ID Token claims",
+      "group": "Authentication",
+      "mediaType": "application/jwt (payload)",
+      "files": {
+        "json-schema": {
+          "schema": "structures/id-token-claims/schema.json",
+          "manifest": "manifests/id-token-claims.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/id-token-claims/schema.jsg",
+          "manifest": "manifests/id-token-claims.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "end-user",
+          "label": "ID Token for an end user",
+          "valid": true,
+          "json": "structures/id-token-claims/examples/pass-end-user.json",
+          "document": "main:lws10-authn-openid/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-openid/#example-id-token"
+        },
+        {
+          "id": "no-azp",
+          "label": "azp is missing",
+          "valid": false,
+          "json": "structures/id-token-claims/examples/fail-no-azp.json",
+          "of": "end-user"
+        }
+      ]
+    },
+    {
+      "id": "self-issued-claims",
+      "title": "Self-issued credential claims",
+      "group": "Authentication",
+      "mediaType": "application/jwt (payload)",
+      "files": {
+        "json-schema": {
+          "schema": "structures/self-issued-claims/schema.json",
+          "manifest": "manifests/self-issued-claims.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/self-issued-claims/schema.jsg",
+          "manifest": "manifests/self-issued-claims.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "agent",
+          "label": "credential issued by an agent",
+          "valid": true,
+          "json": "structures/self-issued-claims/examples/pass-agent.json",
+          "document": "main:lws10-authn-ssi-cid/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-cid/#example-authentication-token"
+        },
+        {
+          "id": "no-exp",
+          "label": "exp is missing",
+          "valid": false,
+          "json": "structures/self-issued-claims/examples/fail-no-exp.json",
+          "of": "agent"
+        },
+        {
+          "id": "different-issuer",
+          "label": "iss differs from sub",
+          "valid": false,
+          "json": "structures/self-issued-claims/examples/fail-different-issuer.json",
+          "of": "agent",
+          "deviates": {
+            "json-schema": "JSON Schema cannot compare two members",
+            "jsg": "JSG cannot compare two members"
+          }
+        }
+      ]
+    },
+    {
+      "id": "did-key-claims",
+      "title": "did:key credential claims",
+      "group": "Authentication",
+      "mediaType": "application/jwt (payload)",
+      "files": {
+        "json-schema": {
+          "schema": "structures/did-key-claims/schema.json",
+          "manifest": "manifests/did-key-claims.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/did-key-claims/schema.jsg",
+          "manifest": "manifests/did-key-claims.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "agent",
+          "label": "credential issued by an agent",
+          "valid": true,
+          "json": "structures/did-key-claims/examples/pass-agent.json",
+          "document": "main:lws10-authn-ssi-did-key/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-did-key/#example-authentication-token"
+        },
+        {
+          "id": "https-subject",
+          "label": "sub is not a did:key",
+          "valid": false,
+          "json": "structures/did-key-claims/examples/fail-https-subject.json",
+          "of": "agent"
+        }
+      ]
+    },
+    {
+      "id": "agent-cid-document",
+      "title": "Agent's controlled identifier document",
+      "group": "Authentication",
+      "mediaType": "application/cid",
+      "files": {
+        "json-schema": {
+          "schema": "structures/agent-cid-document/schema.json",
+          "manifest": "manifests/agent-cid-document.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/agent-cid-document/schema.jsg",
+          "manifest": "manifests/agent-cid-document.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/agent-cid-document/schema.shex",
+          "manifest": "manifests/agent-cid-document.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/agent-cid-document/schema.shacl.ttl",
+          "manifest": "manifests/agent-cid-document.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "openid-provider",
+          "label": "names an OpenID provider",
+          "valid": true,
+          "json": "structures/agent-cid-document/examples/pass-openid-provider.json",
+          "document": "main:lws10-authn-openid/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-openid/#example-cid",
+          "turtle": "structures/agent-cid-document/examples/pass-openid-provider.ttl",
+          "shapeMap": "<https://id.example/end-user>@START"
+        },
+        {
+          "id": "json-web-key",
+          "label": "has an authentication key",
+          "valid": true,
+          "json": "structures/agent-cid-document/examples/pass-json-web-key.json",
+          "document": "main:lws10-authn-ssi-cid/index.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-cid/#example-cid",
+          "turtle": "structures/agent-cid-document/examples/pass-json-web-key.ttl",
+          "shapeMap": "<https://id.example/agent>@START"
+        },
+        {
+          "id": "no-id",
+          "label": "id is missing",
+          "valid": false,
+          "json": "structures/agent-cid-document/examples/fail-no-id.json",
+          "of": "json-web-key",
+          "turtle": "structures/agent-cid-document/examples/fail-no-id.ttl",
+          "shapeMap": "{FOCUS <https://w3id.org/security#authenticationMethod> _}@START"
+        },
+        {
+          "id": "key-without-controller",
+          "label": "verification method without a controller",
+          "valid": false,
+          "json": "structures/agent-cid-document/examples/fail-key-without-controller.json",
+          "of": "json-web-key",
+          "turtle": "structures/agent-cid-document/examples/fail-key-without-controller.ttl",
+          "shapeMap": "<https://id.example/agent>@START"
+        }
+      ]
+    },
+    {
+      "id": "pr96-web-cid-document",
+      "title": "Web-CID Agent Document",
+      "group": "Pull requests",
+      "mediaType": "application/cid",
+      "pull": 96,
+      "files": {
+        "json-schema": {
+          "schema": "structures/pr96-web-cid-document/schema.json",
+          "manifest": "manifests/pr96-web-cid-document.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/pr96-web-cid-document/schema.jsg",
+          "manifest": "manifests/pr96-web-cid-document.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/pr96-web-cid-document/schema.shex",
+          "manifest": "manifests/pr96-web-cid-document.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/pr96-web-cid-document/schema.shacl.ttl",
+          "manifest": "manifests/pr96-web-cid-document.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "simple",
+          "label": "simple agent document",
+          "valid": true,
+          "json": "structures/pr96-web-cid-document/examples/pass-simple.json",
+          "document": "96:ident-cid-web/index.html",
+          "turtle": "structures/pr96-web-cid-document/examples/pass-simple.ttl",
+          "shapeMap": "<https://example.org/doc01#agent>@START"
+        },
+        {
+          "id": "document-metadata",
+          "label": "with metadata about the document",
+          "valid": true,
+          "json": "structures/pr96-web-cid-document/examples/pass-document-metadata.json",
+          "document": "96:ident-cid-web/index.html",
+          "turtle": "structures/pr96-web-cid-document/examples/pass-document-metadata.ttl",
+          "shapeMap": "<https://example.org/doc01#agent>@START"
+        },
+        {
+          "id": "verification-method",
+          "label": "with an authentication key",
+          "valid": true,
+          "json": "structures/pr96-web-cid-document/examples/pass-verification-method.json",
+          "document": "96:ident-cid-web/index.html",
+          "turtle": "structures/pr96-web-cid-document/examples/pass-verification-method.ttl",
+          "shapeMap": "<https://example.org/doc01#agent>@START"
+        },
+        {
+          "id": "openid-provider",
+          "label": "controlled by an OpenID provider",
+          "valid": true,
+          "json": "structures/pr96-web-cid-document/examples/pass-openid-provider.json",
+          "document": "96:ident-cid-web/index.html",
+          "turtle": "structures/pr96-web-cid-document/examples/pass-openid-provider.ttl",
+          "shapeMap": "<https://example.org/doc01#agent>@START"
+        },
+        {
+          "id": "no-id",
+          "label": "agent identifier is missing",
+          "valid": false,
+          "json": "structures/pr96-web-cid-document/examples/fail-no-id.json",
+          "of": "verification-method",
+          "turtle": "structures/pr96-web-cid-document/examples/fail-no-id.ttl",
+          "shapeMap": "{FOCUS <https://w3id.org/security#authenticationMethod> _}@START"
+        },
+        {
+          "id": "document-without-id",
+          "label": "isPrimaryTopicOf without an id",
+          "valid": false,
+          "json": "structures/pr96-web-cid-document/examples/fail-document-without-id.json",
+          "of": "verification-method",
+          "deviates": {
+            "jsg": "JSG cannot require particular keys in a map"
+          },
+          "turtle": "structures/pr96-web-cid-document/examples/fail-document-without-id.ttl",
+          "shapeMap": "<https://example.org/doc01#agent>@START"
+        }
+      ]
+    },
+    {
+      "id": "pr113-container-manifest",
+      "title": "Container manifest",
+      "group": "Pull requests",
+      "mediaType": "application/lws+json",
+      "pull": 113,
+      "note": "This PR has its own version of the LWS context, which maps totalItems, mediaType and modified to Activity Streams terms. The Turtle here uses that version.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/pr113-container-manifest/schema.json",
+          "manifest": "manifests/pr113-container-manifest.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/pr113-container-manifest/schema.jsg",
+          "manifest": "manifests/pr113-container-manifest.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/pr113-container-manifest/schema.shex",
+          "manifest": "manifests/pr113-container-manifest.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/pr113-container-manifest/schema.shacl.ttl",
+          "manifest": "manifests/pr113-container-manifest.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "two-resources",
+          "label": "manifest with two resources",
+          "valid": true,
+          "json": "structures/pr113-container-manifest/examples/pass-two-resources.json",
+          "document": "113:lws10-core/manifest-representation.md",
+          "turtle": "structures/pr113-container-manifest/examples/pass-two-resources.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "no-totalItems",
+          "label": "totalItems is missing",
+          "valid": false,
+          "json": "structures/pr113-container-manifest/examples/fail-no-totalItems.json",
+          "of": "two-resources",
+          "turtle": "structures/pr113-container-manifest/examples/fail-no-totalItems.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        },
+        {
+          "id": "no-media-type",
+          "label": "member without a mediaType",
+          "valid": false,
+          "json": "structures/pr113-container-manifest/examples/fail-no-media-type.json",
+          "of": "two-resources",
+          "turtle": "structures/pr113-container-manifest/examples/fail-no-media-type.ttl",
+          "shapeMap": "<https://storage.example/alice/notes/>@START"
+        }
+      ]
+    },
+    {
+      "id": "pr260-type-services",
+      "title": "Storage description with type services",
+      "group": "Pull requests",
+      "mediaType": "application/cid",
+      "pull": 260,
+      "note": "PR 260 adds TypeIndexService and TypeSearchService to the LWS context. The JSON is the example on main; what the PR changes is its RDF.",
+      "files": {
+        "json-schema": {
+          "schema": "structures/pr260-type-services/schema.json",
+          "manifest": "manifests/pr260-type-services.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/pr260-type-services/schema.jsg",
+          "manifest": "manifests/pr260-type-services.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/pr260-type-services/schema.shex",
+          "manifest": "manifests/pr260-type-services.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/pr260-type-services/schema.shacl.ttl",
+          "manifest": "manifests/pr260-type-services.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "full",
+          "label": "storage description, read with the PR's context",
+          "valid": true,
+          "json": "structures/pr260-type-services/examples/pass-full.json",
+          "document": "main:lws10-core/Discovery.html",
+          "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-resource",
+          "turtle": "structures/pr260-type-services/examples/pass-full.ttl",
+          "shapeMap": "<https://storage.example/>@START",
+          "lost": [
+            "Type that is not in the context, read as a relative reference: \"DataSharingService\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"format\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"source\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"target\""
+          ]
+        },
+        {
+          "id": "no-type-index",
+          "label": "no type index service",
+          "valid": false,
+          "json": "structures/pr260-type-services/examples/fail-no-type-index.json",
+          "of": "full",
+          "deviates": {
+            "jsg": "JSG cannot require that an array includes a particular member"
+          },
+          "turtle": "structures/pr260-type-services/examples/fail-no-type-index.ttl",
+          "shapeMap": "<https://storage.example/>@START",
+          "lost": [
+            "Type that is not in the context, read as a relative reference: \"DataSharingService\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"format\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"source\"",
+            "Dropping property that did not expand into an absolute IRI or keyword. \"target\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pr284-streaming-subscription-request",
+      "title": "HTTP streaming subscription request",
+      "group": "Pull requests",
+      "mediaType": "application/lws+json",
+      "pull": 284,
+      "files": {
+        "json-schema": {
+          "schema": "structures/pr284-streaming-subscription-request/schema.json",
+          "manifest": "manifests/pr284-streaming-subscription-request.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/pr284-streaming-subscription-request/schema.jsg",
+          "manifest": "manifests/pr284-streaming-subscription-request.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/pr284-streaming-subscription-request/schema.shex",
+          "manifest": "manifests/pr284-streaming-subscription-request.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/pr284-streaming-subscription-request/schema.shacl.ttl",
+          "manifest": "manifests/pr284-streaming-subscription-request.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "one-topic",
+          "label": "subscribe to one resource",
+          "valid": true,
+          "json": "structures/pr284-streaming-subscription-request/examples/pass-one-topic.json",
+          "document": "284:lws10-notifications-http-streaming/index.html",
+          "turtle": "structures/pr284-streaming-subscription-request/examples/pass-one-topic.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
+        },
+        {
+          "id": "no-topic",
+          "label": "topic is missing",
+          "valid": false,
+          "json": "structures/pr284-streaming-subscription-request/examples/fail-no-topic.json",
+          "of": "one-topic",
+          "turtle": "structures/pr284-streaming-subscription-request/examples/fail-no-topic.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
+        }
+      ]
+    },
+    {
+      "id": "pr284-streaming-subscription-response",
+      "title": "HTTP streaming subscription response",
+      "group": "Pull requests",
+      "mediaType": "application/lws+json",
+      "pull": 284,
+      "files": {
+        "json-schema": {
+          "schema": "structures/pr284-streaming-subscription-response/schema.json",
+          "manifest": "manifests/pr284-streaming-subscription-response.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/pr284-streaming-subscription-response/schema.jsg",
+          "manifest": "manifests/pr284-streaming-subscription-response.jsg.yaml"
+        },
+        "shex": {
+          "schema": "structures/pr284-streaming-subscription-response/schema.shex",
+          "manifest": "manifests/pr284-streaming-subscription-response.shex.yaml"
+        },
+        "shacl": {
+          "schema": "structures/pr284-streaming-subscription-response/schema.shacl.ttl",
+          "manifest": "manifests/pr284-streaming-subscription-response.shacl.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "created",
+          "label": "subscription created",
+          "valid": true,
+          "json": "structures/pr284-streaming-subscription-response/examples/pass-created.json",
+          "document": "284:lws10-notifications-http-streaming/index.html",
+          "turtle": "structures/pr284-streaming-subscription-response/examples/pass-created.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
+        },
+        {
+          "id": "no-outbox",
+          "label": "outbox is missing",
+          "valid": false,
+          "json": "structures/pr284-streaming-subscription-response/examples/fail-no-outbox.json",
+          "of": "created",
+          "turtle": "structures/pr284-streaming-subscription-response/examples/fail-no-outbox.ttl",
+          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
+        }
+      ]
+    },
+    {
+      "id": "pr345-authorization-details",
+      "title": "Authorization details stating a purpose",
+      "group": "Pull requests",
+      "mediaType": "application/json",
+      "pull": 345,
+      "files": {
+        "json-schema": {
+          "schema": "structures/pr345-authorization-details/schema.json",
+          "manifest": "manifests/pr345-authorization-details.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/pr345-authorization-details/schema.jsg",
+          "manifest": "manifests/pr345-authorization-details.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "research",
+          "label": "purpose of research",
+          "valid": true,
+          "json": "structures/pr345-authorization-details/examples/pass-research.json",
+          "document": "345:lws10-odrl-profile/index.html"
+        },
+        {
+          "id": "no-purpose",
+          "label": "purpose is missing",
+          "valid": false,
+          "json": "structures/pr345-authorization-details/examples/fail-no-purpose.json",
+          "of": "research"
+        },
+        {
+          "id": "two-purposes",
+          "label": "two objects of this type",
+          "valid": false,
+          "json": "structures/pr345-authorization-details/examples/fail-two-purposes.json",
+          "of": "research",
+          "deviates": {
+            "jsg": "JSG cannot limit how many array members match one alternative"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pr346-id-token-claims",
+      "title": "ID Token claims with the server in the audience",
+      "group": "Pull requests",
+      "mediaType": "application/jwt (payload)",
+      "pull": 346,
+      "files": {
+        "json-schema": {
+          "schema": "structures/pr346-id-token-claims/schema.json",
+          "manifest": "manifests/pr346-id-token-claims.json-schema.yaml"
+        },
+        "jsg": {
+          "schema": "structures/pr346-id-token-claims/schema.jsg",
+          "manifest": "manifests/pr346-id-token-claims.jsg.yaml"
+        }
+      },
+      "examples": [
+        {
+          "id": "end-user",
+          "label": "ID Token for an end user",
+          "valid": true,
+          "json": "structures/pr346-id-token-claims/examples/pass-end-user.json",
+          "document": "346:lws10-authn-openid/index.html"
+        },
+        {
+          "id": "client-only",
+          "label": "audience names only the client",
+          "valid": false,
+          "json": "structures/pr346-id-token-claims/examples/fail-client-only.json",
+          "of": "end-user"
+        }
+      ]
+    }
+  ]
+}

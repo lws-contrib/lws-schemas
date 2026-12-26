@@ -1,0 +1,212 @@
+- id: Container representation
+  schemaURL: ../structures/container-representation/schema.json
+  passes:
+    - id: container with two data resources
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            representations:
+              - format: text/plain
+                size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - DataResource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'
+    - id: response to reading a container
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            representations:
+              - format: text/plain
+                size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - DataResource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'
+    - id: first page of a paginated container
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/photos/
+        type: Container
+        totalItems: 150
+        items:
+          - type: DataResource
+            id: /alice/photos/vacation.jpg
+            representations:
+              - format: image/jpeg
+                size: 248392
+            modified: '2025-11-20T10:30:00Z'
+          - type: DataResource
+            id: /alice/photos/portrait.png
+            representations:
+              - format: image/png
+                size: 102400
+            modified: '2025-11-21T14:15:00Z'
+    - id: middle page of a paginated container
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/photos/
+        type: Container
+        totalItems: 150
+        items:
+          - type: DataResource
+            id: /alice/photos/sunset.jpg
+            representations:
+              - format: image/jpeg
+                size: 315000
+            modified: '2025-11-22T09:00:00Z'
+    - id: empty container
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 0
+        items: []
+    - id: item with a property exposed from its description resource
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            representations:
+              - format: text/plain
+                size: 47
+            modified: '2025-11-24T12:00:00Z'
+            http://www.w3.org/2000/01/rdf-schema#label: Shopping list
+          - type:
+              - DataResource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'
+  fails:
+    - id: totalItems is missing
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            representations:
+              - format: text/plain
+                size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - DataResource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'
+    - id: items is missing
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+    - id: data resource without representations
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - DataResource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'
+    - id: item whose type has neither DataResource nor Container
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            representations:
+              - format: text/plain
+                size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'
+    - id: representation without a media type
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            representations:
+              - size: 47
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - DataResource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'
+    - id: size is not an integer
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        id: /alice/notes/
+        type: Container
+        totalItems: 2
+        items:
+          - type: DataResource
+            id: /alice/notes/shoppinglist.txt
+            representations:
+              - format: text/plain
+                size: large
+            modified: '2025-11-24T12:00:00Z'
+          - type:
+              - DataResource
+              - http://example.org/customType
+            id: /alice/notes/todo.json
+            representations:
+              - format: application/json
+                size: 2048
+            modified: '2025-11-24T13:00:00Z'

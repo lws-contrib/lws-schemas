@@ -1,0 +1,11 @@
+@prefix did: <https://www.w3.org/ns/did#> .
+@prefix sec: <https://w3id.org/security#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<https://example.org/doc01#agent> foaf:isPrimaryTopicOf <https://example.org/doc01> ;
+  did:service [
+    a <https://example.org/serviceTypes#OpenIdProvider> ;
+    did:serviceEndpoint <https://example.org/>
+  ] .
+
+<https://example.org/doc01> sec:controller <https://example.org/doc00#provider> .

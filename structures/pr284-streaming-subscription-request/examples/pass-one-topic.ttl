@@ -1,0 +1,4 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+
+[] a lws:HttpStreamingSubscription ;
+  lws:topic <https://storage.example/st793u> .

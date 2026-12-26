@@ -1,0 +1,38 @@
+- id: JOSE header
+  schemaURL: ../structures/jose-header/schema.jsg
+  passes:
+    - id: of an access token
+      data:
+        kid: ec51c6b2
+        kty: EC
+        alg: ES256
+        crv: P-256
+        typ: at+jwt
+    - id: of an OpenID Connect ID Token
+      data:
+        typ: JWT
+        kid: 12dbe73a
+        kty: EC
+        alg: ES256
+        crv: P-256
+    - id: of a self-issued credential
+      data:
+        kid: c1f52577
+        kty: EC
+        alg: ES256
+        typ: JWT
+        crv: P-256
+    - id: of a did:key credential
+      data:
+        kty: EC
+        alg: ES256
+        typ: JWT
+        crv: P-256
+  fails:
+    - id: unsigned token
+      data:
+        kid: c1f52577
+        kty: EC
+        alg: none
+        typ: JWT
+        crv: P-256

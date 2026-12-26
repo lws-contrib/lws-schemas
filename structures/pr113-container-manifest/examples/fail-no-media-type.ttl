@@ -1,0 +1,17 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix as: <https://www.w3.org/ns/activitystreams#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://storage.example/alice/notes/> a lws:Container, lws:Resource ;
+  as:totalItems 2 ;
+  lws:items <https://storage.example/alice/notes/shoppinglist.txt>, <https://storage.example/alice/notes/todo.json> .
+
+<https://storage.example/alice/notes/shoppinglist.txt> a lws:Resource ;
+  schema:size "47"^^xsd:long ;
+  as:updated "2025-11-24T12:00:00Z"^^xsd:dateTime .
+
+<https://storage.example/alice/notes/todo.json> a <http://example.org/customType>, lws:Resource ;
+  schema:size "2048"^^xsd:long ;
+  as:mediaType "application/json" ;
+  as:updated "2025-11-24T13:00:00Z"^^xsd:dateTime .

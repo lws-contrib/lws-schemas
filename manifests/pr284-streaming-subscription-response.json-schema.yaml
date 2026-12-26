@@ -1,0 +1,17 @@
+- id: HTTP streaming subscription response
+  schemaURL: ../structures/pr284-streaming-subscription-response/schema.json
+  passes:
+    - id: subscription created
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+        type: HttpStreamingSubscription
+        subscription: https://notification.example/ise0sx
+        outbox: https://notification.example/mnmmkr
+  fails:
+    - id: outbox is missing
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+        type: HttpStreamingSubscription
+        subscription: https://notification.example/ise0sx

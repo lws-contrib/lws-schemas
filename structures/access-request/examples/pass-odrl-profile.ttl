@@ -1,0 +1,29 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix ldp: <http://www.w3.org/ns/ldp#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://access.example/request/1#policy> a odrl:Request ;
+  odrl:permission [
+    odrl:action odrl:read, lws:create ;
+    odrl:assignee <https://id.example/agent> ;
+    odrl:constraint [
+      odrl:leftOperand odrl:purpose ;
+      odrl:operator odrl:eq ;
+      odrl:rightOperand <https://purpose.example/collaboration>
+    ], [
+      odrl:leftOperand odrl:dateTime ;
+      odrl:operator odrl:lteq ;
+      odrl:rightOperand "2027-06-01T00:00:00Z"^^xsd:dateTime
+    ] ;
+    odrl:target [
+      a odrl:AssetCollection ;
+      odrl:source <https://storage.example/root/projects/>
+    ]
+  ] ;
+  odrl:profile <https://www.w3.org/TR/lws10-odrl-profile/> .
+
+<https://access.example/request/1> a lws:AccessRequest ;
+  ldp:inbox <https://id.example/agent/inbox> ;
+  lws:access <https://access.example/request/1#policy> ;
+  lws:storage <https://storage.example/> .

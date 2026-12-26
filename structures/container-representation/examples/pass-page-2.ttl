@@ -1,0 +1,15 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://storage.example/alice/photos/> a lws:Container ;
+  lws:items <https://storage.example/alice/photos/sunset.jpg> ;
+  lws:totalItems 150 .
+
+<https://storage.example/alice/photos/sunset.jpg> a lws:DataResource ;
+  dcterms:modified "2025-11-22T09:00:00Z"^^xsd:dateTime ;
+  lws:representations [
+    dcterms:format "image/jpeg" ;
+    schema:size "315000"^^xsd:long
+  ] .

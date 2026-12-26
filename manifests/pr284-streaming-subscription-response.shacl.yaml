@@ -1,0 +1,10 @@
+- schemaLabel: HTTP streaming subscription response
+  schemaURL: ../structures/pr284-streaming-subscription-response/schema.shacl.ttl
+  dataLabel: subscription created
+  dataURL: ../structures/pr284-streaming-subscription-response/examples/pass-created.ttl
+  status: conformant
+- schemaLabel: HTTP streaming subscription response
+  schemaURL: ../structures/pr284-streaming-subscription-response/schema.shacl.ttl
+  dataLabel: outbox is missing
+  dataURL: ../structures/pr284-streaming-subscription-response/examples/fail-no-outbox.ttl
+  status: nonconformant

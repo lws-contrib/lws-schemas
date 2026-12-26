@@ -1,0 +1,25 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://access.example/grant/1#policy> a odrl:Agreement ;
+  odrl:permission [
+    odrl:action odrl:read ;
+    odrl:assignee <https://id.example/agent> ;
+    odrl:assigner <https://id.example/owner> ;
+    odrl:constraint [
+      odrl:leftOperand odrl:purpose ;
+      odrl:operator odrl:eq ;
+      odrl:rightOperand <https://purpose.example/collaboration>
+    ], [
+      odrl:leftOperand odrl:dateTime ;
+      odrl:operator odrl:lteq ;
+      odrl:rightOperand "2026-06-09T10:00:00Z"^^xsd:dateTime
+    ] ;
+    odrl:target <https://storage.example/root/notes/note1>
+  ] ;
+  odrl:profile <https://www.w3.org/TR/lws10-odrl-profile/> .
+
+<https://access.example/grant/1> a lws:AccessGrant ;
+  lws:access <https://access.example/grant/1#policy> ;
+  lws:storage <https://storage.example/> .

@@ -1,0 +1,12 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix as: <https://www.w3.org/ns/activitystreams#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://receiver.example/hooks/ec4dcc48-6581-4232-81c9-584525a98693> a as:Delete ;
+  as:object <https://storage.example/alice/notes/shopping.txt> ;
+  as:origin <https://storage.example/alice/notes/> ;
+  as:published "2026-03-26T10:30:00Z"^^xsd:dateTime .
+
+[] a lws:Notification ;
+  lws:activity <https://receiver.example/hooks/ec4dcc48-6581-4232-81c9-584525a98693> ;
+  lws:storage <https://storage.example/> .

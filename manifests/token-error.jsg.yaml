@@ -1,0 +1,13 @@
+- id: Token error response
+  schemaURL: ../structures/token-error/schema.jsg
+  passes:
+    - id: invalid request
+      data:
+        error: invalid_request
+    - id: resource outside the server's realms
+      data:
+        error: invalid_target
+  fails:
+    - id: unregistered error code
+      data:
+        error: nope

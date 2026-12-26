@@ -1,0 +1,7 @@
+@prefix sec: <https://w3id.org/security#> .
+
+<https://example.org/doc01#agent> sec:authenticationMethod <https://example.org/doc01#key0> .
+
+<https://example.org/doc01#key0> a sec:Multikey ;
+  sec:controller <https://example.org/doc01#agent> ;
+  sec:publicKeyMultibase "z6MkmM42vxfqZQsv4ehtTjFFxQ4sQKS2w6WR7emozFAn5cxu"^^sec:multibase .

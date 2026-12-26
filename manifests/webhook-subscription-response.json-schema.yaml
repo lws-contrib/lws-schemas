@@ -1,0 +1,17 @@
+- id: Webhook subscription response
+  schemaURL: ../structures/webhook-subscription-response/schema.json
+  passes:
+    - id: subscription created
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+        type: WebhookSubscription
+        subscription: https://notification.example/subscriptions/9e8d7c6b5a4f
+        expires: '2026-06-09T12:00:00Z'
+  fails:
+    - id: subscription URL is missing
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+        type: WebhookSubscription
+        expires: '2026-06-09T12:00:00Z'

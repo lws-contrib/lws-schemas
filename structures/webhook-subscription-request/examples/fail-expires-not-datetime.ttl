@@ -1,0 +1,7 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a lws:WebhookSubscription ;
+  schema:expires "tomorrow"^^xsd:dateTime ;
+  lws:topic <https://storage.example/alice/notes/>, <https://storage.example/alice/profile> .

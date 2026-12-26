@@ -1,0 +1,20 @@
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: page with three types
+  dataURL: ../structures/type-index/examples/pass-three-types.ttl
+  status: conformant
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: page with two types
+  dataURL: ../structures/type-index/examples/pass-two-types.ttl
+  status: conformant
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: totalItems is missing
+  dataURL: ../structures/type-index/examples/fail-no-totalItems.ttl
+  status: nonconformant
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: items are strings instead of objects
+  dataURL: ../structures/type-index/examples/fail-items-are-strings.ttl
+  status: nonconformant

@@ -1,0 +1,17 @@
+- id: Authorization details stating a purpose
+  schemaURL: ../structures/pr345-authorization-details/schema.jsg
+  passes:
+    - id: purpose of research
+      data:
+        - type: https://www.w3.org/TR/lws10-odrl-profile/
+          purpose: https://purpose.example/research
+    - id: two objects of this type (jsg can't tell)
+      data:
+        - type: https://www.w3.org/TR/lws10-odrl-profile/
+          purpose: https://purpose.example/research
+        - type: https://www.w3.org/TR/lws10-odrl-profile/
+          purpose: https://purpose.example/marketing
+  fails:
+    - id: purpose is missing
+      data:
+        - type: https://www.w3.org/TR/lws10-odrl-profile/

@@ -1,0 +1,388 @@
+- id: Access grant
+  schemaURL: ../structures/access-grant/schema.jsg
+  passes:
+    - id: grant to read a project
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: one client, before a date
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2027-06-09T10:00:00Z'
+                      type: xsd:dateTime
+                  - leftOperand: client
+                    operator: eq
+                    rightOperand: https://app.example/client-id
+    - id: within a time window
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: dateTime
+                    operator: gteq
+                    rightOperand:
+                      '@value': '2027-03-09T12:00:00Z'
+                      type: xsd:dateTime
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2027-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: from one client
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: client
+                    operator: eq
+                    rightOperand: https://app.example/client-id
+    - id: on a single resource
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target: https://storage.example/root/notes/note1
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: on images in a collection
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/photos/
+                  refinement:
+                    - leftOperand: format
+                      operator: isAnyOf
+                      rightOperand:
+                        - image/jpeg
+                        - image/png
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: on resources of given types in a collection
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/music/
+                  refinement:
+                    - leftOperand: type
+                      operator: isAnyOf
+                      rightOperand:
+                        - id: https://type.example/Playlist
+                        - id: https://type.example/Song
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+  fails:
+    - id: permission without an assigner
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: policy in another profile
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://profile.example/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: asset collection without a source
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: operator that the profile does not define
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: like
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: date constraint given as a plain string
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/grant/1
+        type:
+          - AccessGrant
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/grant/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                assigner: https://id.example/owner
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand: '2026-06-09T10:00:00Z'

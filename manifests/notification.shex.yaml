@@ -1,0 +1,43 @@
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shex
+  dataLabel: a resource was deleted
+  dataURL: ../structures/notification/examples/pass-delete.ttl
+  queryMap: '{FOCUS <https://www.w3.org/ns/lws#activity> _}@START'
+  status: conformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shex
+  dataLabel: two activities in one notification
+  dataURL: ../structures/notification/examples/pass-batch.ttl
+  queryMap: '{FOCUS <https://www.w3.org/ns/lws#activity> _}@START'
+  status: conformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shex
+  dataLabel: a resource was moved
+  dataURL: ../structures/notification/examples/pass-move.ttl
+  queryMap: '{FOCUS <https://www.w3.org/ns/lws#activity> _}@START'
+  status: conformant
+  comment: 'Activity Types: Move, with origin and target'
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shex
+  dataLabel: storage is missing
+  dataURL: ../structures/notification/examples/fail-no-storage.ttl
+  queryMap: '{FOCUS <https://www.w3.org/ns/lws#activity> _}@START'
+  status: nonconformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shex
+  dataLabel: activity without a published time
+  dataURL: ../structures/notification/examples/fail-no-published.ttl
+  queryMap: '{FOCUS <https://www.w3.org/ns/lws#activity> _}@START'
+  status: nonconformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shex
+  dataLabel: activity object without a type
+  dataURL: ../structures/notification/examples/fail-object-without-type.ttl
+  queryMap: '{FOCUS <https://www.w3.org/ns/lws#activity> _}@START'
+  status: nonconformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shex
+  dataLabel: published is a date, not a date-time
+  dataURL: ../structures/notification/examples/fail-published-not-datetime.ttl
+  queryMap: '{FOCUS <https://www.w3.org/ns/lws#activity> _}@START'
+  status: nonconformant

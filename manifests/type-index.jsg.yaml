@@ -1,0 +1,37 @@
+- id: Type index
+  schemaURL: ../structures/type-index/schema.jsg
+  passes:
+    - id: page with three types
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: TypeIndex
+        totalItems: 142
+        items:
+          - id: https://schema.org/Person
+          - id: https://schema.org/Event
+          - id: https://schema.org/Message
+    - id: page with two types
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: TypeIndex
+        totalItems: 142
+        items:
+          - id: https://schema.org/Person
+          - id: https://schema.org/Event
+  fails:
+    - id: totalItems is missing
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: TypeIndex
+        items:
+          - id: https://schema.org/Person
+          - id: https://schema.org/Event
+          - id: https://schema.org/Message
+    - id: items are strings instead of objects
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: TypeIndex
+        totalItems: 142
+        items:
+          - https://schema.org/Person
+          - https://schema.org/Event

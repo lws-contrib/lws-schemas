@@ -1,0 +1,10 @@
+- schemaLabel: Webhook subscription response
+  schemaURL: ../structures/webhook-subscription-response/schema.shacl.ttl
+  dataLabel: subscription created
+  dataURL: ../structures/webhook-subscription-response/examples/pass-created.ttl
+  status: conformant
+- schemaLabel: Webhook subscription response
+  schemaURL: ../structures/webhook-subscription-response/schema.shacl.ttl
+  dataLabel: subscription URL is missing
+  dataURL: ../structures/webhook-subscription-response/examples/fail-no-subscription.ttl
+  status: nonconformant

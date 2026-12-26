@@ -1,0 +1,457 @@
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: container with two data resources
+  dataURL: ../structures/container-representation/examples/pass-two-resources.ttl
+  status: conformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: response to reading a container
+  dataURL: ../structures/container-representation/examples/pass-read-response.ttl
+  status: conformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: first page of a paginated container
+  dataURL: ../structures/container-representation/examples/pass-page-1.ttl
+  status: conformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: middle page of a paginated container
+  dataURL: ../structures/container-representation/examples/pass-page-2.ttl
+  status: conformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: empty container
+  dataURL: ../structures/container-representation/examples/pass-empty.ttl
+  status: conformant
+  comment: '"If the container is empty, this MUST be an empty array."'
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: item with a property exposed from its description resource
+  dataURL: ../structures/container-representation/examples/pass-exposed-metadata.ttl
+  status: conformant
+  comment: 'Enriching contained resource descriptions: "The predicates MUST be serialized as full IRIs."'
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: totalItems is missing
+  dataURL: ../structures/container-representation/examples/fail-no-totalItems.ttl
+  status: nonconformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: items is missing (shacl can't tell)
+  dataURL: ../structures/container-representation/examples/fail-no-items.ttl
+  status: conformant
+  comment: in RDF a missing items array is the same as an empty one
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: data resource without representations
+  dataURL: ../structures/container-representation/examples/fail-data-resource-without-representations.ttl
+  status: nonconformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: item whose type has neither DataResource nor Container
+  dataURL: ../structures/container-representation/examples/fail-item-without-lws-type.ttl
+  status: nonconformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: representation without a media type
+  dataURL: ../structures/container-representation/examples/fail-representation-without-format.ttl
+  status: nonconformant
+- schemaLabel: Container representation
+  schemaURL: ../structures/container-representation/schema.shacl.ttl
+  dataLabel: size is not an integer
+  dataURL: ../structures/container-representation/examples/fail-size-not-integer.ttl
+  status: nonconformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: minimum storage description
+  dataURL: ../structures/storage-description/examples/pass-minimal.ttl
+  status: conformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: advertises that clients may move resources
+  dataURL: ../structures/storage-description/examples/pass-move-resource.ttl
+  status: conformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: extension capabilities and services
+  dataURL: ../structures/storage-description/examples/pass-full.ttl
+  status: conformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: with a notification service
+  dataURL: ../structures/storage-description/examples/pass-notification-service.ttl
+  status: conformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: with a key for signing webhook deliveries
+  dataURL: ../structures/storage-description/examples/pass-signing-key.ttl
+  status: conformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: with access request and access grant services
+  dataURL: ../structures/storage-description/examples/pass-access-services.ttl
+  status: conformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: with an ExposedMetadata capability
+  dataURL: ../structures/storage-description/examples/pass-exposed-metadata.ttl
+  status: conformant
+  comment: Capability ExposedMetadata, which has the note "Maybe include an example here?"
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: no StorageRoot service
+  dataURL: ../structures/storage-description/examples/fail-no-storage-root.ttl
+  status: nonconformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: StorageRoot without conformsTo
+  dataURL: ../structures/storage-description/examples/fail-root-without-conformsTo.ttl
+  status: nonconformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: StorageRoot does not name lws10-core
+  dataURL: ../structures/storage-description/examples/fail-root-conforms-to-something-else.ttl
+  status: nonconformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: service without a serviceEndpoint
+  dataURL: ../structures/storage-description/examples/fail-service-without-endpoint.ttl
+  status: nonconformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: notification service without subscriptionType
+  dataURL: ../structures/storage-description/examples/fail-notification-service-without-types.ttl
+  status: nonconformant
+- schemaLabel: Storage description resource
+  schemaURL: ../structures/storage-description/schema.shacl.ttl
+  dataLabel: contexts in the wrong order (shacl can't tell)
+  dataURL: ../structures/storage-description/examples/fail-contexts-reversed.ttl
+  status: conformant
+  comment: the order of contexts does not change the RDF
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shacl.ttl
+  dataLabel: a resource was deleted
+  dataURL: ../structures/notification/examples/pass-delete.ttl
+  status: conformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shacl.ttl
+  dataLabel: two activities in one notification
+  dataURL: ../structures/notification/examples/pass-batch.ttl
+  status: conformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shacl.ttl
+  dataLabel: a resource was moved
+  dataURL: ../structures/notification/examples/pass-move.ttl
+  status: conformant
+  comment: 'Activity Types: Move, with origin and target'
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shacl.ttl
+  dataLabel: storage is missing
+  dataURL: ../structures/notification/examples/fail-no-storage.ttl
+  status: nonconformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shacl.ttl
+  dataLabel: activity without a published time
+  dataURL: ../structures/notification/examples/fail-no-published.ttl
+  status: nonconformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shacl.ttl
+  dataLabel: activity object without a type
+  dataURL: ../structures/notification/examples/fail-object-without-type.ttl
+  status: nonconformant
+- schemaLabel: Notification
+  schemaURL: ../structures/notification/schema.shacl.ttl
+  dataLabel: published is a date, not a date-time
+  dataURL: ../structures/notification/examples/fail-published-not-datetime.ttl
+  status: nonconformant
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
+  dataLabel: subscription request in lws10-core
+  dataURL: ../structures/webhook-subscription-request/examples/pass-core.ttl
+  status: conformant
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
+  dataLabel: subscription request with an expiry
+  dataURL: ../structures/webhook-subscription-request/examples/pass-with-expiry.ttl
+  status: conformant
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
+  dataLabel: topic is missing
+  dataURL: ../structures/webhook-subscription-request/examples/fail-no-topic.ttl
+  status: nonconformant
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
+  dataLabel: inbox is missing (shacl can't tell)
+  dataURL: ../structures/webhook-subscription-request/examples/fail-no-inbox.ttl
+  status: conformant
+  comment: the LWS context drops inbox from every webhook subscription, so it cannot be required
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
+  dataLabel: expires is not a date-time
+  dataURL: ../structures/webhook-subscription-request/examples/fail-expires-not-datetime.ttl
+  status: nonconformant
+- schemaLabel: Webhook subscription response
+  schemaURL: ../structures/webhook-subscription-response/schema.shacl.ttl
+  dataLabel: subscription created
+  dataURL: ../structures/webhook-subscription-response/examples/pass-created.ttl
+  status: conformant
+- schemaLabel: Webhook subscription response
+  schemaURL: ../structures/webhook-subscription-response/schema.shacl.ttl
+  dataLabel: subscription URL is missing
+  dataURL: ../structures/webhook-subscription-response/examples/fail-no-subscription.ttl
+  status: nonconformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: request to read and create
+  dataURL: ../structures/access-request/examples/pass-read-create.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: request in the ODRL profile
+  dataURL: ../structures/access-request/examples/pass-odrl-profile.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: any of several purposes
+  dataURL: ../structures/access-request/examples/pass-purposes.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: a resource and a collection
+  dataURL: ../structures/access-request/examples/pass-several-targets.ttl
+  status: conformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: storage is missing
+  dataURL: ../structures/access-request/examples/fail-no-storage.ttl
+  status: nonconformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: permission without an assignee
+  dataURL: ../structures/access-request/examples/fail-no-assignee.ttl
+  status: nonconformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: action that the profile does not define
+  dataURL: ../structures/access-request/examples/fail-unknown-action.ttl
+  status: nonconformant
+- schemaLabel: Access request
+  schemaURL: ../structures/access-request/schema.shacl.ttl
+  dataLabel: Agreement policy in a request
+  dataURL: ../structures/access-request/examples/fail-agreement.ttl
+  status: nonconformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: grant to read a project
+  dataURL: ../structures/access-grant/examples/pass-read.ttl
+  status: conformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: one client, before a date
+  dataURL: ../structures/access-grant/examples/pass-combined-constraints.ttl
+  status: conformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: within a time window
+  dataURL: ../structures/access-grant/examples/pass-time-window.ttl
+  status: conformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: from one client
+  dataURL: ../structures/access-grant/examples/pass-client.ttl
+  status: conformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: on a single resource
+  dataURL: ../structures/access-grant/examples/pass-single-resource.ttl
+  status: conformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: on images in a collection
+  dataURL: ../structures/access-grant/examples/pass-by-format.ttl
+  status: conformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: on resources of given types in a collection
+  dataURL: ../structures/access-grant/examples/pass-by-type.ttl
+  status: conformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: permission without an assigner
+  dataURL: ../structures/access-grant/examples/fail-no-assigner.ttl
+  status: nonconformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: policy in another profile
+  dataURL: ../structures/access-grant/examples/fail-other-profile.ttl
+  status: nonconformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: asset collection without a source
+  dataURL: ../structures/access-grant/examples/fail-collection-without-source.ttl
+  status: nonconformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: operator that the profile does not define
+  dataURL: ../structures/access-grant/examples/fail-unknown-operator.ttl
+  status: nonconformant
+- schemaLabel: Access grant
+  schemaURL: ../structures/access-grant/schema.shacl.ttl
+  dataLabel: date constraint given as a plain string
+  dataURL: ../structures/access-grant/examples/fail-untyped-date.ttl
+  status: nonconformant
+- schemaLabel: ODRL profile description
+  schemaURL: ../structures/odrl-profile-description/schema.shacl.ttl
+  dataLabel: profile.jsonld
+  dataURL: ../structures/odrl-profile-description/examples/pass-profile.ttl
+  status: conformant
+- schemaLabel: ODRL profile description
+  schemaURL: ../structures/odrl-profile-description/schema.shacl.ttl
+  dataLabel: action that is not included in another
+  dataURL: ../structures/odrl-profile-description/examples/fail-action-without-includedIn.ttl
+  status: nonconformant
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: page with three types
+  dataURL: ../structures/type-index/examples/pass-three-types.ttl
+  status: conformant
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: page with two types
+  dataURL: ../structures/type-index/examples/pass-two-types.ttl
+  status: conformant
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: totalItems is missing
+  dataURL: ../structures/type-index/examples/fail-no-totalItems.ttl
+  status: nonconformant
+- schemaLabel: Type index
+  schemaURL: ../structures/type-index/schema.shacl.ttl
+  dataLabel: items are strings instead of objects
+  dataURL: ../structures/type-index/examples/fail-items-are-strings.ttl
+  status: nonconformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: three people
+  dataURL: ../structures/type-search-result/examples/pass-people.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: two containers
+  dataURL: ../structures/type-search-result/examples/pass-containers.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: matches for either of two types
+  dataURL: ../structures/type-search-result/examples/pass-or-group.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: matches for an indexed relation
+  dataURL: ../structures/type-search-result/examples/pass-relation.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: item without a type
+  dataURL: ../structures/type-search-result/examples/fail-item-without-type.ttl
+  status: nonconformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: Container instead of ContainerPage
+  dataURL: ../structures/type-search-result/examples/fail-container-instead-of-page.ttl
+  status: nonconformant
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: names an OpenID provider
+  dataURL: ../structures/agent-cid-document/examples/pass-openid-provider.ttl
+  status: conformant
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: has an authentication key
+  dataURL: ../structures/agent-cid-document/examples/pass-json-web-key.ttl
+  status: conformant
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: id is missing
+  dataURL: ../structures/agent-cid-document/examples/fail-no-id.ttl
+  status: nonconformant
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: verification method without a controller
+  dataURL: ../structures/agent-cid-document/examples/fail-key-without-controller.ttl
+  status: nonconformant
+- schemaLabel: Web-CID Agent Document
+  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
+  dataLabel: simple agent document
+  dataURL: ../structures/pr96-web-cid-document/examples/pass-simple.ttl
+  status: conformant
+- schemaLabel: Web-CID Agent Document
+  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
+  dataLabel: with metadata about the document
+  dataURL: ../structures/pr96-web-cid-document/examples/pass-document-metadata.ttl
+  status: conformant
+- schemaLabel: Web-CID Agent Document
+  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
+  dataLabel: with an authentication key
+  dataURL: ../structures/pr96-web-cid-document/examples/pass-verification-method.ttl
+  status: conformant
+- schemaLabel: Web-CID Agent Document
+  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
+  dataLabel: controlled by an OpenID provider
+  dataURL: ../structures/pr96-web-cid-document/examples/pass-openid-provider.ttl
+  status: conformant
+- schemaLabel: Web-CID Agent Document
+  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
+  dataLabel: agent identifier is missing
+  dataURL: ../structures/pr96-web-cid-document/examples/fail-no-id.ttl
+  status: nonconformant
+- schemaLabel: Web-CID Agent Document
+  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
+  dataLabel: isPrimaryTopicOf without an id
+  dataURL: ../structures/pr96-web-cid-document/examples/fail-document-without-id.ttl
+  status: nonconformant
+- schemaLabel: Container manifest
+  schemaURL: ../structures/pr113-container-manifest/schema.shacl.ttl
+  dataLabel: manifest with two resources
+  dataURL: ../structures/pr113-container-manifest/examples/pass-two-resources.ttl
+  status: conformant
+- schemaLabel: Container manifest
+  schemaURL: ../structures/pr113-container-manifest/schema.shacl.ttl
+  dataLabel: totalItems is missing
+  dataURL: ../structures/pr113-container-manifest/examples/fail-no-totalItems.ttl
+  status: nonconformant
+- schemaLabel: Container manifest
+  schemaURL: ../structures/pr113-container-manifest/schema.shacl.ttl
+  dataLabel: member without a mediaType
+  dataURL: ../structures/pr113-container-manifest/examples/fail-no-media-type.ttl
+  status: nonconformant
+- schemaLabel: Storage description with type services
+  schemaURL: ../structures/pr260-type-services/schema.shacl.ttl
+  dataLabel: storage description, read with the PR's context
+  dataURL: ../structures/pr260-type-services/examples/pass-full.ttl
+  status: conformant
+- schemaLabel: Storage description with type services
+  schemaURL: ../structures/pr260-type-services/schema.shacl.ttl
+  dataLabel: no type index service
+  dataURL: ../structures/pr260-type-services/examples/fail-no-type-index.ttl
+  status: nonconformant
+- schemaLabel: HTTP streaming subscription request
+  schemaURL: ../structures/pr284-streaming-subscription-request/schema.shacl.ttl
+  dataLabel: subscribe to one resource
+  dataURL: ../structures/pr284-streaming-subscription-request/examples/pass-one-topic.ttl
+  status: conformant
+- schemaLabel: HTTP streaming subscription request
+  schemaURL: ../structures/pr284-streaming-subscription-request/schema.shacl.ttl
+  dataLabel: topic is missing
+  dataURL: ../structures/pr284-streaming-subscription-request/examples/fail-no-topic.ttl
+  status: nonconformant
+- schemaLabel: HTTP streaming subscription response
+  schemaURL: ../structures/pr284-streaming-subscription-response/schema.shacl.ttl
+  dataLabel: subscription created
+  dataURL: ../structures/pr284-streaming-subscription-response/examples/pass-created.ttl
+  status: conformant
+- schemaLabel: HTTP streaming subscription response
+  schemaURL: ../structures/pr284-streaming-subscription-response/schema.shacl.ttl
+  dataLabel: outbox is missing
+  dataURL: ../structures/pr284-streaming-subscription-response/examples/fail-no-outbox.ttl
+  status: nonconformant

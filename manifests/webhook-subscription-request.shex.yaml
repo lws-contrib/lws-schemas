@@ -1,0 +1,31 @@
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shex
+  dataLabel: subscription request in lws10-core
+  dataURL: ../structures/webhook-subscription-request/examples/pass-core.ttl
+  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START'
+  status: conformant
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shex
+  dataLabel: subscription request with an expiry
+  dataURL: ../structures/webhook-subscription-request/examples/pass-with-expiry.ttl
+  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START'
+  status: conformant
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shex
+  dataLabel: topic is missing
+  dataURL: ../structures/webhook-subscription-request/examples/fail-no-topic.ttl
+  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START'
+  status: nonconformant
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shex
+  dataLabel: inbox is missing (shex can't tell)
+  dataURL: ../structures/webhook-subscription-request/examples/fail-no-inbox.ttl
+  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START'
+  status: conformant
+  comment: the LWS context drops inbox from every webhook subscription, so it cannot be required
+- schemaLabel: Webhook subscription request
+  schemaURL: ../structures/webhook-subscription-request/schema.shex
+  dataLabel: expires is not a date-time
+  dataURL: ../structures/webhook-subscription-request/examples/fail-expires-not-datetime.ttl
+  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START'
+  status: nonconformant

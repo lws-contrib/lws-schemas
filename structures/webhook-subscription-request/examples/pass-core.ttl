@@ -1,0 +1,4 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+
+[] a lws:WebhookSubscription ;
+  lws:topic <https://storage.example/alice/notes/>, <https://storage.example/alice/profile> .

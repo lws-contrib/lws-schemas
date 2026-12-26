@@ -1,0 +1,15 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix did: <https://www.w3.org/ns/did#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://storage.example/> a lws:Storage ;
+  did:service [
+    a lws:StorageRoot ;
+    dcterms:conformsTo <https://www.w3.org/TR/lws10-core/> ;
+    did:serviceEndpoint <https://storage.example/root/>
+  ] ;
+  lws:capability [
+    a lws:ExposedMetadata ;
+    lws:properties "http://purl.org/dc/terms/subject"^^xsd:boolean, "http://www.w3.org/2000/01/rdf-schema#label"^^xsd:boolean
+  ] .

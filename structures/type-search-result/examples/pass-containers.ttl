@@ -1,0 +1,9 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+
+<https://example.org/data/contacts/> a lws:Container .
+
+<https://example.org/data/people/> a lws:Container .
+
+[] a lws:ContainerPage ;
+  lws:items <https://example.org/data/contacts/>, <https://example.org/data/people/> ;
+  lws:totalItems 2 .

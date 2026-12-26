@@ -1,0 +1,30 @@
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: three people
+  dataURL: ../structures/type-search-result/examples/pass-people.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: two containers
+  dataURL: ../structures/type-search-result/examples/pass-containers.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: matches for either of two types
+  dataURL: ../structures/type-search-result/examples/pass-or-group.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: matches for an indexed relation
+  dataURL: ../structures/type-search-result/examples/pass-relation.ttl
+  status: conformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: item without a type
+  dataURL: ../structures/type-search-result/examples/fail-item-without-type.ttl
+  status: nonconformant
+- schemaLabel: Type search result
+  schemaURL: ../structures/type-search-result/schema.shacl.ttl
+  dataLabel: Container instead of ContainerPage
+  dataURL: ../structures/type-search-result/examples/fail-container-instead-of-page.ttl
+  status: nonconformant

@@ -1,0 +1,5 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+
+[] a lws:HttpStreamingSubscription ;
+  lws:outbox <https://notification.example/mnmmkr> ;
+  lws:subscription <https://notification.example/ise0sx> .

@@ -1,0 +1,14 @@
+- id: Problem details
+  schemaURL: ../structures/problem-details/schema.jsg
+  passes:
+    - id: a move would create a cycle
+      data:
+        title: Cannot move a container into one of its own descendants
+        status: 409
+        detail: /alice/notes/2026/ is a descendant of /alice/notes/
+  fails:
+    - id: status is not an HTTP status code
+      data:
+        title: Cannot move a container into one of its own descendants
+        status: 42
+        detail: /alice/notes/2026/ is a descendant of /alice/notes/

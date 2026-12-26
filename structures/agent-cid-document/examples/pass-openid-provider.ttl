@@ -1,0 +1,7 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix did: <https://www.w3.org/ns/did#> .
+
+<https://id.example/end-user> did:service [
+    a lws:OpenIdProvider ;
+    did:serviceEndpoint <https://openid.example>
+  ] .

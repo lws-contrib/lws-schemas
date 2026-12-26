@@ -1,0 +1,129 @@
+- id: Notification
+  schemaURL: ../structures/notification/schema.json
+  passes:
+    - id: a resource was deleted
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/activitystreams
+        type: Notification
+        storage: https://storage.example/
+        activity:
+          id: ec4dcc48-6581-4232-81c9-584525a98693
+          type:
+            - Delete
+          object:
+            id: https://storage.example/alice/notes/shopping.txt
+            type:
+              - DataResource
+          origin: https://storage.example/alice/notes/
+          published: '2026-03-26T10:30:00Z'
+    - id: two activities in one notification
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/activitystreams
+        type: Notification
+        storage: https://storage.example/
+        activity:
+          - id: a1b2c3d4-5678-9abc-def0-1234567890ab
+            type:
+              - Create
+            object:
+              id: https://storage.example/alice/notes/meeting.txt
+              type:
+                - DataResource
+            target: https://storage.example/alice/notes/
+            published: '2026-03-26T10:30:00Z'
+          - id: b2c3d4e5-6789-abcd-ef01-234567890abc
+            type:
+              - Update
+            object:
+              id: https://storage.example/alice/profile
+              type:
+                - DataResource
+            published: '2026-03-26T10:30:01Z'
+    - id: a resource was moved
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/activitystreams
+        type: Notification
+        storage: https://storage.example/
+        activity:
+          id: ec4dcc48-6581-4232-81c9-584525a98693
+          type:
+            - Move
+          object:
+            id: https://storage.example/alice/archive/shopping.txt
+            type:
+              - DataResource
+          origin: https://storage.example/alice/notes/
+          published: '2026-03-26T10:30:00Z'
+          target: https://storage.example/alice/archive/
+          actor: https://id.example/alice
+  fails:
+    - id: storage is missing
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/activitystreams
+        type: Notification
+        activity:
+          id: ec4dcc48-6581-4232-81c9-584525a98693
+          type:
+            - Delete
+          object:
+            id: https://storage.example/alice/notes/shopping.txt
+            type:
+              - DataResource
+          origin: https://storage.example/alice/notes/
+          published: '2026-03-26T10:30:00Z'
+    - id: activity without a published time
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/activitystreams
+        type: Notification
+        storage: https://storage.example/
+        activity:
+          id: ec4dcc48-6581-4232-81c9-584525a98693
+          type:
+            - Delete
+          object:
+            id: https://storage.example/alice/notes/shopping.txt
+            type:
+              - DataResource
+          origin: https://storage.example/alice/notes/
+    - id: activity object without a type
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/activitystreams
+        type: Notification
+        storage: https://storage.example/
+        activity:
+          id: ec4dcc48-6581-4232-81c9-584525a98693
+          type:
+            - Delete
+          object:
+            id: https://storage.example/alice/notes/shopping.txt
+          origin: https://storage.example/alice/notes/
+          published: '2026-03-26T10:30:00Z'
+    - id: published is a date, not a date-time
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/activitystreams
+        type: Notification
+        storage: https://storage.example/
+        activity:
+          id: ec4dcc48-6581-4232-81c9-584525a98693
+          type:
+            - Delete
+          object:
+            id: https://storage.example/alice/notes/shopping.txt
+            type:
+              - DataResource
+          origin: https://storage.example/alice/notes/
+          published: '2026-03-26'

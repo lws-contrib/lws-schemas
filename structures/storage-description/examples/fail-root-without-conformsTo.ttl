@@ -1,0 +1,8 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+@prefix did: <https://www.w3.org/ns/did#> .
+
+<https://storage.example/> a lws:Storage ;
+  did:service [
+    a lws:StorageRoot ;
+    did:serviceEndpoint <https://storage.example/root/>
+  ] .

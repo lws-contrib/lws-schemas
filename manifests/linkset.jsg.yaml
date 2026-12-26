@@ -1,0 +1,117 @@
+- id: Linkset resource
+  schemaURL: ../structures/linkset/schema.jsg
+  passes:
+    - id: linkset of a data resource
+      data:
+        linkset:
+          - anchor: /alice/notes/shoppinglist.txt
+            linkset:
+              - href: /alice/notes/shoppinglist.txt.meta
+                type: application/linkset+json
+            describedby:
+              - href: /alice/notes/shoppinglist.txt.description
+                type: text/turtle
+            https://www.w3.org/ns/lws#storage:
+              - href: https://storage.example/
+            type:
+              - href: https://www.w3.org/ns/lws#DataResource
+              - href: https://type.example/ShoppingList
+            up:
+              - href: /alice/notes/
+            license:
+              - href: https://creativecommons.org/licenses/by/4.0/
+    - id: linkset of the storage root, which has no up link
+      data:
+        linkset:
+          - anchor: /root/
+            linkset:
+              - href: /root/.meta
+                type: application/linkset+json
+            describedby:
+              - href: /root/.description
+                type: text/turtle
+            https://www.w3.org/ns/lws#storage:
+              - href: https://storage.example/
+            type:
+              - href: https://www.w3.org/ns/lws#Container
+    - id: 'spec example: linkset before an update (jsg can''t tell)'
+      data:
+        linkset:
+          - anchor: /alice/personalinfo.json
+            describedby:
+              - href: /schemas/personal-info.json
+    - id: 'spec example: linkset after adding a license (jsg can''t tell)'
+      data:
+        linkset:
+          - anchor: /alice/personalinfo.json
+            describedby:
+              - href: /schemas/personal-info.json
+            license:
+              - href: https://creativecommons.org/licenses/by/4.0/
+    - id: 'spec example: linkset after a move (jsg can''t tell)'
+      data:
+        linkset:
+          - anchor: /alice/archive/shoppinglist.txt
+            up:
+              - href: /alice/archive/
+            linkset:
+              - href: /alice/archive/shoppinglist.txt.meta
+                type: application/linkset+json
+    - id: link context without an anchor (jsg can't tell)
+      data:
+        linkset:
+          - linkset:
+              - href: /alice/notes/shoppinglist.txt.meta
+                type: application/linkset+json
+            describedby:
+              - href: /alice/notes/shoppinglist.txt.description
+                type: text/turtle
+            https://www.w3.org/ns/lws#storage:
+              - href: https://storage.example/
+            type:
+              - href: https://www.w3.org/ns/lws#DataResource
+              - href: https://type.example/ShoppingList
+            up:
+              - href: /alice/notes/
+            license:
+              - href: https://creativecommons.org/licenses/by/4.0/
+    - id: two up links (jsg can't tell)
+      data:
+        linkset:
+          - anchor: /alice/notes/shoppinglist.txt
+            linkset:
+              - href: /alice/notes/shoppinglist.txt.meta
+                type: application/linkset+json
+            describedby:
+              - href: /alice/notes/shoppinglist.txt.description
+                type: text/turtle
+            https://www.w3.org/ns/lws#storage:
+              - href: https://storage.example/
+            type:
+              - href: https://www.w3.org/ns/lws#DataResource
+              - href: https://type.example/ShoppingList
+            up:
+              - href: /alice/notes/
+              - href: /alice/archive/
+            license:
+              - href: https://creativecommons.org/licenses/by/4.0/
+  fails:
+    - id: link target without an href
+      data:
+        linkset:
+          - anchor: /alice/notes/shoppinglist.txt
+            linkset:
+              - href: /alice/notes/shoppinglist.txt.meta
+                type: application/linkset+json
+            describedby:
+              - href: /alice/notes/shoppinglist.txt.description
+                type: text/turtle
+            https://www.w3.org/ns/lws#storage:
+              - href: https://storage.example/
+            type:
+              - href: https://www.w3.org/ns/lws#DataResource
+              - href: https://type.example/ShoppingList
+            up:
+              - {}
+            license:
+              - href: https://creativecommons.org/licenses/by/4.0/

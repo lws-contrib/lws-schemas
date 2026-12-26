@@ -1,0 +1,9 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+
+<https://example.org/data/person-4872> a <https://schema.org/Person>, lws:DataResource .
+
+<https://example.org/data/person-5012> a <https://schema.org/Person>, lws:DataResource .
+
+[] a lws:ContainerPage ;
+  lws:items <https://example.org/data/person-4872>, <https://example.org/data/person-5012> ;
+  lws:totalItems 2 .

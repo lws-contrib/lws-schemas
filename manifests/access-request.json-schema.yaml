@@ -1,0 +1,263 @@
+- id: Access request
+  schemaURL: ../structures/access-request/schema.json
+  passes:
+    - id: request to read and create
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox/
+        storage: https://storage.example/
+        access:
+          - type:
+              - Request
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - create
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: request in the ODRL profile
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox
+        storage: https://storage.example/
+        access:
+          - type:
+              - Request
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - create
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2027-06-01T00:00:00Z'
+                      type: xsd:dateTime
+    - id: any of several purposes
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox/
+        storage: https://storage.example/
+        access:
+          - type:
+              - Request
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - create
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: isAnyOf
+                    rightOperand:
+                      - id: https://purpose.example/collaboration
+                      - id: https://purpose.example/research
+    - id: a resource and a collection
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox/
+        storage: https://storage.example/
+        access:
+          - type:
+              - Request
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - create
+                assignee: https://id.example/agent
+                target:
+                  - https://storage.example/root/notes/note1
+                  - type: AssetCollection
+                    source: https://storage.example/root/2026/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+  fails:
+    - id: storage is missing
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox/
+        access:
+          - type:
+              - Request
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - create
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: permission without an assignee
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox/
+        storage: https://storage.example/
+        access:
+          - type:
+              - Request
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - create
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: action that the profile does not define
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox/
+        storage: https://storage.example/
+        access:
+          - type:
+              - Request
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - print
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime
+    - id: Agreement policy in a request
+      data:
+        '@context':
+          - https://www.w3.org/ns/lws/v1
+          - https://www.w3.org/ns/lws/odrl/v1
+        id: https://access.example/request/1
+        type:
+          - AccessRequest
+        inbox: https://id.example/agent/inbox/
+        storage: https://storage.example/
+        access:
+          - type:
+              - Agreement
+            uid: https://access.example/request/1#policy
+            profile: https://www.w3.org/TR/lws10-odrl-profile/
+            permission:
+              - action:
+                  - read
+                  - create
+                assignee: https://id.example/agent
+                target:
+                  type: AssetCollection
+                  source: https://storage.example/root/projects/
+                constraint:
+                  - leftOperand: purpose
+                    operator: eq
+                    rightOperand:
+                      id: https://purpose.example/collaboration
+                  - leftOperand: dateTime
+                    operator: lteq
+                    rightOperand:
+                      '@value': '2026-06-09T10:00:00Z'
+                      type: xsd:dateTime

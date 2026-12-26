@@ -1,0 +1,93 @@
+- id: Type search result
+  schemaURL: ../structures/type-search-result/schema.json
+  passes:
+    - id: three people
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: ContainerPage
+        totalItems: 27
+        items:
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-4872
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-4873
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-5882
+    - id: two containers
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: ContainerPage
+        totalItems: 2
+        items:
+          - type: Container
+            id: https://example.org/data/people/
+          - type: Container
+            id: https://example.org/data/contacts/
+    - id: matches for either of two types
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: ContainerPage
+        totalItems: 2
+        items:
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-4872
+          - type:
+              - DataResource
+              - http://xmlns.com/foaf/0.1/Person
+            id: https://example.org/data/contact-2208
+    - id: matches for an indexed relation
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: ContainerPage
+        totalItems: 2
+        items:
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-4872
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-5012
+  fails:
+    - id: item without a type
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: ContainerPage
+        totalItems: 27
+        items:
+          - id: https://example.org/data/person-4872
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-4873
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-5882
+    - id: Container instead of ContainerPage
+      data:
+        '@context': https://www.w3.org/ns/lws/v1
+        type: Container
+        totalItems: 27
+        items:
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-4872
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-4873
+          - type:
+              - DataResource
+              - https://schema.org/Person
+            id: https://example.org/data/person-5882

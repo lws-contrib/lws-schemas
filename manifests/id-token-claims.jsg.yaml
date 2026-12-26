@@ -1,0 +1,23 @@
+- id: OpenID Connect ID Token claims
+  schemaURL: ../structures/id-token-claims/schema.jsg
+  passes:
+    - id: ID Token for an end user
+      data:
+        sub: https://id.example/end-user
+        iss: https://openid.example
+        azp: https://client.example/17da1b
+        aud:
+          - https://client.example/17da1b
+          - https://as.example
+        iat: 1761313600
+        exp: 1761313900
+  fails:
+    - id: azp is missing
+      data:
+        sub: https://id.example/end-user
+        iss: https://openid.example
+        aud:
+          - https://client.example/17da1b
+          - https://as.example
+        iat: 1761313600
+        exp: 1761313900

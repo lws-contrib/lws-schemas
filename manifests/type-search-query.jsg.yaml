@@ -1,0 +1,45 @@
+- id: Type search filter
+  schemaURL: ../structures/type-search-query/schema.jsg
+  passes:
+    - id: (schema:Person OR foaf:Person) AND lws:DataResource
+      data:
+        type:
+          - - https://schema.org/Person
+            - http://xmlns.com/foaf/0.1/Person
+          - https://www.w3.org/ns/lws#DataResource
+    - id: schema:Person AND lws:DataResource
+      data:
+        type:
+          - https://schema.org/Person
+          - https://www.w3.org/ns/lws#DataResource
+    - id: containers
+      data:
+        type:
+          - https://www.w3.org/ns/lws#Container
+    - id: with an indexed relation
+      data:
+        type:
+          - https://schema.org/Person
+        describedby:
+          - https://shapes.example/PersonShape
+    - id: empty array, which is no constraint
+      data:
+        type: []
+  fails:
+    - id: with an "@context", which is ignored (jsg can't tell)
+      data:
+        type:
+          - https://www.w3.org/ns/lws#Container
+        '@context': https://www.w3.org/ns/lws/v1
+    - id: empty OR group
+      data:
+        type:
+          - []
+          - https://www.w3.org/ns/lws#DataResource
+    - id: type is not an array
+      data:
+        type: https://www.w3.org/ns/lws#Container
+    - id: type is not an absolute IRI
+      data:
+        type:
+          - Container

@@ -1,0 +1,5 @@
+@prefix lws: <https://www.w3.org/ns/lws#> .
+
+[] a lws:TypeIndex ;
+  lws:items <https://schema.org/Event>, <https://schema.org/Message>, <https://schema.org/Person> ;
+  lws:totalItems 142 .

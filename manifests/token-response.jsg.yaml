@@ -1,0 +1,13 @@
+- id: Access token response
+  schemaURL: ../structures/token-response/schema.jsg
+  passes:
+    - id: bearer token
+      data:
+        access_token: eyJ0eXAiOiJhcytqd3QiLCJhbGciOiJFUzI1NiIs...DeWt4QuZXso
+        token_type: Bearer
+        expires_in: 300
+  fails:
+    - id: token_type is missing
+      data:
+        access_token: eyJ0eXAiOiJhcytqd3QiLCJhbGciOiJFUzI1NiIs...DeWt4QuZXso
+        expires_in: 300

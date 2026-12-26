@@ -1,0 +1,20 @@
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: names an OpenID provider
+  dataURL: ../structures/agent-cid-document/examples/pass-openid-provider.ttl
+  status: conformant
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: has an authentication key
+  dataURL: ../structures/agent-cid-document/examples/pass-json-web-key.ttl
+  status: conformant
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: id is missing
+  dataURL: ../structures/agent-cid-document/examples/fail-no-id.ttl
+  status: nonconformant
+- schemaLabel: Agent's controlled identifier document
+  schemaURL: ../structures/agent-cid-document/schema.shacl.ttl
+  dataLabel: verification method without a controller
+  dataURL: ../structures/agent-cid-document/examples/fail-key-without-controller.ttl
+  status: nonconformant

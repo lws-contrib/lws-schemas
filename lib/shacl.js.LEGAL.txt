@@ -1,0 +1,115 @@
+Bundled license information:
+
+ieee754/index.js:
+  /*! ieee754. BSD-3-Clause License. Feross Aboukhadijeh <https://feross.org/opensource> */
+
+buffer/index.js:
+  /*!
+   * The buffer module from node.js, for the browser.
+   *
+   * @author   Feross Aboukhadijeh <https://feross.org>
+   * @license  MIT
+   */
+
+safe-buffer/index.js:
+  /*! safe-buffer. MIT License. Feross Aboukhadijeh <https://feross.org/opensource> */
+
+rdf-canonize/lib/platform-browser.js:
+  /*!
+   * Copyright (c) 2023 Digital Bazaar, Inc. All rights reserved.
+   */
+
+rdf-canonize/lib/MessageDigest-webcrypto.js:
+rdf-canonize/lib/RDFC10Sync.js:
+rdf-canonize/lib/RDFC10.js:
+  /*!
+   * Copyright (c) 2016-2023 Digital Bazaar, Inc. All rights reserved.
+   */
+
+rdf-canonize/lib/Permuter.js:
+rdf-canonize/lib/NQuads.js:
+  /*!
+   * Copyright (c) 2016-2022 Digital Bazaar, Inc. All rights reserved.
+   */
+
+jsonld/lib/context.js:
+  // disallow aliasing @context and @preserve
+
+jsonld/lib/frame.js:
+  // remove @preserve from results
+  /**
+   * Removes the @preserve keywords from expanded result of framing.
+   *
+   * @param input the framed, framed output.
+   * @param options the framing options used.
+   *
+   * @return the resulting output.
+   */
+  // remove @preserve
+
+jsonld/lib/jsonld.js:
+  /**
+   * A JavaScript implementation of the JSON-LD API.
+   *
+   * @author Dave Longley
+   *
+   * @license BSD 3-Clause License
+   * Copyright (c) 2011-2022 Digital Bazaar, Inc.
+   * All rights reserved.
+   *
+   * Redistribution and use in source and binary forms, with or without
+   * modification, are permitted provided that the following conditions are met:
+   *
+   * Redistributions of source code must retain the above copyright notice,
+   * this list of conditions and the following disclaimer.
+   *
+   * Redistributions in binary form must reproduce the above copyright
+   * notice, this list of conditions and the following disclaimer in the
+   * documentation and/or other materials provided with the distribution.
+   *
+   * Neither the name of the Digital Bazaar, Inc. nor the names of its
+   * contributors may be used to endorse or promote products derived from
+   * this software without specific prior written permission.
+   *
+   * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+   * IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+   * TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+   * PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+   * HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+   * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+   * TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+   * PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+   * LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+   * NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+   * SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+   */
+
+xmlchars/xml/1.0/ed5.js:
+  /**
+   * Character classes and associated utilities for the 5th edition of XML 1.0.
+   *
+   * @author Louis-Dominique Dubeau
+   * @license MIT
+   * @copyright Louis-Dominique Dubeau
+   */
+
+xmlchars/xml/1.1/ed2.js:
+  /**
+   * Character classes and associated utilities for the 2nd edition of XML 1.1.
+   *
+   * @author Louis-Dominique Dubeau
+   * @license MIT
+   * @copyright Louis-Dominique Dubeau
+   */
+
+xmlchars/xmlns/1.0/ed3.js:
+  /**
+   * Character class utilities for XML NS 1.0 edition 3.
+   *
+   * @author Louis-Dominique Dubeau
+   * @license MIT
+   * @copyright Louis-Dominique Dubeau
+   */
+
+js-yaml/dist/js-yaml.mjs:
+  /*! js-yaml 5.6.1 https://github.com/nodeca/js-yaml @license MIT */
