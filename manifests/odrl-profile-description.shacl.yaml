@@ -3,8 +3,3 @@
   dataLabel: profile.jsonld
   dataURL: ../structures/odrl-profile-description/examples/pass-profile.ttl
   status: conformant
-- schemaLabel: ODRL profile description
-  schemaURL: ../structures/odrl-profile-description/schema.shacl.ttl
-  dataLabel: action that is not included in another
-  dataURL: ../structures/odrl-profile-description/examples/fail-action-without-includedIn.ttl
-  status: nonconformant

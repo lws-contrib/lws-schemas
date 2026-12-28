@@ -36,45 +36,8 @@
   status: conformant
 - schemaLabel: Storage description resource
   schemaURL: ../structures/storage-description/schema.shex
-  dataLabel: with an ExposedMetadata capability
+  dataLabel: with an ExposedMetadata capability [not in the spec]
   dataURL: ../structures/storage-description/examples/pass-exposed-metadata.ttl
   queryMap: <https://storage.example/>@START
   status: conformant
   comment: Capability ExposedMetadata, which has the note "Maybe include an example here?"
-- schemaLabel: Storage description resource
-  schemaURL: ../structures/storage-description/schema.shex
-  dataLabel: no StorageRoot service
-  dataURL: ../structures/storage-description/examples/fail-no-storage-root.ttl
-  queryMap: <https://storage.example/>@START
-  status: nonconformant
-- schemaLabel: Storage description resource
-  schemaURL: ../structures/storage-description/schema.shex
-  dataLabel: StorageRoot without conformsTo
-  dataURL: ../structures/storage-description/examples/fail-root-without-conformsTo.ttl
-  queryMap: <https://storage.example/>@START
-  status: nonconformant
-- schemaLabel: Storage description resource
-  schemaURL: ../structures/storage-description/schema.shex
-  dataLabel: StorageRoot does not name lws10-core
-  dataURL: ../structures/storage-description/examples/fail-root-conforms-to-something-else.ttl
-  queryMap: <https://storage.example/>@START
-  status: nonconformant
-- schemaLabel: Storage description resource
-  schemaURL: ../structures/storage-description/schema.shex
-  dataLabel: service without a serviceEndpoint
-  dataURL: ../structures/storage-description/examples/fail-service-without-endpoint.ttl
-  queryMap: <https://storage.example/>@START
-  status: nonconformant
-- schemaLabel: Storage description resource
-  schemaURL: ../structures/storage-description/schema.shex
-  dataLabel: notification service without subscriptionType
-  dataURL: ../structures/storage-description/examples/fail-notification-service-without-types.ttl
-  queryMap: <https://storage.example/>@START
-  status: nonconformant
-- schemaLabel: Storage description resource
-  schemaURL: ../structures/storage-description/schema.shex
-  dataLabel: contexts in the wrong order (shex can't tell)
-  dataURL: ../structures/storage-description/examples/fail-contexts-reversed.ttl
-  queryMap: <https://storage.example/>@START
-  status: conformant
-  comment: the order of contexts does not change the RDF

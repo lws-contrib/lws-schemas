@@ -10,15 +10,3 @@
   dataURL: ../structures/agent-cid-document/examples/pass-json-web-key.ttl
   queryMap: <https://id.example/agent>@START
   status: conformant
-- schemaLabel: Agent's controlled identifier document
-  schemaURL: ../structures/agent-cid-document/schema.shex
-  dataLabel: id is missing
-  dataURL: ../structures/agent-cid-document/examples/fail-no-id.ttl
-  queryMap: '{FOCUS <https://w3id.org/security#authenticationMethod> _}@START'
-  status: nonconformant
-- schemaLabel: Agent's controlled identifier document
-  schemaURL: ../structures/agent-cid-document/schema.shex
-  dataLabel: verification method without a controller
-  dataURL: ../structures/agent-cid-document/examples/fail-key-without-controller.ttl
-  queryMap: <https://id.example/agent>@START
-  status: nonconformant

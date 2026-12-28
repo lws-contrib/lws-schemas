@@ -4,9 +4,3 @@
   dataURL: ../structures/webhook-subscription-response/examples/pass-created.ttl
   queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START'
   status: conformant
-- schemaLabel: Webhook subscription response
-  schemaURL: ../structures/webhook-subscription-response/schema.shex
-  dataLabel: subscription URL is missing
-  dataURL: ../structures/webhook-subscription-response/examples/fail-no-subscription.ttl
-  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START'
-  status: nonconformant

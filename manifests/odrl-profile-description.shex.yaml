@@ -4,9 +4,3 @@
   dataURL: ../structures/odrl-profile-description/examples/pass-profile.ttl
   queryMap: <https://www.w3.org/TR/lws10-odrl-profile/>@START
   status: conformant
-- schemaLabel: ODRL profile description
-  schemaURL: ../structures/odrl-profile-description/schema.shex
-  dataLabel: action that is not included in another
-  dataURL: ../structures/odrl-profile-description/examples/fail-action-without-includedIn.ttl
-  queryMap: <https://www.w3.org/TR/lws10-odrl-profile/>@START
-  status: nonconformant

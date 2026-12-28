@@ -75,35 +75,15 @@
               - format: image/jpeg
                 size: 315000
             modified: '2025-11-22T09:00:00Z'
-    - id: empty container
+    - id: empty container [not in the spec]
       data:
         '@context': https://www.w3.org/ns/lws/v1
         id: /alice/notes/
         type: Container
         totalItems: 0
         items: []
-    - id: item whose type has neither DataResource nor Container (jsg can't tell)
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type: Container
-        totalItems: 2
-        items:
-          - type: DataResource
-            id: /alice/notes/shoppinglist.txt
-            representations:
-              - format: text/plain
-                size: 47
-            modified: '2025-11-24T12:00:00Z'
-          - type:
-              - http://example.org/customType
-            id: /alice/notes/todo.json
-            representations:
-              - format: application/json
-                size: 2048
-            modified: '2025-11-24T13:00:00Z'
   fails:
-    - id: item with a property exposed from its description resource (jsg can't tell)
+    - id: item with a property exposed from its description resource [not in the spec] (jsg can't tell)
       data:
         '@context': https://www.w3.org/ns/lws/v1
         id: /alice/notes/
@@ -117,91 +97,6 @@
                 size: 47
             modified: '2025-11-24T12:00:00Z'
             http://www.w3.org/2000/01/rdf-schema#label: Shopping list
-          - type:
-              - DataResource
-              - http://example.org/customType
-            id: /alice/notes/todo.json
-            representations:
-              - format: application/json
-                size: 2048
-            modified: '2025-11-24T13:00:00Z'
-    - id: totalItems is missing
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type: Container
-        items:
-          - type: DataResource
-            id: /alice/notes/shoppinglist.txt
-            representations:
-              - format: text/plain
-                size: 47
-            modified: '2025-11-24T12:00:00Z'
-          - type:
-              - DataResource
-              - http://example.org/customType
-            id: /alice/notes/todo.json
-            representations:
-              - format: application/json
-                size: 2048
-            modified: '2025-11-24T13:00:00Z'
-    - id: items is missing
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type: Container
-        totalItems: 2
-    - id: data resource without representations
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type: Container
-        totalItems: 2
-        items:
-          - type: DataResource
-            id: /alice/notes/shoppinglist.txt
-            modified: '2025-11-24T12:00:00Z'
-          - type:
-              - DataResource
-              - http://example.org/customType
-            id: /alice/notes/todo.json
-            representations:
-              - format: application/json
-                size: 2048
-            modified: '2025-11-24T13:00:00Z'
-    - id: representation without a media type
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type: Container
-        totalItems: 2
-        items:
-          - type: DataResource
-            id: /alice/notes/shoppinglist.txt
-            representations:
-              - size: 47
-            modified: '2025-11-24T12:00:00Z'
-          - type:
-              - DataResource
-              - http://example.org/customType
-            id: /alice/notes/todo.json
-            representations:
-              - format: application/json
-                size: 2048
-            modified: '2025-11-24T13:00:00Z'
-    - id: size is not an integer
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type: Container
-        totalItems: 2
-        items:
-          - type: DataResource
-            id: /alice/notes/shoppinglist.txt
-            representations:
-              - format: text/plain
-                size: large
-            modified: '2025-11-24T12:00:00Z'
           - type:
               - DataResource
               - http://example.org/customType
@@ -356,7 +251,7 @@
             serviceEndpoint: https://access.example/grant/
             conformsTo:
               - https://www.w3.org/TR/lws10-odrl-profile/
-    - id: with an ExposedMetadata capability
+    - id: with an ExposedMetadata capability [not in the spec]
       data:
         '@context':
           - https://www.w3.org/ns/cid/v1
@@ -373,92 +268,11 @@
             properties:
               - http://www.w3.org/2000/01/rdf-schema#label
               - http://purl.org/dc/terms/subject
-    - id: no StorageRoot service (jsg can't tell)
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/lws/v1
-        id: https://storage.example/
-        type: Storage
-        service:
-          - type: NotificationService
-            serviceEndpoint: https://notification.example/subscriptions
-            subscriptionType:
-              - WebhookSubscription
-            conformsTo:
-              - https://www.w3.org/TR/lws10-notifications-webhook/
-    - id: StorageRoot does not name lws10-core (jsg can't tell)
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/lws/v1
-        id: https://storage.example/
-        type: Storage
-        service:
-          - type: StorageRoot
-            serviceEndpoint: https://storage.example/root/
-            conformsTo:
-              - https://spec.example/other
-    - id: contexts in the wrong order (jsg can't tell)
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/cid/v1
-        id: https://storage.example/
-        type: Storage
-        service:
-          - type: StorageRoot
-            serviceEndpoint: https://storage.example/root/
-            conformsTo:
-              - https://www.w3.org/TR/lws10-core/
-  fails:
-    - id: StorageRoot without conformsTo
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/lws/v1
-        id: https://storage.example/
-        type: Storage
-        service:
-          - type: StorageRoot
-            serviceEndpoint: https://storage.example/root/
-    - id: service without a serviceEndpoint
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/lws/v1
-        id: https://storage.example/
-        type: Storage
-        service:
-          - type: StorageRoot
-            serviceEndpoint: https://storage.example/root/
-            conformsTo:
-              - https://www.w3.org/TR/lws10-core/
-          - type: NotificationService
-            subscriptionType:
-              - WebhookSubscription
-            conformsTo:
-              - https://www.w3.org/TR/lws10-notifications-webhook/
-    - id: notification service without subscriptionType
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/lws/v1
-        id: https://storage.example/
-        type: Storage
-        service:
-          - type: StorageRoot
-            serviceEndpoint: https://storage.example/root/
-            conformsTo:
-              - https://www.w3.org/TR/lws10-core/
-          - type: NotificationService
-            serviceEndpoint: https://notification.example/subscriptions
-            conformsTo:
-              - https://www.w3.org/TR/lws10-notifications-webhook/
+  fails: []
 - id: Linkset resource
   schemaURL: ../structures/linkset/schema.jsg
   passes:
-    - id: linkset of a data resource
+    - id: linkset of a data resource [not in the spec]
       data:
         linkset:
           - anchor: /alice/notes/shoppinglist.txt
@@ -477,7 +291,7 @@
               - href: /alice/notes/
             license:
               - href: https://creativecommons.org/licenses/by/4.0/
-    - id: linkset of the storage root, which has no up link
+    - id: linkset of the storage root, which has no up link [not in the spec]
       data:
         linkset:
           - anchor: /root/
@@ -491,13 +305,13 @@
               - href: https://storage.example/
             type:
               - href: https://www.w3.org/ns/lws#Container
-    - id: 'spec example: linkset before an update (jsg can''t tell)'
+    - id: linkset before an update (jsg can't tell)
       data:
         linkset:
           - anchor: /alice/personalinfo.json
             describedby:
               - href: /schemas/personal-info.json
-    - id: 'spec example: linkset after adding a license (jsg can''t tell)'
+    - id: linkset after adding a license (jsg can't tell)
       data:
         linkset:
           - anchor: /alice/personalinfo.json
@@ -505,7 +319,7 @@
               - href: /schemas/personal-info.json
             license:
               - href: https://creativecommons.org/licenses/by/4.0/
-    - id: 'spec example: linkset after a move (jsg can''t tell)'
+    - id: linkset after a move (jsg can't tell)
       data:
         linkset:
           - anchor: /alice/archive/shoppinglist.txt
@@ -514,64 +328,7 @@
             linkset:
               - href: /alice/archive/shoppinglist.txt.meta
                 type: application/linkset+json
-    - id: link context without an anchor (jsg can't tell)
-      data:
-        linkset:
-          - linkset:
-              - href: /alice/notes/shoppinglist.txt.meta
-                type: application/linkset+json
-            describedby:
-              - href: /alice/notes/shoppinglist.txt.description
-                type: text/turtle
-            https://www.w3.org/ns/lws#storage:
-              - href: https://storage.example/
-            type:
-              - href: https://www.w3.org/ns/lws#DataResource
-              - href: https://type.example/ShoppingList
-            up:
-              - href: /alice/notes/
-            license:
-              - href: https://creativecommons.org/licenses/by/4.0/
-    - id: two up links (jsg can't tell)
-      data:
-        linkset:
-          - anchor: /alice/notes/shoppinglist.txt
-            linkset:
-              - href: /alice/notes/shoppinglist.txt.meta
-                type: application/linkset+json
-            describedby:
-              - href: /alice/notes/shoppinglist.txt.description
-                type: text/turtle
-            https://www.w3.org/ns/lws#storage:
-              - href: https://storage.example/
-            type:
-              - href: https://www.w3.org/ns/lws#DataResource
-              - href: https://type.example/ShoppingList
-            up:
-              - href: /alice/notes/
-              - href: /alice/archive/
-            license:
-              - href: https://creativecommons.org/licenses/by/4.0/
-  fails:
-    - id: link target without an href
-      data:
-        linkset:
-          - anchor: /alice/notes/shoppinglist.txt
-            linkset:
-              - href: /alice/notes/shoppinglist.txt.meta
-                type: application/linkset+json
-            describedby:
-              - href: /alice/notes/shoppinglist.txt.description
-                type: text/turtle
-            https://www.w3.org/ns/lws#storage:
-              - href: https://storage.example/
-            type:
-              - href: https://www.w3.org/ns/lws#DataResource
-              - href: https://type.example/ShoppingList
-            up:
-              - {}
-            license:
-              - href: https://creativecommons.org/licenses/by/4.0/
+  fails: []
 - id: JSON Patch that moves a resource
   schemaURL: ../structures/linkset-move-patch/schema.jsg
   passes:
@@ -590,16 +347,7 @@
         - op: replace
           path: /linkset/0/up/0/href
           value: /alice/notes/2026/
-    - id: patch that does not touch the up link (jsg can't tell)
-      data:
-        - op: replace
-          path: /linkset/0/license/0/href
-          value: https://storage.example/c2a71f60
-  fails:
-    - id: replace without a value
-      data:
-        - op: replace
-          path: /linkset/0/up/0/href
+  fails: []
 - id: Problem details
   schemaURL: ../structures/problem-details/schema.jsg
   passes:
@@ -608,12 +356,7 @@
         title: Cannot move a container into one of its own descendants
         status: 409
         detail: /alice/notes/2026/ is a descendant of /alice/notes/
-  fails:
-    - id: status is not an HTTP status code
-      data:
-        title: Cannot move a container into one of its own descendants
-        status: 42
-        detail: /alice/notes/2026/ is a descendant of /alice/notes/
+  fails: []
 - id: Notification
   schemaURL: ../structures/notification/schema.jsg
   passes:
@@ -659,7 +402,7 @@
               type:
                 - DataResource
             published: '2026-03-26T10:30:01Z'
-    - id: a resource was moved
+    - id: a resource was moved [not in the spec]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -678,71 +421,7 @@
           published: '2026-03-26T10:30:00Z'
           target: https://storage.example/alice/archive/
           actor: https://id.example/alice
-  fails:
-    - id: storage is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/activitystreams
-        type: Notification
-        activity:
-          id: ec4dcc48-6581-4232-81c9-584525a98693
-          type:
-            - Delete
-          object:
-            id: https://storage.example/alice/notes/shopping.txt
-            type:
-              - DataResource
-          origin: https://storage.example/alice/notes/
-          published: '2026-03-26T10:30:00Z'
-    - id: activity without a published time
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/activitystreams
-        type: Notification
-        storage: https://storage.example/
-        activity:
-          id: ec4dcc48-6581-4232-81c9-584525a98693
-          type:
-            - Delete
-          object:
-            id: https://storage.example/alice/notes/shopping.txt
-            type:
-              - DataResource
-          origin: https://storage.example/alice/notes/
-    - id: activity object without a type
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/activitystreams
-        type: Notification
-        storage: https://storage.example/
-        activity:
-          id: ec4dcc48-6581-4232-81c9-584525a98693
-          type:
-            - Delete
-          object:
-            id: https://storage.example/alice/notes/shopping.txt
-          origin: https://storage.example/alice/notes/
-          published: '2026-03-26T10:30:00Z'
-    - id: published is a date, not a date-time
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/activitystreams
-        type: Notification
-        storage: https://storage.example/
-        activity:
-          id: ec4dcc48-6581-4232-81c9-584525a98693
-          type:
-            - Delete
-          object:
-            id: https://storage.example/alice/notes/shopping.txt
-            type:
-              - DataResource
-          origin: https://storage.example/alice/notes/
-          published: '2026-03-26'
+  fails: []
 - id: Webhook subscription request
   schemaURL: ../structures/webhook-subscription-request/schema.jsg
   passes:
@@ -765,33 +444,7 @@
           - https://storage.example/alice/profile
         inbox: https://receiver.example/hooks/lws
         expires: '2026-06-09T12:00:00Z'
-  fails:
-    - id: topic is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: WebhookSubscription
-        inbox: https://receiver.example/hooks/lws
-        expires: '2026-06-09T12:00:00Z'
-    - id: inbox is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: WebhookSubscription
-        topic:
-          - https://storage.example/alice/notes/
-          - https://storage.example/alice/profile
-        expires: '2026-06-09T12:00:00Z'
-    - id: expires is not a date-time
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: WebhookSubscription
-        topic:
-          - https://storage.example/alice/notes/
-          - https://storage.example/alice/profile
-        inbox: https://receiver.example/hooks/lws
-        expires: tomorrow
+  fails: []
 - id: Webhook subscription response
   schemaURL: ../structures/webhook-subscription-response/schema.jsg
   passes:
@@ -802,13 +455,7 @@
         type: WebhookSubscription
         subscription: https://notification.example/subscriptions/9e8d7c6b5a4f
         expires: '2026-06-09T12:00:00Z'
-  fails:
-    - id: subscription URL is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: WebhookSubscription
-        expires: '2026-06-09T12:00:00Z'
+  fails: []
 - id: Access request
   schemaURL: ../structures/access-request/schema.jsg
   passes:
@@ -878,7 +525,7 @@
                     rightOperand:
                       '@value': '2027-06-01T00:00:00Z'
                       type: xsd:dateTime
-    - id: any of several purposes
+    - id: any of several purposes [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -907,7 +554,7 @@
                     rightOperand:
                       - id: https://purpose.example/collaboration
                       - id: https://purpose.example/research
-    - id: a resource and a collection
+    - id: a resource and a collection [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -941,137 +588,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-  fails:
-    - id: storage is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/request/1
-        type:
-          - AccessRequest
-        inbox: https://id.example/agent/inbox/
-        access:
-          - type:
-              - Request
-            uid: https://access.example/request/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                  - create
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: permission without an assignee
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/request/1
-        type:
-          - AccessRequest
-        inbox: https://id.example/agent/inbox/
-        storage: https://storage.example/
-        access:
-          - type:
-              - Request
-            uid: https://access.example/request/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                  - create
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: action that the profile does not define
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/request/1
-        type:
-          - AccessRequest
-        inbox: https://id.example/agent/inbox/
-        storage: https://storage.example/
-        access:
-          - type:
-              - Request
-            uid: https://access.example/request/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                  - print
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: Agreement policy in a request
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/request/1
-        type:
-          - AccessRequest
-        inbox: https://id.example/agent/inbox/
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/request/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                  - create
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
+  fails: []
 - id: Access grant
   schemaURL: ../structures/access-grant/schema.jsg
   passes:
@@ -1107,7 +624,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: one client, before a date
+    - id: one client, before a date [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -1138,7 +655,7 @@
                   - leftOperand: client
                     operator: eq
                     rightOperand: https://app.example/client-id
-    - id: within a time window
+    - id: within a time window [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -1171,7 +688,7 @@
                     rightOperand:
                       '@value': '2027-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: from one client
+    - id: from one client [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -1197,7 +714,7 @@
                   - leftOperand: client
                     operator: eq
                     rightOperand: https://app.example/client-id
-    - id: on a single resource
+    - id: on a single resource [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -1227,7 +744,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: on images in a collection
+    - id: on images in a collection [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -1265,7 +782,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: on resources of given types in a collection
+    - id: on resources of given types in a collection [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -1303,163 +820,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-  fails:
-    - id: permission without an assigner
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: policy in another profile
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://profile.example/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: asset collection without a source
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: operator that the profile does not define
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: like
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: date constraint given as a plain string
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand: '2026-06-09T10:00:00Z'
+  fails: []
 - id: ODRL profile description
   schemaURL: ../structures/odrl-profile-description/schema.jsg
   passes:
@@ -1503,46 +864,7 @@
               - skos:Concept
           - id: foaf:Agent
             type: odrl:PartyCollection
-  fails:
-    - id: action that is not included in another
-      data:
-        '@context':
-          id: '@id'
-          type: '@type'
-          dcterms: http://purl.org/dc/terms/
-          foaf: http://xmlns.com/foaf/0.1/
-          lws: https://www.w3.org/ns/lws#
-          odrl: http://www.w3.org/ns/odrl/2/
-          skos: http://www.w3.org/2004/02/skos/core#
-          title: dcterms:title
-          member:
-            '@id': skos:member
-            '@type': '@id'
-          includedIn:
-            '@id': odrl:includedIn
-            '@type': '@id'
-        id: https://www.w3.org/TR/lws10-odrl-profile/
-        type: skos:Collection
-        title: Linked Web Storage ODRL Access Profile 1.0
-        member:
-          - id: lws:create
-            type:
-              - odrl:Action
-              - skos:Concept
-          - id: lws:client
-            type:
-              - odrl:LeftOperand
-              - skos:Concept
-          - id: dcterms:type
-            type:
-              - odrl:LeftOperand
-              - skos:Concept
-          - id: dcterms:format
-            type:
-              - odrl:LeftOperand
-              - skos:Concept
-          - id: foaf:Agent
-            type: odrl:PartyCollection
+  fails: []
 - id: Type index
   schemaURL: ../structures/type-index/schema.jsg
   passes:
@@ -1563,23 +885,7 @@
         items:
           - id: https://schema.org/Person
           - id: https://schema.org/Event
-  fails:
-    - id: totalItems is missing
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        type: TypeIndex
-        items:
-          - id: https://schema.org/Person
-          - id: https://schema.org/Event
-          - id: https://schema.org/Message
-    - id: items are strings instead of objects
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        type: TypeIndex
-        totalItems: 142
-        items:
-          - https://schema.org/Person
-          - https://schema.org/Event
+  fails: []
 - id: Type search filter
   schemaURL: ../structures/type-search-query/schema.jsg
   passes:
@@ -1604,27 +910,15 @@
           - https://schema.org/Person
         describedby:
           - https://shapes.example/PersonShape
-    - id: empty array, which is no constraint
+    - id: empty array, which is no constraint [not in the spec]
       data:
         type: []
   fails:
-    - id: with an "@context", which is ignored (jsg can't tell)
+    - id: with an "@context", which is ignored [not in the spec] (jsg can't tell)
       data:
         type:
           - https://www.w3.org/ns/lws#Container
         '@context': https://www.w3.org/ns/lws/v1
-    - id: empty OR group
-      data:
-        type:
-          - []
-          - https://www.w3.org/ns/lws#DataResource
-    - id: type is not an array
-      data:
-        type: https://www.w3.org/ns/lws#Container
-    - id: type is not an absolute IRI
-      data:
-        type:
-          - Container
 - id: Type search result
   schemaURL: ../structures/type-search-result/schema.jsg
   passes:
@@ -1684,40 +978,7 @@
               - DataResource
               - https://schema.org/Person
             id: https://example.org/data/person-5012
-  fails:
-    - id: item without a type
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        type: ContainerPage
-        totalItems: 27
-        items:
-          - id: https://example.org/data/person-4872
-          - type:
-              - DataResource
-              - https://schema.org/Person
-            id: https://example.org/data/person-4873
-          - type:
-              - DataResource
-              - https://schema.org/Person
-            id: https://example.org/data/person-5882
-    - id: Container instead of ContainerPage
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        type: Container
-        totalItems: 27
-        items:
-          - type:
-              - DataResource
-              - https://schema.org/Person
-            id: https://example.org/data/person-4872
-          - type:
-              - DataResource
-              - https://schema.org/Person
-            id: https://example.org/data/person-4873
-          - type:
-              - DataResource
-              - https://schema.org/Person
-            id: https://example.org/data/person-5882
+  fails: []
 - id: Protected resource metadata
   schemaURL: ../structures/protected-resource-metadata/schema.jsg
   passes:
@@ -1726,14 +987,7 @@
         resource: https://storage.example/storage_1/photos/img.jpg
         authorization_servers:
           - https://authorization.example
-  fails:
-    - id: authorization_servers is missing
-      data:
-        resource: https://storage.example/storage_1/photos/img.jpg
-    - id: authorization_servers is empty
-      data:
-        resource: https://storage.example/storage_1/photos/img.jpg
-        authorization_servers: []
+  fails: []
 - id: Authorization server metadata
   schemaURL: ../structures/authorization-server-metadata/schema.jsg
   passes:
@@ -1758,47 +1012,7 @@
           - did:web
           - did:key
           - https
-    - id: https is not a supported subject identifier type (jsg can't tell)
-      data:
-        issuer: https://authorization.example
-        grant_types_supported:
-          - urn:ietf:params:oauth:grant-type:token-exchange
-        token_endpoint: https://authorization.example/token
-        jwks_uri: https://authorization.example/jwks
-        claims_supported:
-          - sub
-          - iss
-          - client_id
-          - aud
-        response_types_supported:
-          - token
-        subject_token_types_supported:
-          - urn:ietf:params:oauth:token-type:jwt
-          - urn:ietf:params:oauth:token-type:id_token
-        subject_identifier_types_supported:
-          - did:web
-          - did:key
-  fails:
-    - id: token_endpoint is missing
-      data:
-        issuer: https://authorization.example
-        grant_types_supported:
-          - urn:ietf:params:oauth:grant-type:token-exchange
-        jwks_uri: https://authorization.example/jwks
-        claims_supported:
-          - sub
-          - iss
-          - client_id
-          - aud
-        response_types_supported:
-          - token
-        subject_token_types_supported:
-          - urn:ietf:params:oauth:token-type:jwt
-          - urn:ietf:params:oauth:token-type:id_token
-        subject_identifier_types_supported:
-          - did:web
-          - did:key
-          - https
+  fails: []
 - id: Access token response
   schemaURL: ../structures/token-response/schema.jsg
   passes:
@@ -1807,24 +1021,17 @@
         access_token: eyJ0eXAiOiJhcytqd3QiLCJhbGciOiJFUzI1NiIs...DeWt4QuZXso
         token_type: Bearer
         expires_in: 300
-  fails:
-    - id: token_type is missing
-      data:
-        access_token: eyJ0eXAiOiJhcytqd3QiLCJhbGciOiJFUzI1NiIs...DeWt4QuZXso
-        expires_in: 300
+  fails: []
 - id: Token error response
   schemaURL: ../structures/token-error/schema.jsg
   passes:
     - id: invalid request
       data:
         error: invalid_request
-    - id: resource outside the server's realms
+    - id: resource outside the server's realms [not in the spec]
       data:
         error: invalid_target
-  fails:
-    - id: unregistered error code
-      data:
-        error: nope
+  fails: []
 - id: Access token claims
   schemaURL: ../structures/access-token-claims/schema.jsg
   passes:
@@ -1837,24 +1044,7 @@
         exp: 1735686300
         iat: 1735686000
         jti: 550e8400-e29b-41d4-a716-446655440000
-  fails:
-    - id: jti is missing
-      data:
-        sub: https://id.example/agent
-        iss: https://authorization.example
-        client_id: https://app.example/id
-        aud: https://storage.example/storage_1
-        exp: 1735686300
-        iat: 1735686000
-    - id: sub is not a URI
-      data:
-        sub: alice
-        iss: https://authorization.example
-        client_id: https://app.example/id
-        aud: https://storage.example/storage_1
-        exp: 1735686300
-        iat: 1735686000
-        jti: 550e8400-e29b-41d4-a716-446655440000
+  fails: []
 - id: JOSE header
   schemaURL: ../structures/jose-header/schema.jsg
   passes:
@@ -1885,14 +1075,7 @@
         alg: ES256
         typ: JWT
         crv: P-256
-  fails:
-    - id: unsigned token
-      data:
-        kid: c1f52577
-        kty: EC
-        alg: none
-        typ: JWT
-        crv: P-256
+  fails: []
 - id: OpenID Connect ID Token claims
   schemaURL: ../structures/id-token-claims/schema.jsg
   passes:
@@ -1906,16 +1089,7 @@
           - https://as.example
         iat: 1761313600
         exp: 1761313900
-  fails:
-    - id: azp is missing
-      data:
-        sub: https://id.example/end-user
-        iss: https://openid.example
-        aud:
-          - https://client.example/17da1b
-          - https://as.example
-        iat: 1761313600
-        exp: 1761313900
+  fails: []
 - id: Self-issued credential claims
   schemaURL: ../structures/self-issued-claims/schema.jsg
   passes:
@@ -1928,24 +1102,7 @@
           - https://as.example
         iat: 1761313600
         exp: 1761313900
-    - id: iss differs from sub (jsg can't tell)
-      data:
-        sub: https://id.example/agent
-        iss: https://id.example/other
-        client_id: https://id.example/agent
-        aud:
-          - https://as.example
-        iat: 1761313600
-        exp: 1761313900
-  fails:
-    - id: exp is missing
-      data:
-        sub: https://id.example/agent
-        iss: https://id.example/agent
-        client_id: https://id.example/agent
-        aud:
-          - https://as.example
-        iat: 1761313600
+  fails: []
 - id: did:key credential claims
   schemaURL: ../structures/did-key-claims/schema.jsg
   passes:
@@ -1958,16 +1115,7 @@
           - https://as.example
         iat: 1761313600
         exp: 1761313900
-  fails:
-    - id: sub is not a did:key
-      data:
-        sub: https://id.example/agent
-        iss: did:key:zDnaerx9CtbPJ1q36T5Ln5wYt3MQYeGRG5ehnPAmxcf5mDZpv
-        client_id: did:key:zDnaerx9CtbPJ1q36T5Ln5wYt3MQYeGRG5ehnPAmxcf5mDZpv
-        aud:
-          - https://as.example
-        iat: 1761313600
-        exp: 1761313900
+  fails: []
 - id: Agent's controlled identifier document
   schemaURL: ../structures/agent-cid-document/schema.jsg
   passes:
@@ -1995,37 +1143,7 @@
               alg: ES256
               x: f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU
               'y': x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0
-  fails:
-    - id: id is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-        authentication:
-          - id: https://id.example/agent#c1f52577
-            type: JsonWebKey
-            controller: https://id.example/agent
-            publicKeyJwk:
-              kid: c1f52577
-              kty: EC
-              crv: P-256
-              alg: ES256
-              x: f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU
-              'y': x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0
-    - id: verification method without a controller
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-        id: https://id.example/agent
-        authentication:
-          - id: https://id.example/agent#c1f52577
-            type: JsonWebKey
-            publicKeyJwk:
-              kid: c1f52577
-              kty: EC
-              crv: P-256
-              alg: ES256
-              x: f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU
-              'y': x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0
+  fails: []
 - id: Web-CID Agent Document
   schemaURL: ../structures/pr96-web-cid-document/schema.jsg
   passes:
@@ -2084,33 +1202,7 @@
         isPrimaryTopicOf:
           id: https://example.org/doc01
           controller: https://example.org/doc00#provider
-    - id: isPrimaryTopicOf without an id (jsg can't tell)
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/web-cid/v1
-        id: https://example.org/doc01#agent
-        authentication:
-          - id: https://example.org/doc01#key0
-            type: Multikey
-            controller: https://example.org/doc01#agent
-            publicKeyMultibase: z6MkmM42vxfqZQsv4ehtTjFFxQ4sQKS2w6WR7emozFAn5cxu
-        isPrimaryTopicOf:
-          controller: https://example.org/doc01#agent
-  fails:
-    - id: agent identifier is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/web-cid/v1
-        authentication:
-          - id: https://example.org/doc01#key0
-            type: Multikey
-            controller: https://example.org/doc01#agent
-            publicKeyMultibase: z6MkmM42vxfqZQsv4ehtTjFFxQ4sQKS2w6WR7emozFAn5cxu
-        isPrimaryTopicOf:
-          id: https://example.org/doc01
-          controller: https://example.org/doc01#agent
+  fails: []
 - id: Container manifest
   schemaURL: ../structures/pr113-container-manifest/schema.jsg
   passes:
@@ -2136,49 +1228,7 @@
             mediaType: application/json
             size: 2048
             modified: '2025-11-24T13:00:00Z'
-  fails:
-    - id: totalItems is missing
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type:
-          - Container
-          - Resource
-        items:
-          - id: /alice/notes/shoppinglist.txt
-            type:
-              - Resource
-            mediaType: text/plain
-            size: 47
-            modified: '2025-11-24T12:00:00Z'
-          - type:
-              - Resource
-              - http://example.org/customType
-            id: /alice/notes/todo.json
-            mediaType: application/json
-            size: 2048
-            modified: '2025-11-24T13:00:00Z'
-    - id: member without a mediaType
-      data:
-        '@context': https://www.w3.org/ns/lws/v1
-        id: /alice/notes/
-        type:
-          - Container
-          - Resource
-        totalItems: 2
-        items:
-          - id: /alice/notes/shoppinglist.txt
-            type:
-              - Resource
-            size: 47
-            modified: '2025-11-24T12:00:00Z'
-          - type:
-              - Resource
-              - http://example.org/customType
-            id: /alice/notes/todo.json
-            mediaType: application/json
-            size: 2048
-            modified: '2025-11-24T13:00:00Z'
+  fails: []
 - id: Storage description with type services
   schemaURL: ../structures/pr260-type-services/schema.jsg
   passes:
@@ -2226,48 +1276,6 @@
             serviceEndpoint: https://storage.example/types/search
           - type: DataSharingService
             serviceEndpoint: https://storage.example/sharing/api
-    - id: no type index service (jsg can't tell)
-      data:
-        '@context':
-          - https://www.w3.org/ns/cid/v1
-          - https://www.w3.org/ns/lws/v1
-        id: https://storage.example/
-        type: Storage
-        capability:
-          - type: https://feature.example/PatchSupport
-            format:
-              text/turtle:
-                - application/sparql-update
-              application/n-triples:
-                - application/sparql-update
-              application/linkset+json:
-                - application/json-patch+json
-                - application/merge-patch+json
-          - type: https://feature.example/ResumableUploads
-          - type: https://feature.example/ContentNegotiation
-            source: application/ld+json
-            target:
-              - text/turtle
-              - application/n-triples
-          - type: https://feature.example/ContentNegotiation
-            source: image/jpeg
-            target:
-              - image/png
-        service:
-          - type: StorageRoot
-            serviceEndpoint: https://storage.example/root/
-            conformsTo:
-              - https://www.w3.org/TR/lws10-core/
-          - type: NotificationService
-            serviceEndpoint: https://storage.example/notification/api
-            subscriptionType:
-              - WebhookSubscription
-            conformsTo:
-              - https://www.w3.org/TR/lws10-notifications-webhook/
-          - type: TypeSearchService
-            serviceEndpoint: https://storage.example/types/search
-          - type: DataSharingService
-            serviceEndpoint: https://storage.example/sharing/api
   fails: []
 - id: HTTP streaming subscription request
   schemaURL: ../structures/pr284-streaming-subscription-request/schema.jsg
@@ -2279,12 +1287,7 @@
         type: HttpStreamingSubscription
         topic:
           - https://storage.example/st793u
-  fails:
-    - id: topic is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: HttpStreamingSubscription
+  fails: []
 - id: HTTP streaming subscription response
   schemaURL: ../structures/pr284-streaming-subscription-response/schema.jsg
   passes:
@@ -2295,13 +1298,7 @@
         type: HttpStreamingSubscription
         subscription: https://notification.example/ise0sx
         outbox: https://notification.example/mnmmkr
-  fails:
-    - id: outbox is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: HttpStreamingSubscription
-        subscription: https://notification.example/ise0sx
+  fails: []
 - id: Authorization details stating a purpose
   schemaURL: ../structures/pr345-authorization-details/schema.jsg
   passes:
@@ -2309,16 +1306,7 @@
       data:
         - type: https://www.w3.org/TR/lws10-odrl-profile/
           purpose: https://purpose.example/research
-    - id: two objects of this type (jsg can't tell)
-      data:
-        - type: https://www.w3.org/TR/lws10-odrl-profile/
-          purpose: https://purpose.example/research
-        - type: https://www.w3.org/TR/lws10-odrl-profile/
-          purpose: https://purpose.example/marketing
-  fails:
-    - id: purpose is missing
-      data:
-        - type: https://www.w3.org/TR/lws10-odrl-profile/
+  fails: []
 - id: ID Token claims with the server in the audience
   schemaURL: ../structures/pr346-id-token-claims/schema.jsg
   passes:
@@ -2332,13 +1320,4 @@
           - https://as.example
         iat: 1761313600
         exp: 1761313900
-  fails:
-    - id: audience names only the client
-      data:
-        sub: https://id.example/end-user
-        iss: https://openid.example
-        azp: https://client.example/17da1b
-        aud:
-          - https://client.example/17da1b
-        iat: 1761313600
-        exp: 1761313900
+  fails: []

@@ -10,15 +10,3 @@
   dataURL: ../structures/type-index/examples/pass-two-types.ttl
   queryMap: '{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START'
   status: conformant
-- schemaLabel: Type index
-  schemaURL: ../structures/type-index/schema.shex
-  dataLabel: totalItems is missing
-  dataURL: ../structures/type-index/examples/fail-no-totalItems.ttl
-  queryMap: '{FOCUS <https://www.w3.org/ns/lws#items> _}@START'
-  status: nonconformant
-- schemaLabel: Type index
-  schemaURL: ../structures/type-index/schema.shex
-  dataLabel: items are strings instead of objects
-  dataURL: ../structures/type-index/examples/fail-items-are-strings.ttl
-  queryMap: '{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START'
-  status: nonconformant

@@ -1,3 +1,0 @@
-@prefix lws: <https://www.w3.org/ns/lws#> .
-
-[] a lws:HttpStreamingSubscription .

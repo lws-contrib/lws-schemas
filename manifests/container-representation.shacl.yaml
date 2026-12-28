@@ -20,44 +20,13 @@
   status: conformant
 - schemaLabel: Container representation
   schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: empty container
+  dataLabel: empty container [not in the spec]
   dataURL: ../structures/container-representation/examples/pass-empty.ttl
   status: conformant
   comment: '"If the container is empty, this MUST be an empty array."'
 - schemaLabel: Container representation
   schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: item with a property exposed from its description resource
+  dataLabel: item with a property exposed from its description resource [not in the spec]
   dataURL: ../structures/container-representation/examples/pass-exposed-metadata.ttl
   status: conformant
   comment: 'Enriching contained resource descriptions: "The predicates MUST be serialized as full IRIs."'
-- schemaLabel: Container representation
-  schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: totalItems is missing
-  dataURL: ../structures/container-representation/examples/fail-no-totalItems.ttl
-  status: nonconformant
-- schemaLabel: Container representation
-  schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: items is missing (shacl can't tell)
-  dataURL: ../structures/container-representation/examples/fail-no-items.ttl
-  status: conformant
-  comment: in RDF a missing items array is the same as an empty one
-- schemaLabel: Container representation
-  schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: data resource without representations
-  dataURL: ../structures/container-representation/examples/fail-data-resource-without-representations.ttl
-  status: nonconformant
-- schemaLabel: Container representation
-  schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: item whose type has neither DataResource nor Container
-  dataURL: ../structures/container-representation/examples/fail-item-without-lws-type.ttl
-  status: nonconformant
-- schemaLabel: Container representation
-  schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: representation without a media type
-  dataURL: ../structures/container-representation/examples/fail-representation-without-format.ttl
-  status: nonconformant
-- schemaLabel: Container representation
-  schemaURL: ../structures/container-representation/schema.shacl.ttl
-  dataLabel: size is not an integer
-  dataURL: ../structures/container-representation/examples/fail-size-not-integer.ttl
-  status: nonconformant

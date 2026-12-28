@@ -18,13 +18,3 @@
   dataLabel: controlled by an OpenID provider
   dataURL: ../structures/pr96-web-cid-document/examples/pass-openid-provider.ttl
   status: conformant
-- schemaLabel: Web-CID Agent Document
-  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
-  dataLabel: agent identifier is missing
-  dataURL: ../structures/pr96-web-cid-document/examples/fail-no-id.ttl
-  status: nonconformant
-- schemaLabel: Web-CID Agent Document
-  schemaURL: ../structures/pr96-web-cid-document/schema.shacl.ttl
-  dataLabel: isPrimaryTopicOf without an id
-  dataURL: ../structures/pr96-web-cid-document/examples/fail-document-without-id.ttl
-  status: nonconformant

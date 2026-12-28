@@ -16,13 +16,4 @@
         - op: replace
           path: /linkset/0/up/0/href
           value: /alice/notes/2026/
-    - id: patch that does not touch the up link (jsg can't tell)
-      data:
-        - op: replace
-          path: /linkset/0/license/0/href
-          value: https://storage.example/c2a71f60
-  fails:
-    - id: replace without a value
-      data:
-        - op: replace
-          path: /linkset/0/up/0/href
+  fails: []

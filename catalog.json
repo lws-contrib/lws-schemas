@@ -1,7 +1,7 @@
 {
   "repository": "w3c/lws-protocol",
   "site": "https://w3c.github.io/lws-protocol/",
-  "checked": "2026-12-26T20:31:29.244Z",
+  "checked": "2026-12-28T19:01:49.184Z",
   "documents": {
     "113:lws10-core/jsonld-context.md": {
       "doc": "lws10-core/jsonld-context.md",
@@ -486,6 +486,7 @@
           "label": "container with two data resources",
           "valid": true,
           "json": "structures/container-representation/examples/pass-two-resources.json",
+          "origin": "spec",
           "document": "main:lws10-core/container-representation.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#container-representation",
           "turtle": "structures/container-representation/examples/pass-two-resources.ttl",
@@ -496,6 +497,7 @@
           "label": "response to reading a container",
           "valid": true,
           "json": "structures/container-representation/examples/pass-read-response.json",
+          "origin": "spec",
           "document": "main:lws10-core/Operations/read-resource.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#read-resource",
           "turtle": "structures/container-representation/examples/pass-read-response.ttl",
@@ -506,6 +508,7 @@
           "label": "first page of a paginated container",
           "valid": true,
           "json": "structures/container-representation/examples/pass-page-1.json",
+          "origin": "spec",
           "document": "main:lws10-core/lws-media-type.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#pagination",
           "turtle": "structures/container-representation/examples/pass-page-1.ttl",
@@ -516,6 +519,7 @@
           "label": "middle page of a paginated container",
           "valid": true,
           "json": "structures/container-representation/examples/pass-page-2.json",
+          "origin": "spec",
           "document": "main:lws10-core/lws-media-type.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#pagination",
           "turtle": "structures/container-representation/examples/pass-page-2.ttl",
@@ -528,7 +532,7 @@
           "json": "structures/container-representation/examples/pass-empty.json",
           "basis": "\"If the container is empty, this MUST be an empty array.\"",
           "of": "two-resources",
-          "authored": true,
+          "origin": "authored",
           "turtle": "structures/container-representation/examples/pass-empty.ttl",
           "shapeMap": "<https://storage.example/alice/notes/>@START"
         },
@@ -539,76 +543,11 @@
           "json": "structures/container-representation/examples/pass-exposed-metadata.json",
           "basis": "Enriching contained resource descriptions: \"The predicates MUST be serialized as full IRIs.\"",
           "of": "two-resources",
-          "authored": true,
+          "origin": "authored",
           "deviates": {
             "jsg": "JSG objects are closed, and have no wildcard for property names"
           },
           "turtle": "structures/container-representation/examples/pass-exposed-metadata.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START"
-        },
-        {
-          "id": "no-totalItems",
-          "label": "totalItems is missing",
-          "valid": false,
-          "json": "structures/container-representation/examples/fail-no-totalItems.json",
-          "of": "two-resources",
-          "turtle": "structures/container-representation/examples/fail-no-totalItems.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START"
-        },
-        {
-          "id": "no-items",
-          "label": "items is missing",
-          "valid": false,
-          "json": "structures/container-representation/examples/fail-no-items.json",
-          "of": "two-resources",
-          "deviates": {
-            "shex": "in RDF a missing items array is the same as an empty one",
-            "shacl": "in RDF a missing items array is the same as an empty one"
-          },
-          "turtle": "structures/container-representation/examples/fail-no-items.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START"
-        },
-        {
-          "id": "data-resource-without-representations",
-          "label": "data resource without representations",
-          "valid": false,
-          "json": "structures/container-representation/examples/fail-data-resource-without-representations.json",
-          "of": "two-resources",
-          "turtle": "structures/container-representation/examples/fail-data-resource-without-representations.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START"
-        },
-        {
-          "id": "item-without-lws-type",
-          "label": "item whose type has neither DataResource nor Container",
-          "valid": false,
-          "json": "structures/container-representation/examples/fail-item-without-lws-type.json",
-          "of": "two-resources",
-          "deviates": {
-            "jsg": "JSG cannot require that an array includes a particular value"
-          },
-          "turtle": "structures/container-representation/examples/fail-item-without-lws-type.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START",
-          "lost": [
-            "Dropping property that did not expand into an absolute IRI or keyword. \"modified\"",
-            "Dropping property that did not expand into an absolute IRI or keyword. \"representations\""
-          ]
-        },
-        {
-          "id": "representation-without-format",
-          "label": "representation without a media type",
-          "valid": false,
-          "json": "structures/container-representation/examples/fail-representation-without-format.json",
-          "of": "two-resources",
-          "turtle": "structures/container-representation/examples/fail-representation-without-format.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START"
-        },
-        {
-          "id": "size-not-integer",
-          "label": "size is not an integer",
-          "valid": false,
-          "json": "structures/container-representation/examples/fail-size-not-integer.json",
-          "of": "two-resources",
-          "turtle": "structures/container-representation/examples/fail-size-not-integer.ttl",
           "shapeMap": "<https://storage.example/alice/notes/>@START"
         }
       ]
@@ -642,6 +581,7 @@
           "label": "minimum storage description",
           "valid": true,
           "json": "structures/storage-description/examples/pass-minimal.json",
+          "origin": "spec",
           "document": "main:lws10-core/Discovery.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-minimal",
           "turtle": "structures/storage-description/examples/pass-minimal.ttl",
@@ -652,6 +592,7 @@
           "label": "advertises that clients may move resources",
           "valid": true,
           "json": "structures/storage-description/examples/pass-move-resource.json",
+          "origin": "spec",
           "document": "main:lws10-core/Discovery.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-move",
           "turtle": "structures/storage-description/examples/pass-move-resource.ttl",
@@ -662,6 +603,7 @@
           "label": "extension capabilities and services",
           "valid": true,
           "json": "structures/storage-description/examples/pass-full.json",
+          "origin": "spec",
           "document": "main:lws10-core/Discovery.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-resource",
           "turtle": "structures/storage-description/examples/pass-full.ttl",
@@ -680,6 +622,7 @@
           "label": "with a notification service",
           "valid": true,
           "json": "structures/storage-description/examples/pass-notification-service.json",
+          "origin": "spec",
           "document": "main:lws10-core/Notifications.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#notification-discovery",
           "turtle": "structures/storage-description/examples/pass-notification-service.ttl",
@@ -690,6 +633,7 @@
           "label": "with a key for signing webhook deliveries",
           "valid": true,
           "json": "structures/storage-description/examples/pass-signing-key.json",
+          "origin": "spec",
           "document": "main:lws10-notifications-webhook/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-notifications-webhook/#webhook-authentication",
           "turtle": "structures/storage-description/examples/pass-signing-key.ttl",
@@ -700,6 +644,7 @@
           "label": "with access request and access grant services",
           "valid": true,
           "json": "structures/storage-description/examples/pass-access-services.json",
+          "origin": "spec",
           "document": "main:lws10-access/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-access/#access-discovery",
           "turtle": "structures/storage-description/examples/pass-access-services.ttl",
@@ -712,73 +657,8 @@
           "json": "structures/storage-description/examples/pass-exposed-metadata.json",
           "basis": "Capability ExposedMetadata, which has the note \"Maybe include an example here?\"",
           "of": "minimal",
-          "authored": true,
+          "origin": "authored",
           "turtle": "structures/storage-description/examples/pass-exposed-metadata.ttl",
-          "shapeMap": "<https://storage.example/>@START"
-        },
-        {
-          "id": "no-storage-root",
-          "label": "no StorageRoot service",
-          "valid": false,
-          "json": "structures/storage-description/examples/fail-no-storage-root.json",
-          "of": "notification-service",
-          "deviates": {
-            "jsg": "JSG cannot require that an array includes a particular member"
-          },
-          "turtle": "structures/storage-description/examples/fail-no-storage-root.ttl",
-          "shapeMap": "<https://storage.example/>@START"
-        },
-        {
-          "id": "root-without-conformsTo",
-          "label": "StorageRoot without conformsTo",
-          "valid": false,
-          "json": "structures/storage-description/examples/fail-root-without-conformsTo.json",
-          "of": "minimal",
-          "turtle": "structures/storage-description/examples/fail-root-without-conformsTo.ttl",
-          "shapeMap": "<https://storage.example/>@START"
-        },
-        {
-          "id": "root-conforms-to-something-else",
-          "label": "StorageRoot does not name lws10-core",
-          "valid": false,
-          "json": "structures/storage-description/examples/fail-root-conforms-to-something-else.json",
-          "of": "minimal",
-          "deviates": {
-            "jsg": "JSG cannot require that an array includes a particular value"
-          },
-          "turtle": "structures/storage-description/examples/fail-root-conforms-to-something-else.ttl",
-          "shapeMap": "<https://storage.example/>@START"
-        },
-        {
-          "id": "service-without-endpoint",
-          "label": "service without a serviceEndpoint",
-          "valid": false,
-          "json": "structures/storage-description/examples/fail-service-without-endpoint.json",
-          "of": "notification-service",
-          "turtle": "structures/storage-description/examples/fail-service-without-endpoint.ttl",
-          "shapeMap": "<https://storage.example/>@START"
-        },
-        {
-          "id": "notification-service-without-types",
-          "label": "notification service without subscriptionType",
-          "valid": false,
-          "json": "structures/storage-description/examples/fail-notification-service-without-types.json",
-          "of": "notification-service",
-          "turtle": "structures/storage-description/examples/fail-notification-service-without-types.ttl",
-          "shapeMap": "<https://storage.example/>@START"
-        },
-        {
-          "id": "contexts-reversed",
-          "label": "contexts in the wrong order",
-          "valid": false,
-          "json": "structures/storage-description/examples/fail-contexts-reversed.json",
-          "of": "minimal",
-          "deviates": {
-            "jsg": "JSG cannot constrain the order of an array",
-            "shex": "the order of contexts does not change the RDF",
-            "shacl": "the order of contexts does not change the RDF"
-          },
-          "turtle": "structures/storage-description/examples/fail-contexts-reversed.ttl",
           "shapeMap": "<https://storage.example/>@START"
         }
       ]
@@ -806,7 +686,7 @@
           "valid": true,
           "json": "structures/linkset/examples/pass-data-resource.json",
           "basis": "Linkset resource, whose example is still \"TODO put an example linkset here\"",
-          "authored": true
+          "origin": "authored"
         },
         {
           "id": "storage-root",
@@ -814,14 +694,15 @@
           "valid": true,
           "json": "structures/linkset/examples/pass-storage-root.json",
           "basis": "\"As an exception, the storage root's linkset resource MUST NOT contain that link.\"",
-          "authored": true
+          "origin": "authored"
         },
         {
           "id": "spec-before-update",
-          "label": "spec example: linkset before an update",
+          "label": "linkset before an update",
           "valid": false,
           "json": "structures/linkset/examples/fail-spec-before-update.json",
           "issue": "This spec example omits the linkset, storage, type and up links that the Linkset resource section requires in every linkset.",
+          "origin": "spec",
           "deviates": {
             "jsg": "JSG cannot require particular keys in a map"
           },
@@ -830,10 +711,11 @@
         },
         {
           "id": "spec-after-update",
-          "label": "spec example: linkset after adding a license",
+          "label": "linkset after adding a license",
           "valid": false,
           "json": "structures/linkset/examples/fail-spec-after-update.json",
           "issue": "This spec example omits the linkset, storage, type and up links that the Linkset resource section requires in every linkset.",
+          "origin": "spec",
           "deviates": {
             "jsg": "JSG cannot require particular keys in a map"
           },
@@ -842,42 +724,16 @@
         },
         {
           "id": "spec-after-move",
-          "label": "spec example: linkset after a move",
+          "label": "linkset after a move",
           "valid": false,
           "json": "structures/linkset/examples/fail-spec-after-move.json",
           "issue": "This spec example omits the describedby, storage and type links that the Linkset resource section requires in every linkset.",
+          "origin": "spec",
           "deviates": {
             "jsg": "JSG cannot require particular keys in a map"
           },
           "document": "main:lws10-core/Operations/moving-resources.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
-        },
-        {
-          "id": "no-anchor",
-          "label": "link context without an anchor",
-          "valid": false,
-          "json": "structures/linkset/examples/fail-no-anchor.json",
-          "of": "data-resource",
-          "deviates": {
-            "jsg": "JSG cannot require particular keys in a map"
-          }
-        },
-        {
-          "id": "two-parents",
-          "label": "two up links",
-          "valid": false,
-          "json": "structures/linkset/examples/fail-two-parents.json",
-          "of": "data-resource",
-          "deviates": {
-            "jsg": "JSG cannot constrain particular keys in a map"
-          }
-        },
-        {
-          "id": "target-without-href",
-          "label": "link target without an href",
-          "valid": false,
-          "json": "structures/linkset/examples/fail-target-without-href.json",
-          "of": "data-resource"
         }
       ]
     },
@@ -902,6 +758,7 @@
           "label": "move between containers with opaque identifiers",
           "valid": true,
           "json": "structures/linkset-move-patch/examples/pass-opaque-identifiers.json",
+          "origin": "spec",
           "document": "main:lws10-core/Operations/moving-resources.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
         },
@@ -910,6 +767,7 @@
           "label": "move where the server assigns a new identifier",
           "valid": true,
           "json": "structures/linkset-move-patch/examples/pass-new-identifier.json",
+          "origin": "spec",
           "document": "main:lws10-core/Operations/moving-resources.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
         },
@@ -919,25 +777,9 @@
           "valid": true,
           "json": "structures/linkset-move-patch/examples/pass-into-descendant.json",
           "comment": "Well formed; the server refuses it because of the state of the storage.",
+          "origin": "spec",
           "document": "main:lws10-core/Operations/moving-resources.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
-        },
-        {
-          "id": "no-value",
-          "label": "replace without a value",
-          "valid": false,
-          "json": "structures/linkset-move-patch/examples/fail-no-value.json",
-          "of": "opaque-identifiers"
-        },
-        {
-          "id": "other-link",
-          "label": "patch that does not touch the up link",
-          "valid": false,
-          "json": "structures/linkset-move-patch/examples/fail-other-link.json",
-          "of": "opaque-identifiers",
-          "deviates": {
-            "jsg": "JSG cannot require that an array includes a particular member"
-          }
         }
       ]
     },
@@ -962,15 +804,9 @@
           "label": "a move would create a cycle",
           "valid": true,
           "json": "structures/problem-details/examples/pass-cycle.json",
+          "origin": "spec",
           "document": "main:lws10-core/Operations/moving-resources.md",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#moving-resources"
-        },
-        {
-          "id": "status-out-of-range",
-          "label": "status is not an HTTP status code",
-          "valid": false,
-          "json": "structures/problem-details/examples/fail-status-out-of-range.json",
-          "of": "cycle"
         }
       ]
     },
@@ -1004,6 +840,7 @@
           "label": "a resource was deleted",
           "valid": true,
           "json": "structures/notification/examples/pass-delete.json",
+          "origin": "spec",
           "document": "main:lws10-core/Notifications.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#envelope-properties",
           "turtle": "structures/notification/examples/pass-delete.ttl",
@@ -1014,6 +851,7 @@
           "label": "two activities in one notification",
           "valid": true,
           "json": "structures/notification/examples/pass-batch.json",
+          "origin": "spec",
           "document": "main:lws10-core/Notifications.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#batching",
           "turtle": "structures/notification/examples/pass-batch.ttl",
@@ -1026,44 +864,8 @@
           "json": "structures/notification/examples/pass-move.json",
           "basis": "Activity Types: Move, with origin and target",
           "of": "delete",
-          "authored": true,
+          "origin": "authored",
           "turtle": "structures/notification/examples/pass-move.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
-        },
-        {
-          "id": "no-storage",
-          "label": "storage is missing",
-          "valid": false,
-          "json": "structures/notification/examples/fail-no-storage.json",
-          "of": "delete",
-          "turtle": "structures/notification/examples/fail-no-storage.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
-        },
-        {
-          "id": "no-published",
-          "label": "activity without a published time",
-          "valid": false,
-          "json": "structures/notification/examples/fail-no-published.json",
-          "of": "delete",
-          "turtle": "structures/notification/examples/fail-no-published.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
-        },
-        {
-          "id": "object-without-type",
-          "label": "activity object without a type",
-          "valid": false,
-          "json": "structures/notification/examples/fail-object-without-type.json",
-          "of": "delete",
-          "turtle": "structures/notification/examples/fail-object-without-type.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
-        },
-        {
-          "id": "published-not-datetime",
-          "label": "published is a date, not a date-time",
-          "valid": false,
-          "json": "structures/notification/examples/fail-published-not-datetime.json",
-          "of": "delete",
-          "turtle": "structures/notification/examples/fail-published-not-datetime.ttl",
           "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#activity> _}@START"
         }
       ]
@@ -1098,6 +900,7 @@
           "label": "subscription request in lws10-core",
           "valid": true,
           "json": "structures/webhook-subscription-request/examples/pass-core.json",
+          "origin": "spec",
           "document": "main:lws10-core/Notifications.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#subscription-request",
           "turtle": "structures/webhook-subscription-request/examples/pass-core.ttl",
@@ -1111,46 +914,10 @@
           "label": "subscription request with an expiry",
           "valid": true,
           "json": "structures/webhook-subscription-request/examples/pass-with-expiry.json",
+          "origin": "spec",
           "document": "main:lws10-notifications-webhook/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-notifications-webhook/#webhook-subscription",
           "turtle": "structures/webhook-subscription-request/examples/pass-with-expiry.ttl",
-          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START",
-          "lost": [
-            "Dropping property that did not expand into an absolute IRI or keyword. \"inbox\""
-          ]
-        },
-        {
-          "id": "no-topic",
-          "label": "topic is missing",
-          "valid": false,
-          "json": "structures/webhook-subscription-request/examples/fail-no-topic.json",
-          "of": "with-expiry",
-          "turtle": "structures/webhook-subscription-request/examples/fail-no-topic.ttl",
-          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START",
-          "lost": [
-            "Dropping property that did not expand into an absolute IRI or keyword. \"inbox\""
-          ]
-        },
-        {
-          "id": "no-inbox",
-          "label": "inbox is missing",
-          "valid": false,
-          "json": "structures/webhook-subscription-request/examples/fail-no-inbox.json",
-          "of": "with-expiry",
-          "deviates": {
-            "shex": "the LWS context drops inbox from every webhook subscription, so it cannot be required",
-            "shacl": "the LWS context drops inbox from every webhook subscription, so it cannot be required"
-          },
-          "turtle": "structures/webhook-subscription-request/examples/fail-no-inbox.ttl",
-          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START"
-        },
-        {
-          "id": "expires-not-datetime",
-          "label": "expires is not a date-time",
-          "valid": false,
-          "json": "structures/webhook-subscription-request/examples/fail-expires-not-datetime.json",
-          "of": "with-expiry",
-          "turtle": "structures/webhook-subscription-request/examples/fail-expires-not-datetime.ttl",
           "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START",
           "lost": [
             "Dropping property that did not expand into an absolute IRI or keyword. \"inbox\""
@@ -1187,18 +954,10 @@
           "label": "subscription created",
           "valid": true,
           "json": "structures/webhook-subscription-response/examples/pass-created.json",
+          "origin": "spec",
           "document": "main:lws10-notifications-webhook/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-notifications-webhook/#webhook-subscription",
           "turtle": "structures/webhook-subscription-response/examples/pass-created.ttl",
-          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START"
-        },
-        {
-          "id": "no-subscription",
-          "label": "subscription URL is missing",
-          "valid": false,
-          "json": "structures/webhook-subscription-response/examples/fail-no-subscription.json",
-          "of": "created",
-          "turtle": "structures/webhook-subscription-response/examples/fail-no-subscription.ttl",
           "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#WebhookSubscription>}@START"
         }
       ]
@@ -1232,6 +991,7 @@
           "label": "request to read and create",
           "valid": true,
           "json": "structures/access-request/examples/pass-read-create.json",
+          "origin": "spec",
           "document": "main:lws10-access/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-access/#access-data-model",
           "turtle": "structures/access-request/examples/pass-read-create.ttl",
@@ -1242,6 +1002,7 @@
           "label": "request in the ODRL profile",
           "valid": true,
           "json": "structures/access-request/examples/pass-odrl-profile.json",
+          "origin": "spec",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#introduction",
           "turtle": "structures/access-request/examples/pass-odrl-profile.ttl",
@@ -1253,7 +1014,7 @@
           "valid": true,
           "json": "structures/access-request/examples/pass-purposes.json",
           "of": "read-create",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-purpose",
           "turtle": "structures/access-request/examples/pass-purposes.ttl",
@@ -1265,46 +1026,10 @@
           "valid": true,
           "json": "structures/access-request/examples/pass-several-targets.json",
           "of": "read-create",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#odrl-target",
           "turtle": "structures/access-request/examples/pass-several-targets.ttl",
-          "shapeMap": "<https://access.example/request/1>@START"
-        },
-        {
-          "id": "no-storage",
-          "label": "storage is missing",
-          "valid": false,
-          "json": "structures/access-request/examples/fail-no-storage.json",
-          "of": "read-create",
-          "turtle": "structures/access-request/examples/fail-no-storage.ttl",
-          "shapeMap": "<https://access.example/request/1>@START"
-        },
-        {
-          "id": "no-assignee",
-          "label": "permission without an assignee",
-          "valid": false,
-          "json": "structures/access-request/examples/fail-no-assignee.json",
-          "of": "read-create",
-          "turtle": "structures/access-request/examples/fail-no-assignee.ttl",
-          "shapeMap": "<https://access.example/request/1>@START"
-        },
-        {
-          "id": "unknown-action",
-          "label": "action that the profile does not define",
-          "valid": false,
-          "json": "structures/access-request/examples/fail-unknown-action.json",
-          "of": "read-create",
-          "turtle": "structures/access-request/examples/fail-unknown-action.ttl",
-          "shapeMap": "<https://access.example/request/1>@START"
-        },
-        {
-          "id": "agreement",
-          "label": "Agreement policy in a request",
-          "valid": false,
-          "json": "structures/access-request/examples/fail-agreement.json",
-          "of": "read-create",
-          "turtle": "structures/access-request/examples/fail-agreement.ttl",
           "shapeMap": "<https://access.example/request/1>@START"
         }
       ]
@@ -1338,6 +1063,7 @@
           "label": "grant to read a project",
           "valid": true,
           "json": "structures/access-grant/examples/pass-read.json",
+          "origin": "spec",
           "document": "main:lws10-access/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-access/#access-data-model",
           "turtle": "structures/access-grant/examples/pass-read.ttl",
@@ -1349,7 +1075,7 @@
           "valid": true,
           "json": "structures/access-grant/examples/pass-combined-constraints.json",
           "of": "read",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-combining",
           "turtle": "structures/access-grant/examples/pass-combined-constraints.ttl",
@@ -1361,7 +1087,7 @@
           "valid": true,
           "json": "structures/access-grant/examples/pass-time-window.json",
           "of": "read",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-temporal",
           "turtle": "structures/access-grant/examples/pass-time-window.ttl",
@@ -1373,7 +1099,7 @@
           "valid": true,
           "json": "structures/access-grant/examples/pass-client.json",
           "of": "read",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#constraint-client",
           "turtle": "structures/access-grant/examples/pass-client.ttl",
@@ -1385,7 +1111,7 @@
           "valid": true,
           "json": "structures/access-grant/examples/pass-single-resource.json",
           "of": "read",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#target-resource",
           "turtle": "structures/access-grant/examples/pass-single-resource.ttl",
@@ -1397,7 +1123,7 @@
           "valid": true,
           "json": "structures/access-grant/examples/pass-by-format.json",
           "of": "read",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#refinement-format",
           "turtle": "structures/access-grant/examples/pass-by-format.ttl",
@@ -1409,55 +1135,10 @@
           "valid": true,
           "json": "structures/access-grant/examples/pass-by-type.json",
           "of": "read",
-          "graft": true,
+          "origin": "combined",
           "document": "main:lws10-odrl-profile/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#refinement-type",
           "turtle": "structures/access-grant/examples/pass-by-type.ttl",
-          "shapeMap": "<https://access.example/grant/1>@START"
-        },
-        {
-          "id": "no-assigner",
-          "label": "permission without an assigner",
-          "valid": false,
-          "json": "structures/access-grant/examples/fail-no-assigner.json",
-          "of": "read",
-          "turtle": "structures/access-grant/examples/fail-no-assigner.ttl",
-          "shapeMap": "<https://access.example/grant/1>@START"
-        },
-        {
-          "id": "other-profile",
-          "label": "policy in another profile",
-          "valid": false,
-          "json": "structures/access-grant/examples/fail-other-profile.json",
-          "of": "read",
-          "turtle": "structures/access-grant/examples/fail-other-profile.ttl",
-          "shapeMap": "<https://access.example/grant/1>@START"
-        },
-        {
-          "id": "collection-without-source",
-          "label": "asset collection without a source",
-          "valid": false,
-          "json": "structures/access-grant/examples/fail-collection-without-source.json",
-          "of": "read",
-          "turtle": "structures/access-grant/examples/fail-collection-without-source.ttl",
-          "shapeMap": "<https://access.example/grant/1>@START"
-        },
-        {
-          "id": "unknown-operator",
-          "label": "operator that the profile does not define",
-          "valid": false,
-          "json": "structures/access-grant/examples/fail-unknown-operator.json",
-          "of": "read",
-          "turtle": "structures/access-grant/examples/fail-unknown-operator.ttl",
-          "shapeMap": "<https://access.example/grant/1>@START"
-        },
-        {
-          "id": "untyped-date",
-          "label": "date constraint given as a plain string",
-          "valid": false,
-          "json": "structures/access-grant/examples/fail-untyped-date.json",
-          "of": "read",
-          "turtle": "structures/access-grant/examples/fail-untyped-date.ttl",
           "shapeMap": "<https://access.example/grant/1>@START"
         }
       ]
@@ -1491,18 +1172,10 @@
           "label": "profile.jsonld",
           "valid": true,
           "json": "structures/odrl-profile-description/examples/pass-profile.json",
+          "origin": "spec",
           "document": "main:lws10-odrl-profile/profile.jsonld",
           "section": "https://w3c.github.io/lws-protocol/lws10-odrl-profile/#profile-terms",
           "turtle": "structures/odrl-profile-description/examples/pass-profile.ttl",
-          "shapeMap": "<https://www.w3.org/TR/lws10-odrl-profile/>@START"
-        },
-        {
-          "id": "action-without-includedIn",
-          "label": "action that is not included in another",
-          "valid": false,
-          "json": "structures/odrl-profile-description/examples/fail-action-without-includedIn.json",
-          "of": "profile",
-          "turtle": "structures/odrl-profile-description/examples/fail-action-without-includedIn.ttl",
           "shapeMap": "<https://www.w3.org/TR/lws10-odrl-profile/>@START"
         }
       ]
@@ -1537,6 +1210,7 @@
           "label": "page with three types",
           "valid": true,
           "json": "structures/type-index/examples/pass-three-types.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#type-index-get",
           "turtle": "structures/type-index/examples/pass-three-types.ttl",
@@ -1547,27 +1221,10 @@
           "label": "page with two types",
           "valid": true,
           "json": "structures/type-index/examples/pass-two-types.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
           "turtle": "structures/type-index/examples/pass-two-types.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
-        },
-        {
-          "id": "no-totalItems",
-          "label": "totalItems is missing",
-          "valid": false,
-          "json": "structures/type-index/examples/fail-no-totalItems.json",
-          "of": "three-types",
-          "turtle": "structures/type-index/examples/fail-no-totalItems.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#items> _}@START"
-        },
-        {
-          "id": "items-are-strings",
-          "label": "items are strings instead of objects",
-          "valid": false,
-          "json": "structures/type-index/examples/fail-items-are-strings.json",
-          "of": "two-types",
-          "turtle": "structures/type-index/examples/fail-items-are-strings.ttl",
           "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
         }
       ]
@@ -1594,6 +1251,7 @@
           "label": "(schema:Person OR foaf:Person) AND lws:DataResource",
           "valid": true,
           "json": "structures/type-search-query/examples/pass-or-group.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#type-search-query"
         },
@@ -1602,6 +1260,7 @@
           "label": "schema:Person AND lws:DataResource",
           "valid": true,
           "json": "structures/type-search-query/examples/pass-two-types.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples"
         },
@@ -1610,6 +1269,7 @@
           "label": "containers",
           "valid": true,
           "json": "structures/type-search-query/examples/pass-containers.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples"
         },
@@ -1618,6 +1278,7 @@
           "label": "with an indexed relation",
           "valid": true,
           "json": "structures/type-search-query/examples/pass-relation.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples"
         },
@@ -1628,7 +1289,7 @@
           "json": "structures/type-search-query/examples/pass-no-constraint.json",
           "basis": "\"A filter key whose entire value is an empty array expresses no constraint\"",
           "of": "containers",
-          "authored": true
+          "origin": "authored"
         },
         {
           "id": "ignored-context",
@@ -1637,31 +1298,10 @@
           "json": "structures/type-search-query/examples/pass-ignored-context.json",
           "basis": "\"A member whose name begins with @ … MUST be ignored\"",
           "of": "containers",
-          "authored": true,
+          "origin": "authored",
           "deviates": {
             "jsg": "a JSG map has one type for all of its values, so it cannot ignore some keys"
           }
-        },
-        {
-          "id": "empty-group",
-          "label": "empty OR group",
-          "valid": false,
-          "json": "structures/type-search-query/examples/fail-empty-group.json",
-          "of": "or-group"
-        },
-        {
-          "id": "type-not-array",
-          "label": "type is not an array",
-          "valid": false,
-          "json": "structures/type-search-query/examples/fail-type-not-array.json",
-          "of": "containers"
-        },
-        {
-          "id": "relative-iri",
-          "label": "type is not an absolute IRI",
-          "valid": false,
-          "json": "structures/type-search-query/examples/fail-relative-iri.json",
-          "of": "containers"
         }
       ]
     },
@@ -1695,6 +1335,7 @@
           "label": "three people",
           "valid": true,
           "json": "structures/type-search-result/examples/pass-people.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
           "turtle": "structures/type-search-result/examples/pass-people.ttl",
@@ -1705,6 +1346,7 @@
           "label": "two containers",
           "valid": true,
           "json": "structures/type-search-result/examples/pass-containers.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
           "turtle": "structures/type-search-result/examples/pass-containers.ttl",
@@ -1715,6 +1357,7 @@
           "label": "matches for either of two types",
           "valid": true,
           "json": "structures/type-search-result/examples/pass-or-group.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
           "turtle": "structures/type-search-result/examples/pass-or-group.ttl",
@@ -1725,27 +1368,10 @@
           "label": "matches for an indexed relation",
           "valid": true,
           "json": "structures/type-search-result/examples/pass-relation.json",
+          "origin": "spec",
           "document": "main:lws10-index/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-index/#examples",
           "turtle": "structures/type-search-result/examples/pass-relation.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
-        },
-        {
-          "id": "item-without-type",
-          "label": "item without a type",
-          "valid": false,
-          "json": "structures/type-search-result/examples/fail-item-without-type.json",
-          "of": "people",
-          "turtle": "structures/type-search-result/examples/fail-item-without-type.ttl",
-          "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
-        },
-        {
-          "id": "container-instead-of-page",
-          "label": "Container instead of ContainerPage",
-          "valid": false,
-          "json": "structures/type-search-result/examples/fail-container-instead-of-page.json",
-          "of": "people",
-          "turtle": "structures/type-search-result/examples/fail-container-instead-of-page.ttl",
           "shapeMap": "{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START"
         }
       ]
@@ -1771,22 +1397,9 @@
           "label": "metadata of a photo",
           "valid": true,
           "json": "structures/protected-resource-metadata/examples/pass-photo.json",
+          "origin": "spec",
           "document": "main:lws10-oauth/Authorization.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-protected-resource-metadata"
-        },
-        {
-          "id": "no-authorization-servers",
-          "label": "authorization_servers is missing",
-          "valid": false,
-          "json": "structures/protected-resource-metadata/examples/fail-no-authorization-servers.json",
-          "of": "photo"
-        },
-        {
-          "id": "empty-authorization-servers",
-          "label": "authorization_servers is empty",
-          "valid": false,
-          "json": "structures/protected-resource-metadata/examples/fail-empty-authorization-servers.json",
-          "of": "photo"
         }
       ]
     },
@@ -1811,25 +1424,9 @@
           "label": "metadata of an authorization server",
           "valid": true,
           "json": "structures/authorization-server-metadata/examples/pass-metadata.json",
+          "origin": "spec",
           "document": "main:lws10-oauth/Authorization.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-server-metadata"
-        },
-        {
-          "id": "no-https",
-          "label": "https is not a supported subject identifier type",
-          "valid": false,
-          "json": "structures/authorization-server-metadata/examples/fail-no-https.json",
-          "of": "metadata",
-          "deviates": {
-            "jsg": "JSG cannot require that an array includes a particular value"
-          }
-        },
-        {
-          "id": "no-token-endpoint",
-          "label": "token_endpoint is missing",
-          "valid": false,
-          "json": "structures/authorization-server-metadata/examples/fail-no-token-endpoint.json",
-          "of": "metadata"
         }
       ]
     },
@@ -1855,15 +1452,9 @@
           "label": "bearer token",
           "valid": true,
           "json": "structures/token-response/examples/pass-bearer.json",
+          "origin": "spec",
           "document": "main:lws10-oauth/Authorization.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-token-exchange-successful-response"
-        },
-        {
-          "id": "no-token-type",
-          "label": "token_type is missing",
-          "valid": false,
-          "json": "structures/token-response/examples/fail-no-token-type.json",
-          "of": "bearer"
         }
       ]
     },
@@ -1888,6 +1479,7 @@
           "label": "invalid request",
           "valid": true,
           "json": "structures/token-error/examples/pass-invalid-request.json",
+          "origin": "spec",
           "document": "main:lws10-oauth/Authorization.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-token-exchange-error-response"
         },
@@ -1898,14 +1490,7 @@
           "json": "structures/token-error/examples/pass-invalid-target.json",
           "basis": "Token Exchange Request: \"using the invalid_target error code\"",
           "of": "invalid-request",
-          "authored": true
-        },
-        {
-          "id": "unknown-error",
-          "label": "unregistered error code",
-          "valid": false,
-          "json": "structures/token-error/examples/fail-unknown-error.json",
-          "of": "invalid-request"
+          "origin": "authored"
         }
       ]
     },
@@ -1930,22 +1515,9 @@
           "label": "access token for an agent",
           "valid": true,
           "json": "structures/access-token-claims/examples/pass-agent.json",
+          "origin": "spec",
           "document": "main:lws10-oauth/Authorization.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-access-token"
-        },
-        {
-          "id": "no-jti",
-          "label": "jti is missing",
-          "valid": false,
-          "json": "structures/access-token-claims/examples/fail-no-jti.json",
-          "of": "agent"
-        },
-        {
-          "id": "sub-not-uri",
-          "label": "sub is not a URI",
-          "valid": false,
-          "json": "structures/access-token-claims/examples/fail-sub-not-uri.json",
-          "of": "agent"
         }
       ]
     },
@@ -1970,6 +1542,7 @@
           "label": "of an access token",
           "valid": true,
           "json": "structures/jose-header/examples/pass-access-token.json",
+          "origin": "spec",
           "document": "main:lws10-oauth/Authorization.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-oauth/#example-authorization-access-token"
         },
@@ -1978,6 +1551,7 @@
           "label": "of an OpenID Connect ID Token",
           "valid": true,
           "json": "structures/jose-header/examples/pass-openid.json",
+          "origin": "spec",
           "document": "main:lws10-authn-openid/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-openid/#example-id-token"
         },
@@ -1986,6 +1560,7 @@
           "label": "of a self-issued credential",
           "valid": true,
           "json": "structures/jose-header/examples/pass-ssi-cid.json",
+          "origin": "spec",
           "document": "main:lws10-authn-ssi-cid/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-cid/#example-authentication-token"
         },
@@ -1994,15 +1569,9 @@
           "label": "of a did:key credential",
           "valid": true,
           "json": "structures/jose-header/examples/pass-did-key.json",
+          "origin": "spec",
           "document": "main:lws10-authn-ssi-did-key/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-did-key/#example-authentication-token"
-        },
-        {
-          "id": "alg-none",
-          "label": "unsigned token",
-          "valid": false,
-          "json": "structures/jose-header/examples/fail-alg-none.json",
-          "of": "ssi-cid"
         }
       ]
     },
@@ -2027,15 +1596,9 @@
           "label": "ID Token for an end user",
           "valid": true,
           "json": "structures/id-token-claims/examples/pass-end-user.json",
+          "origin": "spec",
           "document": "main:lws10-authn-openid/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-openid/#example-id-token"
-        },
-        {
-          "id": "no-azp",
-          "label": "azp is missing",
-          "valid": false,
-          "json": "structures/id-token-claims/examples/fail-no-azp.json",
-          "of": "end-user"
         }
       ]
     },
@@ -2060,26 +1623,9 @@
           "label": "credential issued by an agent",
           "valid": true,
           "json": "structures/self-issued-claims/examples/pass-agent.json",
+          "origin": "spec",
           "document": "main:lws10-authn-ssi-cid/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-cid/#example-authentication-token"
-        },
-        {
-          "id": "no-exp",
-          "label": "exp is missing",
-          "valid": false,
-          "json": "structures/self-issued-claims/examples/fail-no-exp.json",
-          "of": "agent"
-        },
-        {
-          "id": "different-issuer",
-          "label": "iss differs from sub",
-          "valid": false,
-          "json": "structures/self-issued-claims/examples/fail-different-issuer.json",
-          "of": "agent",
-          "deviates": {
-            "json-schema": "JSON Schema cannot compare two members",
-            "jsg": "JSG cannot compare two members"
-          }
         }
       ]
     },
@@ -2104,15 +1650,9 @@
           "label": "credential issued by an agent",
           "valid": true,
           "json": "structures/did-key-claims/examples/pass-agent.json",
+          "origin": "spec",
           "document": "main:lws10-authn-ssi-did-key/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-did-key/#example-authentication-token"
-        },
-        {
-          "id": "https-subject",
-          "label": "sub is not a did:key",
-          "valid": false,
-          "json": "structures/did-key-claims/examples/fail-https-subject.json",
-          "of": "agent"
         }
       ]
     },
@@ -2145,6 +1685,7 @@
           "label": "names an OpenID provider",
           "valid": true,
           "json": "structures/agent-cid-document/examples/pass-openid-provider.json",
+          "origin": "spec",
           "document": "main:lws10-authn-openid/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-openid/#example-cid",
           "turtle": "structures/agent-cid-document/examples/pass-openid-provider.ttl",
@@ -2155,27 +1696,10 @@
           "label": "has an authentication key",
           "valid": true,
           "json": "structures/agent-cid-document/examples/pass-json-web-key.json",
+          "origin": "spec",
           "document": "main:lws10-authn-ssi-cid/index.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-authn-ssi-cid/#example-cid",
           "turtle": "structures/agent-cid-document/examples/pass-json-web-key.ttl",
-          "shapeMap": "<https://id.example/agent>@START"
-        },
-        {
-          "id": "no-id",
-          "label": "id is missing",
-          "valid": false,
-          "json": "structures/agent-cid-document/examples/fail-no-id.json",
-          "of": "json-web-key",
-          "turtle": "structures/agent-cid-document/examples/fail-no-id.ttl",
-          "shapeMap": "{FOCUS <https://w3id.org/security#authenticationMethod> _}@START"
-        },
-        {
-          "id": "key-without-controller",
-          "label": "verification method without a controller",
-          "valid": false,
-          "json": "structures/agent-cid-document/examples/fail-key-without-controller.json",
-          "of": "json-web-key",
-          "turtle": "structures/agent-cid-document/examples/fail-key-without-controller.ttl",
           "shapeMap": "<https://id.example/agent>@START"
         }
       ]
@@ -2210,6 +1734,7 @@
           "label": "simple agent document",
           "valid": true,
           "json": "structures/pr96-web-cid-document/examples/pass-simple.json",
+          "origin": "spec",
           "document": "96:ident-cid-web/index.html",
           "turtle": "structures/pr96-web-cid-document/examples/pass-simple.ttl",
           "shapeMap": "<https://example.org/doc01#agent>@START"
@@ -2219,6 +1744,7 @@
           "label": "with metadata about the document",
           "valid": true,
           "json": "structures/pr96-web-cid-document/examples/pass-document-metadata.json",
+          "origin": "spec",
           "document": "96:ident-cid-web/index.html",
           "turtle": "structures/pr96-web-cid-document/examples/pass-document-metadata.ttl",
           "shapeMap": "<https://example.org/doc01#agent>@START"
@@ -2228,6 +1754,7 @@
           "label": "with an authentication key",
           "valid": true,
           "json": "structures/pr96-web-cid-document/examples/pass-verification-method.json",
+          "origin": "spec",
           "document": "96:ident-cid-web/index.html",
           "turtle": "structures/pr96-web-cid-document/examples/pass-verification-method.ttl",
           "shapeMap": "<https://example.org/doc01#agent>@START"
@@ -2237,29 +1764,9 @@
           "label": "controlled by an OpenID provider",
           "valid": true,
           "json": "structures/pr96-web-cid-document/examples/pass-openid-provider.json",
+          "origin": "spec",
           "document": "96:ident-cid-web/index.html",
           "turtle": "structures/pr96-web-cid-document/examples/pass-openid-provider.ttl",
-          "shapeMap": "<https://example.org/doc01#agent>@START"
-        },
-        {
-          "id": "no-id",
-          "label": "agent identifier is missing",
-          "valid": false,
-          "json": "structures/pr96-web-cid-document/examples/fail-no-id.json",
-          "of": "verification-method",
-          "turtle": "structures/pr96-web-cid-document/examples/fail-no-id.ttl",
-          "shapeMap": "{FOCUS <https://w3id.org/security#authenticationMethod> _}@START"
-        },
-        {
-          "id": "document-without-id",
-          "label": "isPrimaryTopicOf without an id",
-          "valid": false,
-          "json": "structures/pr96-web-cid-document/examples/fail-document-without-id.json",
-          "of": "verification-method",
-          "deviates": {
-            "jsg": "JSG cannot require particular keys in a map"
-          },
-          "turtle": "structures/pr96-web-cid-document/examples/fail-document-without-id.ttl",
           "shapeMap": "<https://example.org/doc01#agent>@START"
         }
       ]
@@ -2295,26 +1802,9 @@
           "label": "manifest with two resources",
           "valid": true,
           "json": "structures/pr113-container-manifest/examples/pass-two-resources.json",
+          "origin": "spec",
           "document": "113:lws10-core/manifest-representation.md",
           "turtle": "structures/pr113-container-manifest/examples/pass-two-resources.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START"
-        },
-        {
-          "id": "no-totalItems",
-          "label": "totalItems is missing",
-          "valid": false,
-          "json": "structures/pr113-container-manifest/examples/fail-no-totalItems.json",
-          "of": "two-resources",
-          "turtle": "structures/pr113-container-manifest/examples/fail-no-totalItems.ttl",
-          "shapeMap": "<https://storage.example/alice/notes/>@START"
-        },
-        {
-          "id": "no-media-type",
-          "label": "member without a mediaType",
-          "valid": false,
-          "json": "structures/pr113-container-manifest/examples/fail-no-media-type.json",
-          "of": "two-resources",
-          "turtle": "structures/pr113-container-manifest/examples/fail-no-media-type.ttl",
           "shapeMap": "<https://storage.example/alice/notes/>@START"
         }
       ]
@@ -2350,27 +1840,10 @@
           "label": "storage description, read with the PR's context",
           "valid": true,
           "json": "structures/pr260-type-services/examples/pass-full.json",
+          "origin": "spec",
           "document": "main:lws10-core/Discovery.html",
           "section": "https://w3c.github.io/lws-protocol/lws10-core/#example-storage-description-resource",
           "turtle": "structures/pr260-type-services/examples/pass-full.ttl",
-          "shapeMap": "<https://storage.example/>@START",
-          "lost": [
-            "Type that is not in the context, read as a relative reference: \"DataSharingService\"",
-            "Dropping property that did not expand into an absolute IRI or keyword. \"format\"",
-            "Dropping property that did not expand into an absolute IRI or keyword. \"source\"",
-            "Dropping property that did not expand into an absolute IRI or keyword. \"target\""
-          ]
-        },
-        {
-          "id": "no-type-index",
-          "label": "no type index service",
-          "valid": false,
-          "json": "structures/pr260-type-services/examples/fail-no-type-index.json",
-          "of": "full",
-          "deviates": {
-            "jsg": "JSG cannot require that an array includes a particular member"
-          },
-          "turtle": "structures/pr260-type-services/examples/fail-no-type-index.ttl",
           "shapeMap": "<https://storage.example/>@START",
           "lost": [
             "Type that is not in the context, read as a relative reference: \"DataSharingService\"",
@@ -2411,17 +1884,9 @@
           "label": "subscribe to one resource",
           "valid": true,
           "json": "structures/pr284-streaming-subscription-request/examples/pass-one-topic.json",
+          "origin": "spec",
           "document": "284:lws10-notifications-http-streaming/index.html",
           "turtle": "structures/pr284-streaming-subscription-request/examples/pass-one-topic.ttl",
-          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
-        },
-        {
-          "id": "no-topic",
-          "label": "topic is missing",
-          "valid": false,
-          "json": "structures/pr284-streaming-subscription-request/examples/fail-no-topic.json",
-          "of": "one-topic",
-          "turtle": "structures/pr284-streaming-subscription-request/examples/fail-no-topic.ttl",
           "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
         }
       ]
@@ -2456,17 +1921,9 @@
           "label": "subscription created",
           "valid": true,
           "json": "structures/pr284-streaming-subscription-response/examples/pass-created.json",
+          "origin": "spec",
           "document": "284:lws10-notifications-http-streaming/index.html",
           "turtle": "structures/pr284-streaming-subscription-response/examples/pass-created.ttl",
-          "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
-        },
-        {
-          "id": "no-outbox",
-          "label": "outbox is missing",
-          "valid": false,
-          "json": "structures/pr284-streaming-subscription-response/examples/fail-no-outbox.json",
-          "of": "created",
-          "turtle": "structures/pr284-streaming-subscription-response/examples/fail-no-outbox.ttl",
           "shapeMap": "{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START"
         }
       ]
@@ -2493,24 +1950,8 @@
           "label": "purpose of research",
           "valid": true,
           "json": "structures/pr345-authorization-details/examples/pass-research.json",
+          "origin": "spec",
           "document": "345:lws10-odrl-profile/index.html"
-        },
-        {
-          "id": "no-purpose",
-          "label": "purpose is missing",
-          "valid": false,
-          "json": "structures/pr345-authorization-details/examples/fail-no-purpose.json",
-          "of": "research"
-        },
-        {
-          "id": "two-purposes",
-          "label": "two objects of this type",
-          "valid": false,
-          "json": "structures/pr345-authorization-details/examples/fail-two-purposes.json",
-          "of": "research",
-          "deviates": {
-            "jsg": "JSG cannot limit how many array members match one alternative"
-          }
         }
       ]
     },
@@ -2536,14 +1977,8 @@
           "label": "ID Token for an end user",
           "valid": true,
           "json": "structures/pr346-id-token-claims/examples/pass-end-user.json",
+          "origin": "spec",
           "document": "346:lws10-authn-openid/index.html"
-        },
-        {
-          "id": "client-only",
-          "label": "audience names only the client",
-          "valid": false,
-          "json": "structures/pr346-id-token-claims/examples/fail-client-only.json",
-          "of": "end-user"
         }
       ]
     }

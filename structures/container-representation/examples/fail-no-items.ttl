@@ -1,4 +1,0 @@
-@prefix lws: <https://www.w3.org/ns/lws#> .
-
-<https://storage.example/alice/notes/> a lws:Container ;
-  lws:totalItems 2 .

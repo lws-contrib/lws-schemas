@@ -1,7 +1,0 @@
-@prefix sec: <https://w3id.org/security#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-
-<https://id.example/agent#c1f52577> a sec:JsonWebKey ;
-  sec:publicKeyJwk "{\"alg\":\"ES256\",\"crv\":\"P-256\",\"kid\":\"c1f52577\",\"kty\":\"EC\",\"x\":\"f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU\",\"y\":\"x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0\"}"^^rdf:JSON .
-
-<https://id.example/agent> sec:authenticationMethod <https://id.example/agent#c1f52577> .

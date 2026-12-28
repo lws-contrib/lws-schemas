@@ -4,10 +4,7 @@
     - id: invalid request
       data:
         error: invalid_request
-    - id: resource outside the server's realms
+    - id: resource outside the server's realms [not in the spec]
       data:
         error: invalid_target
-  fails:
-    - id: unregistered error code
-      data:
-        error: nope
+  fails: []

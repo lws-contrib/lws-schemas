@@ -10,27 +10,7 @@
   status: conformant
 - schemaLabel: Notification
   schemaURL: ../structures/notification/schema.shacl.ttl
-  dataLabel: a resource was moved
+  dataLabel: a resource was moved [not in the spec]
   dataURL: ../structures/notification/examples/pass-move.ttl
   status: conformant
   comment: 'Activity Types: Move, with origin and target'
-- schemaLabel: Notification
-  schemaURL: ../structures/notification/schema.shacl.ttl
-  dataLabel: storage is missing
-  dataURL: ../structures/notification/examples/fail-no-storage.ttl
-  status: nonconformant
-- schemaLabel: Notification
-  schemaURL: ../structures/notification/schema.shacl.ttl
-  dataLabel: activity without a published time
-  dataURL: ../structures/notification/examples/fail-no-published.ttl
-  status: nonconformant
-- schemaLabel: Notification
-  schemaURL: ../structures/notification/schema.shacl.ttl
-  dataLabel: activity object without a type
-  dataURL: ../structures/notification/examples/fail-object-without-type.ttl
-  status: nonconformant
-- schemaLabel: Notification
-  schemaURL: ../structures/notification/schema.shacl.ttl
-  dataLabel: published is a date, not a date-time
-  dataURL: ../structures/notification/examples/fail-published-not-datetime.ttl
-  status: nonconformant

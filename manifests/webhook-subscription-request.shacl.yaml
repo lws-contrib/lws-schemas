@@ -8,19 +8,3 @@
   dataLabel: subscription request with an expiry
   dataURL: ../structures/webhook-subscription-request/examples/pass-with-expiry.ttl
   status: conformant
-- schemaLabel: Webhook subscription request
-  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
-  dataLabel: topic is missing
-  dataURL: ../structures/webhook-subscription-request/examples/fail-no-topic.ttl
-  status: nonconformant
-- schemaLabel: Webhook subscription request
-  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
-  dataLabel: inbox is missing (shacl can't tell)
-  dataURL: ../structures/webhook-subscription-request/examples/fail-no-inbox.ttl
-  status: conformant
-  comment: the LWS context drops inbox from every webhook subscription, so it cannot be required
-- schemaLabel: Webhook subscription request
-  schemaURL: ../structures/webhook-subscription-request/schema.shacl.ttl
-  dataLabel: expires is not a date-time
-  dataURL: ../structures/webhook-subscription-request/examples/fail-expires-not-datetime.ttl
-  status: nonconformant

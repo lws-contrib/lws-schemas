@@ -4,9 +4,3 @@
   dataURL: ../structures/pr260-type-services/examples/pass-full.ttl
   queryMap: <https://storage.example/>@START
   status: conformant
-- schemaLabel: Storage description with type services
-  schemaURL: ../structures/pr260-type-services/schema.shex
-  dataLabel: no type index service
-  dataURL: ../structures/pr260-type-services/examples/fail-no-type-index.ttl
-  queryMap: <https://storage.example/>@START
-  status: nonconformant

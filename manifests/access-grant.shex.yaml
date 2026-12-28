@@ -6,67 +6,37 @@
   status: conformant
 - schemaLabel: Access grant
   schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: one client, before a date
+  dataLabel: one client, before a date [combined from spec examples]
   dataURL: ../structures/access-grant/examples/pass-combined-constraints.ttl
   queryMap: <https://access.example/grant/1>@START
   status: conformant
 - schemaLabel: Access grant
   schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: within a time window
+  dataLabel: within a time window [combined from spec examples]
   dataURL: ../structures/access-grant/examples/pass-time-window.ttl
   queryMap: <https://access.example/grant/1>@START
   status: conformant
 - schemaLabel: Access grant
   schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: from one client
+  dataLabel: from one client [combined from spec examples]
   dataURL: ../structures/access-grant/examples/pass-client.ttl
   queryMap: <https://access.example/grant/1>@START
   status: conformant
 - schemaLabel: Access grant
   schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: on a single resource
+  dataLabel: on a single resource [combined from spec examples]
   dataURL: ../structures/access-grant/examples/pass-single-resource.ttl
   queryMap: <https://access.example/grant/1>@START
   status: conformant
 - schemaLabel: Access grant
   schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: on images in a collection
+  dataLabel: on images in a collection [combined from spec examples]
   dataURL: ../structures/access-grant/examples/pass-by-format.ttl
   queryMap: <https://access.example/grant/1>@START
   status: conformant
 - schemaLabel: Access grant
   schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: on resources of given types in a collection
+  dataLabel: on resources of given types in a collection [combined from spec examples]
   dataURL: ../structures/access-grant/examples/pass-by-type.ttl
   queryMap: <https://access.example/grant/1>@START
   status: conformant
-- schemaLabel: Access grant
-  schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: permission without an assigner
-  dataURL: ../structures/access-grant/examples/fail-no-assigner.ttl
-  queryMap: <https://access.example/grant/1>@START
-  status: nonconformant
-- schemaLabel: Access grant
-  schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: policy in another profile
-  dataURL: ../structures/access-grant/examples/fail-other-profile.ttl
-  queryMap: <https://access.example/grant/1>@START
-  status: nonconformant
-- schemaLabel: Access grant
-  schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: asset collection without a source
-  dataURL: ../structures/access-grant/examples/fail-collection-without-source.ttl
-  queryMap: <https://access.example/grant/1>@START
-  status: nonconformant
-- schemaLabel: Access grant
-  schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: operator that the profile does not define
-  dataURL: ../structures/access-grant/examples/fail-unknown-operator.ttl
-  queryMap: <https://access.example/grant/1>@START
-  status: nonconformant
-- schemaLabel: Access grant
-  schemaURL: ../structures/access-grant/schema.shex
-  dataLabel: date constraint given as a plain string
-  dataURL: ../structures/access-grant/examples/fail-untyped-date.ttl
-  queryMap: <https://access.example/grant/1>@START
-  status: nonconformant

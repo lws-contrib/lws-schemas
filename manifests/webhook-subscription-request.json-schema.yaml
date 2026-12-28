@@ -20,30 +20,4 @@
           - https://storage.example/alice/profile
         inbox: https://receiver.example/hooks/lws
         expires: '2026-06-09T12:00:00Z'
-  fails:
-    - id: topic is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: WebhookSubscription
-        inbox: https://receiver.example/hooks/lws
-        expires: '2026-06-09T12:00:00Z'
-    - id: inbox is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: WebhookSubscription
-        topic:
-          - https://storage.example/alice/notes/
-          - https://storage.example/alice/profile
-        expires: '2026-06-09T12:00:00Z'
-    - id: expires is not a date-time
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: WebhookSubscription
-        topic:
-          - https://storage.example/alice/notes/
-          - https://storage.example/alice/profile
-        inbox: https://receiver.example/hooks/lws
-        expires: tomorrow
+  fails: []

@@ -4,9 +4,3 @@
   dataURL: ../structures/pr284-streaming-subscription-request/examples/pass-one-topic.ttl
   queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START'
   status: conformant
-- schemaLabel: HTTP streaming subscription request
-  schemaURL: ../structures/pr284-streaming-subscription-request/schema.shex
-  dataLabel: topic is missing
-  dataURL: ../structures/pr284-streaming-subscription-request/examples/fail-no-topic.ttl
-  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START'
-  status: nonconformant

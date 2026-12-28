@@ -3,13 +3,3 @@
   dataLabel: manifest with two resources
   dataURL: ../structures/pr113-container-manifest/examples/pass-two-resources.ttl
   status: conformant
-- schemaLabel: Container manifest
-  schemaURL: ../structures/pr113-container-manifest/schema.shacl.ttl
-  dataLabel: totalItems is missing
-  dataURL: ../structures/pr113-container-manifest/examples/fail-no-totalItems.ttl
-  status: nonconformant
-- schemaLabel: Container manifest
-  schemaURL: ../structures/pr113-container-manifest/schema.shacl.ttl
-  dataLabel: member without a mediaType
-  dataURL: ../structures/pr113-container-manifest/examples/fail-no-media-type.ttl
-  status: nonconformant

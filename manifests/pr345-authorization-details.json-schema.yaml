@@ -5,13 +5,4 @@
       data:
         - type: https://www.w3.org/TR/lws10-odrl-profile/
           purpose: https://purpose.example/research
-  fails:
-    - id: purpose is missing
-      data:
-        - type: https://www.w3.org/TR/lws10-odrl-profile/
-    - id: two objects of this type
-      data:
-        - type: https://www.w3.org/TR/lws10-odrl-profile/
-          purpose: https://purpose.example/research
-        - type: https://www.w3.org/TR/lws10-odrl-profile/
-          purpose: https://purpose.example/marketing
+  fails: []

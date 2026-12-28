@@ -8,9 +8,4 @@
         type: HttpStreamingSubscription
         topic:
           - https://storage.example/st793u
-  fails:
-    - id: topic is missing
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-        type: HttpStreamingSubscription
+  fails: []

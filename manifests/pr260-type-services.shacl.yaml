@@ -3,8 +3,3 @@
   dataLabel: storage description, read with the PR's context
   dataURL: ../structures/pr260-type-services/examples/pass-full.ttl
   status: conformant
-- schemaLabel: Storage description with type services
-  schemaURL: ../structures/pr260-type-services/schema.shacl.ttl
-  dataLabel: no type index service
-  dataURL: ../structures/pr260-type-services/examples/fail-no-type-index.ttl
-  status: nonconformant

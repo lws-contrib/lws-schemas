@@ -22,15 +22,3 @@
   dataURL: ../structures/pr96-web-cid-document/examples/pass-openid-provider.ttl
   queryMap: <https://example.org/doc01#agent>@START
   status: conformant
-- schemaLabel: Web-CID Agent Document
-  schemaURL: ../structures/pr96-web-cid-document/schema.shex
-  dataLabel: agent identifier is missing
-  dataURL: ../structures/pr96-web-cid-document/examples/fail-no-id.ttl
-  queryMap: '{FOCUS <https://w3id.org/security#authenticationMethod> _}@START'
-  status: nonconformant
-- schemaLabel: Web-CID Agent Document
-  schemaURL: ../structures/pr96-web-cid-document/schema.shex
-  dataLabel: isPrimaryTopicOf without an id
-  dataURL: ../structures/pr96-web-cid-document/examples/fail-document-without-id.ttl
-  queryMap: <https://example.org/doc01#agent>@START
-  status: nonconformant

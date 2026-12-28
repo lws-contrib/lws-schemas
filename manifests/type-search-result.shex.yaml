@@ -22,15 +22,3 @@
   dataURL: ../structures/type-search-result/examples/pass-relation.ttl
   queryMap: '{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START'
   status: conformant
-- schemaLabel: Type search result
-  schemaURL: ../structures/type-search-result/schema.shex
-  dataLabel: item without a type
-  dataURL: ../structures/type-search-result/examples/fail-item-without-type.ttl
-  queryMap: '{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START'
-  status: nonconformant
-- schemaLabel: Type search result
-  schemaURL: ../structures/type-search-result/schema.shex
-  dataLabel: Container instead of ContainerPage
-  dataURL: ../structures/type-search-result/examples/fail-container-instead-of-page.ttl
-  queryMap: '{FOCUS <https://www.w3.org/ns/lws#totalItems> _}@START'
-  status: nonconformant

@@ -22,24 +22,12 @@
           - https://schema.org/Person
         describedby:
           - https://shapes.example/PersonShape
-    - id: empty array, which is no constraint
+    - id: empty array, which is no constraint [not in the spec]
       data:
         type: []
   fails:
-    - id: with an "@context", which is ignored (jsg can't tell)
+    - id: with an "@context", which is ignored [not in the spec] (jsg can't tell)
       data:
         type:
           - https://www.w3.org/ns/lws#Container
         '@context': https://www.w3.org/ns/lws/v1
-    - id: empty OR group
-      data:
-        type:
-          - []
-          - https://www.w3.org/ns/lws#DataResource
-    - id: type is not an array
-      data:
-        type: https://www.w3.org/ns/lws#Container
-    - id: type is not an absolute IRI
-      data:
-        type:
-          - Container

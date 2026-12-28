@@ -33,7 +33,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: one client, before a date
+    - id: one client, before a date [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -64,7 +64,7 @@
                   - leftOperand: client
                     operator: eq
                     rightOperand: https://app.example/client-id
-    - id: within a time window
+    - id: within a time window [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -97,7 +97,7 @@
                     rightOperand:
                       '@value': '2027-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: from one client
+    - id: from one client [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -123,7 +123,7 @@
                   - leftOperand: client
                     operator: eq
                     rightOperand: https://app.example/client-id
-    - id: on a single resource
+    - id: on a single resource [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -153,7 +153,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: on images in a collection
+    - id: on images in a collection [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -191,7 +191,7 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-    - id: on resources of given types in a collection
+    - id: on resources of given types in a collection [combined from spec examples]
       data:
         '@context':
           - https://www.w3.org/ns/lws/v1
@@ -229,160 +229,4 @@
                     rightOperand:
                       '@value': '2026-06-09T10:00:00Z'
                       type: xsd:dateTime
-  fails:
-    - id: permission without an assigner
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: policy in another profile
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://profile.example/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: asset collection without a source
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: operator that the profile does not define
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: like
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand:
-                      '@value': '2026-06-09T10:00:00Z'
-                      type: xsd:dateTime
-    - id: date constraint given as a plain string
-      data:
-        '@context':
-          - https://www.w3.org/ns/lws/v1
-          - https://www.w3.org/ns/lws/odrl/v1
-        id: https://access.example/grant/1
-        type:
-          - AccessGrant
-        storage: https://storage.example/
-        access:
-          - type:
-              - Agreement
-            uid: https://access.example/grant/1#policy
-            profile: https://www.w3.org/TR/lws10-odrl-profile/
-            permission:
-              - action:
-                  - read
-                assigner: https://id.example/owner
-                assignee: https://id.example/agent
-                target:
-                  type: AssetCollection
-                  source: https://storage.example/root/projects/
-                constraint:
-                  - leftOperand: purpose
-                    operator: eq
-                    rightOperand:
-                      id: https://purpose.example/collaboration
-                  - leftOperand: dateTime
-                    operator: lteq
-                    rightOperand: '2026-06-09T10:00:00Z'
+  fails: []

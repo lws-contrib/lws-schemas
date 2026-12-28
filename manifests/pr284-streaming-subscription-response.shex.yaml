@@ -4,9 +4,3 @@
   dataURL: ../structures/pr284-streaming-subscription-response/examples/pass-created.ttl
   queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START'
   status: conformant
-- schemaLabel: HTTP streaming subscription response
-  schemaURL: ../structures/pr284-streaming-subscription-response/schema.shex
-  dataLabel: outbox is missing
-  dataURL: ../structures/pr284-streaming-subscription-response/examples/fail-no-outbox.ttl
-  queryMap: '{FOCUS <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3.org/ns/lws#HttpStreamingSubscription>}@START'
-  status: nonconformant

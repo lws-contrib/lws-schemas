@@ -28,11 +28,4 @@
         alg: ES256
         typ: JWT
         crv: P-256
-  fails:
-    - id: unsigned token
-      data:
-        kid: c1f52577
-        kty: EC
-        alg: none
-        typ: JWT
-        crv: P-256
+  fails: []

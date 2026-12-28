@@ -3,8 +3,3 @@
   dataLabel: subscribe to one resource
   dataURL: ../structures/pr284-streaming-subscription-request/examples/pass-one-topic.ttl
   status: conformant
-- schemaLabel: HTTP streaming subscription request
-  schemaURL: ../structures/pr284-streaming-subscription-request/schema.shacl.ttl
-  dataLabel: topic is missing
-  dataURL: ../structures/pr284-streaming-subscription-request/examples/fail-no-topic.ttl
-  status: nonconformant

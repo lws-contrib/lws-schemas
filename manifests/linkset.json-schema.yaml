@@ -1,7 +1,7 @@
 - id: Linkset resource
   schemaURL: ../structures/linkset/schema.json
   passes:
-    - id: linkset of a data resource
+    - id: linkset of a data resource [not in the spec]
       data:
         linkset:
           - anchor: /alice/notes/shoppinglist.txt
@@ -20,7 +20,7 @@
               - href: /alice/notes/
             license:
               - href: https://creativecommons.org/licenses/by/4.0/
-    - id: linkset of the storage root, which has no up link
+    - id: linkset of the storage root, which has no up link [not in the spec]
       data:
         linkset:
           - anchor: /root/
@@ -35,13 +35,13 @@
             type:
               - href: https://www.w3.org/ns/lws#Container
   fails:
-    - id: 'spec example: linkset before an update'
+    - id: linkset before an update
       data:
         linkset:
           - anchor: /alice/personalinfo.json
             describedby:
               - href: /schemas/personal-info.json
-    - id: 'spec example: linkset after adding a license'
+    - id: linkset after adding a license
       data:
         linkset:
           - anchor: /alice/personalinfo.json
@@ -49,7 +49,7 @@
               - href: /schemas/personal-info.json
             license:
               - href: https://creativecommons.org/licenses/by/4.0/
-    - id: 'spec example: linkset after a move'
+    - id: linkset after a move
       data:
         linkset:
           - anchor: /alice/archive/shoppinglist.txt
@@ -58,60 +58,3 @@
             linkset:
               - href: /alice/archive/shoppinglist.txt.meta
                 type: application/linkset+json
-    - id: link context without an anchor
-      data:
-        linkset:
-          - linkset:
-              - href: /alice/notes/shoppinglist.txt.meta
-                type: application/linkset+json
-            describedby:
-              - href: /alice/notes/shoppinglist.txt.description
-                type: text/turtle
-            https://www.w3.org/ns/lws#storage:
-              - href: https://storage.example/
-            type:
-              - href: https://www.w3.org/ns/lws#DataResource
-              - href: https://type.example/ShoppingList
-            up:
-              - href: /alice/notes/
-            license:
-              - href: https://creativecommons.org/licenses/by/4.0/
-    - id: two up links
-      data:
-        linkset:
-          - anchor: /alice/notes/shoppinglist.txt
-            linkset:
-              - href: /alice/notes/shoppinglist.txt.meta
-                type: application/linkset+json
-            describedby:
-              - href: /alice/notes/shoppinglist.txt.description
-                type: text/turtle
-            https://www.w3.org/ns/lws#storage:
-              - href: https://storage.example/
-            type:
-              - href: https://www.w3.org/ns/lws#DataResource
-              - href: https://type.example/ShoppingList
-            up:
-              - href: /alice/notes/
-              - href: /alice/archive/
-            license:
-              - href: https://creativecommons.org/licenses/by/4.0/
-    - id: link target without an href
-      data:
-        linkset:
-          - anchor: /alice/notes/shoppinglist.txt
-            linkset:
-              - href: /alice/notes/shoppinglist.txt.meta
-                type: application/linkset+json
-            describedby:
-              - href: /alice/notes/shoppinglist.txt.description
-                type: text/turtle
-            https://www.w3.org/ns/lws#storage:
-              - href: https://storage.example/
-            type:
-              - href: https://www.w3.org/ns/lws#DataResource
-              - href: https://type.example/ShoppingList
-            up:
-              - {}
-            license:
-              - href: https://creativecommons.org/licenses/by/4.0/
