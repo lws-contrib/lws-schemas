@@ -54,11 +54,13 @@ and move the structure into its group.
 Not every language can state every rule in the spec. `deviates` in `catalog.yaml` says which
 validators give a different verdict on an example and why, and the tests check that too.
 
-- JSG objects are closed, and JSG has no wildcard for property names. Where the specs allow extra
-  properties, the JSG has to list them, so it is stricter than the specs.
-- JSG cannot require that an array includes some value, or that a map has some key.
 - RDF does not record an empty array or the order of `@context`.
-- No schema here compares two values, such as the `sub` and `iss` of a self-issued credential.
+- Only JSG compares two values, such as the `sub` and `iss` of a self-issued credential.
+- Only JSG checks that the properties a container listing exposes have full IRIs as names.
+
+The JSG uses features (`...`, `&`, `$name`, `@string` etc.) that need
+[json-grammar 0.4.0](https://github.com/ericprud/jsg/tree/v0.4.0). `tools/package.json` refers to its tag
+on GitHub until it is on npm.
 
 ## Publishing outside w3c
 

@@ -25,9 +25,9 @@
     - id: empty array, which is no constraint [not in the spec]
       data:
         type: []
-  fails:
-    - id: with an "@context", which is ignored [not in the spec] (jsg can't tell)
+    - id: with an "@context", which is ignored [not in the spec]
       data:
         type:
           - https://www.w3.org/ns/lws#Container
         '@context': https://www.w3.org/ns/lws/v1
+  fails: []

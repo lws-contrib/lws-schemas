@@ -34,13 +34,14 @@
               - href: https://storage.example/
             type:
               - href: https://www.w3.org/ns/lws#Container
-    - id: linkset before an update (jsg can't tell)
+  fails:
+    - id: linkset before an update
       data:
         linkset:
           - anchor: /alice/personalinfo.json
             describedby:
               - href: /schemas/personal-info.json
-    - id: linkset after adding a license (jsg can't tell)
+    - id: linkset after adding a license
       data:
         linkset:
           - anchor: /alice/personalinfo.json
@@ -48,7 +49,7 @@
               - href: /schemas/personal-info.json
             license:
               - href: https://creativecommons.org/licenses/by/4.0/
-    - id: linkset after a move (jsg can't tell)
+    - id: linkset after a move
       data:
         linkset:
           - anchor: /alice/archive/shoppinglist.txt
@@ -57,4 +58,3 @@
             linkset:
               - href: /alice/archive/shoppinglist.txt.meta
                 type: application/linkset+json
-  fails: []

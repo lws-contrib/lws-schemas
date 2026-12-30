@@ -82,8 +82,7 @@
         type: Container
         totalItems: 0
         items: []
-  fails:
-    - id: item with a property exposed from its description resource [not in the spec] (jsg can't tell)
+    - id: item with a property exposed from its description resource [not in the spec]
       data:
         '@context': https://www.w3.org/ns/lws/v1
         id: /alice/notes/
@@ -105,3 +104,4 @@
               - format: application/json
                 size: 2048
             modified: '2025-11-24T13:00:00Z'
+  fails: []
